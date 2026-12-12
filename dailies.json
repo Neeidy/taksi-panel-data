@@ -118,7 +118,7 @@
           "source": "https://demosheute.at/wien/"
         }
       ],
-      "shiftPlan": "10:00–16:00: Sabah fırtına hamleleri var, yayalar az; Uber/Bolt'ta kal, öğleden sonra Christkindlmarkt (Rathausplatz, 10–22) çevresi ve Ring'de dolaş. U4 batı ucunda (Hietzing–Hütteldorf) işletme olmadığı için 13./14. bölgede kısa yolculuk talebi olabilir. 17:30–19:00 ders/AI bloğu. 21:00–02:00: 21:00'de Konzerthaus Mozart-Saal (Faust, ~21:00 bitiş) ile başla ya da direkt şehir merkezinde kal; 22:00–22:05 Opera'ya (Onegin 22:30) veya Burgtheater'a (Hamlet 22:20) yakın ol. Ana fırsat: Stadthalle Seiler & Speer kapalı gişe, bitiş ~22:50 → 22:20–22:30 Hütteldorfer Straße/§14(2) çıkış önü. Aynı anda Filmmusik (Halle F) 22:30 bitiyor; iki dalga üst üste. Alternatif: Konzerthaus Gregory Porter ~22:50 (Lothringerstraße). 23:30 sonrası Gürtel/Ring gece hayatı (Cuma).",
+      "shiftPlan": "10:00–16:00: Sabah fırtına hamleleri var, yayalar az; Uber/Bolt'ta kal, öğleden sonra Christkindlmarkt (Rathausplatz, 10–22) çevresi ve Ring'de dolaş. U4 batı ucunda (Hietzing–Hütteldorf) işletme olmadığı için 13./14. bölgede kısa yolculuk talebi olabilir. 21:00–02:00: 21:00'de Konzerthaus Mozart-Saal (Faust, ~21:00 bitiş) ile başla ya da direkt şehir merkezinde kal; 22:00–22:05 Opera'ya (Onegin 22:30) veya Burgtheater'a (Hamlet 22:20) yakın ol. Ana fırsat: Stadthalle Seiler & Speer kapalı gişe, bitiş ~22:50 → 22:20–22:30 Hütteldorfer Straße/§14(2) çıkış önü. Aynı anda Filmmusik (Halle F) 22:30 bitiyor; iki dalga üst üste. Alternatif: Konzerthaus Gregory Porter ~22:50 (Lothringerstraße). 23:30 sonrası Gürtel/Ring gece hayatı (Cuma).",
       "charging": {
         "checked": "09:15",
         "note": "Vardiya öncesi en yakın: Klosterneuburger Str. 93 2/2 boş. Gece Stadthalle öncesi Margaretengürtel hub (8/10 boş) ve Währinger Gürtel rotaya uygun. Bennewitz şu an dolu. Erdberg'de 2 nokta arızalı.",
@@ -309,7 +309,7 @@
           "source": "https://demosheute.at/wien/"
         }
       ],
-      "shiftPlan": "10:00–16:00: Sulu kar ve rüzgâr = kısa mesafe talebi yüksek; Uber/Bolt açık, merkez ve Westbahnhof/Hbf çevresinde kal. Christkindlmarkt 10:00'da açılıyor, öğleden sonra Rathausplatz çevresi canlanır. 17:30–19:00 AÖF dersi. 21:00–02:00: 21:15'te Stadthalle Hütteldorfer Straße durağına geç (Gospel 21:40 bitiyor). Boş kalırsan Ring'e kay: Burgtheater 21:45 / Volksoper 21:50 / Christkindlmarkt kapanışı 22:00. 21:55'te Musikverein Canovagasse (Mozart Orchester 22:05, turist → otel yolculuğu). Sonrası: Ring/otel bölgesi ve Gürtel barları.",
+      "shiftPlan": "10:00–16:00: Sulu kar ve rüzgâr = kısa mesafe talebi yüksek; Uber/Bolt açık, merkez ve Westbahnhof/Hbf çevresinde kal. Christkindlmarkt 10:00'da açılıyor, öğleden sonra Rathausplatz çevresi canlanır. 21:00–02:00: 21:15'te Stadthalle Hütteldorfer Straße durağına geç (Gospel 21:40 bitiyor). Boş kalırsan Ring'e kay: Burgtheater 21:45 / Volksoper 21:50 / Christkindlmarkt kapanışı 22:00. 21:55'te Musikverein Canovagasse (Mozart Orchester 22:05, turist → otel yolculuğu). Sonrası: Ring/otel bölgesi ve Gürtel barları.",
       "charging": {
         "checked": "09:05",
         "note": "Eve en yakın iki WE DC noktası (MA44 ve Bennewitz) şu an tamamen boş: vardiya öncesi ilk tercih. Lassallestraße dolu. Erdberger Lände okunamadı (ChargeMetrics 429).",
