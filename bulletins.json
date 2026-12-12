@@ -1,0 +1,3996 @@
+{
+ "schema": 1,
+ "updatedAt": "2026-12-12T00:55:31.347Z",
+ "bulletins": {
+  "2026-11-02": {
+   "title": "2–8 Kasım 2026",
+   "updated": "2026-11-01",
+   "summary": "Taksi öncesi hafta: aşağıdaki öneriler bilgi amaçlı. Hafta iki kongreyle açılıp kapanıyor (GBTA Europe Pzt–Çar, ISPOR Europe Pazar başlıyor). Cuma Stadthalle'de iki konser ve Hütteldorf'ta Rapid maçı aynı akşam; Schönbrunn Noel pazarı Cuma açılıyor.",
+   "note": "Taksi 14 Kasım Cumartesi başlıyor; öneriler 'bilgi – henüz taksi yok' olarak işaretli.",
+   "weather": {
+    "text": "Kuru ve soğuk bir hafta bekleniyor. Güncel tahmin için GeoSphere Austria'ya bak.",
+    "source": "https://www.geosphere.at/"
+   },
+   "alerts": [
+    {
+     "date": "2026-11-02",
+     "type": "school",
+     "title": "Allerseelen: okullar kapalı",
+     "text": "1–2 Kasım Viyana'da okul tatili (Allerheiligen/Allerseelen). Okullar Salı 3 Kasım açılıyor; sabah trafiği normale dönüyor.",
+     "source": "https://www.bildung-wien.gv.at/schulen/Schulferien-und-schulfreie-Tage/Schuljahr-2026-2027.html"
+    },
+    {
+     "date": "2026-11-04",
+     "type": "strike",
+     "title": "Demiryolu toplu sözleşme görüşmesi (vida)",
+     "text": "Eisenbahn-KV görüşmeleri 4 Kasım'da sürüyor; 21 Ekim'deki 2. tur anlaşmasız bitti. Yeni sözleşme 1 Aralık'tan geçerli olmalı. Tren seferlerinde aksama haberlerini takip et.",
+     "source": "https://www.vida.at/de/artikel/eisenbahn/2026/kollektivvertragsverhandlung-eisenbahn-2026"
+    },
+    {
+     "date": "2026-11-06",
+     "type": "info",
+     "title": "Noel pazarı sezonu başlıyor",
+     "text": "Schönbrunn Noel pazarı 6 Kasım'da açılıyor (her gün 10–21, 23 Aralık'a kadar; sonra 6 Ocak'a dek). Giriş ücretsiz.",
+     "source": "https://www.weihnachtsmarkt-schoenbrunn.at/wissenswertes"
+    }
+   ],
+   "events": [
+    {
+     "id": "gbta",
+     "autoRec": false,
+     "dates": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04"
+     ],
+     "start": null,
+     "end": "14:30",
+     "endNote": "kapanış Çar 4 Kas",
+     "title": "GBTA + VDR Europe Conference (iş seyahati kongresi)",
+     "category": "kongre",
+     "venue": "Austria Center Vienna",
+     "address": "Bruno-Kreisky-Platz 1, 1220",
+     "crowd": "1.000+ katılımcı (organizatör), ~1.200",
+     "stand": {
+      "name": "22., Platz-der-Vereinten-Nationen ggü. 2",
+      "spots": 5,
+      "dist": 220,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "22., Platz-der-Vereinten-Nationen / Wagramer Straße",
+       "spots": 6,
+       "dist": 250,
+       "hours": null
+      }
+     ],
+     "source": "https://gbta.org/event/europe-conference/",
+     "tip": "Çarşamba 14:30 kapanış: otel ve havalimanı transferleri."
+    },
+    {
+     "id": "cornelius",
+     "dates": [
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07"
+     ],
+     "start": "20:00",
+     "end": "22:20",
+     "title": "Peter Cornelius – !ZEiTLOS!",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/en/events/all-events/51103/PETER-CORNELIUS",
+     "tip": "Kapı 19:00. Cuma ve Cumartesi Rieu ile aynı binada: 22:20 ve 22:35 çıkışları üst üste."
+    },
+    {
+     "id": "schoenbrunn",
+     "dates": [
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+     ],
+     "start": "10:00",
+     "end": "21:00",
+     "title": "Schönbrunn Noel pazarı (açılış Cuma)",
+     "category": "pazar",
+     "venue": "Schloss Schönbrunn, Ehrenhof",
+     "address": "Schönbrunner Schloßstraße 47, 1130",
+     "crowd": "Giriş ücretsiz; açılış haftası",
+     "stand": {
+      "name": "14., Schönbrunner Schloßbrücke",
+      "spots": 8,
+      "dist": 200,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "13., Schönbrunner Schloßstraße ggü. 50",
+       "spots": 6,
+       "dist": 360,
+       "hours": "18–04"
+      }
+     ],
+     "source": "https://www.weihnachtsmarkt-schoenbrunn.at/wissenswertes",
+     "tip": "Her gün 10–21; kapanış 21:00."
+    },
+    {
+     "id": "rapid",
+     "dates": [
+      "2026-11-06"
+     ],
+     "start": "19:30",
+     "end": "21:20",
+     "endNote": "tahmini (90 dk + devre arası)",
+     "title": "SK Rapid – WAC (Bundesliga)",
+     "category": "spor",
+     "venue": "Allianz Stadion",
+     "address": "Gerhard-Hanappi-Platz 1, 1140",
+     "crowd": "Kapasite 28.345 · sezon ort. ~15.900",
+     "stand": {
+      "name": "14., Linzer Straße 419",
+      "spots": 6,
+      "dist": 820,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "13., Franz-Boos-Gasse 5",
+       "spots": 3,
+       "dist": 940,
+       "hours": null
+      }
+     ],
+     "source": "https://www.skrapid.at/tickets/naechste-spiele-uebersicht/naechste-spiele/",
+     "tip": "Kapı 18:00. Stada 800 m içinde resmi durak yok."
+    },
+    {
+     "id": "rieu",
+     "dates": [
+      "2026-11-06",
+      "2026-11-07"
+     ],
+     "start": "19:30",
+     "end": "22:35",
+     "title": "André Rieu & Johann Strauss Orchestra",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Halle D: Stadthalle'nin en büyük salonu",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51194/Andre-Rieu",
+     "tip": "Kapı 18:00, başlangıç 19:30."
+    },
+    {
+     "id": "spirit",
+     "dates": [
+      "2026-11-07",
+      "2026-11-08"
+     ],
+     "start": "11:00",
+     "end": "18:00",
+     "title": "SPIRITUALITÄT & Heilen (fuar)",
+     "category": "fuar",
+     "venue": "Wiener Stadthalle, Halle E",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/de/events/alle-events/51279/SPIRITUALITAeT--Heilen-2026"
+    },
+    {
+     "id": "oper-fille",
+     "dates": [
+      "2026-11-07"
+     ],
+     "start": "19:00",
+     "end": "21:45",
+     "title": "La Fille du régiment (Donizetti)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "1., Operngasse 6-8",
+       "spots": 3,
+       "dist": 80,
+       "hours": "18–09"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/la-fille-du-regiment/2026-11-07/"
+    },
+    {
+     "id": "davidsen",
+     "dates": [
+      "2026-11-07"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Lise Davidsen • James Baillieu (Lied akşamı)",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Kärntner Ring ggü. Canovagasse",
+       "spots": 2,
+       "dist": 100,
+       "hours": null
+      }
+     ],
+     "source": "https://musikverein.at/en/konzert/lise-davidsen-james-baillieu-0006accc/"
+    },
+    {
+     "id": "ispor",
+     "autoRec": false,
+     "dates": [
+      "2026-11-08"
+     ],
+     "start": "07:00",
+     "end": "18:00",
+     "endNote": "Pazar: kayıt 07–18, kurslar 17:00'de biter; kongre 11 Kas 13:00'e kadar",
+     "title": "ISPOR Europe 2026 (sağlık ekonomisi kongresi) – ön gün",
+     "category": "kongre",
+     "venue": "Austria Center Vienna",
+     "address": "Bruno-Kreisky-Platz 1, 1220",
+     "crowd": "~5.000",
+     "stand": {
+      "name": "22., Platz-der-Vereinten-Nationen ggü. 2",
+      "spots": 5,
+      "dist": 220,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "22., Platz-der-Vereinten-Nationen / Wagramer Straße",
+       "spots": 6,
+       "dist": 250,
+       "hours": null
+      }
+     ],
+     "source": "https://www.ispor.org/conferences-education/conferences/past-conferences/ispor-europe-2026",
+     "tip": "Pazar ön gün (kayıt + kurslar). Pzt 9 Kas resepsiyon 18–19, Sal ~19:00 bitiş, Çar 13:00 kapanış."
+    },
+    {
+     "id": "oper-matinee",
+     "dates": [
+      "2026-11-08"
+     ],
+     "start": "11:00",
+     "end": "12:30",
+     "title": "Matinee: Ariadne auf Naxos (tanıtım)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/matinee-zu-ariadne-auf-naxos/2026-11-08/"
+    },
+    {
+     "id": "kor-phil",
+     "dates": [
+      "2026-11-08"
+     ],
+     "start": "15:30",
+     "end": "18:00",
+     "title": "Österreichisch-Koreanische Philharmonie (M. Haselböck)",
+     "category": "konser",
+     "venue": "Musikverein",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://musikverein.at/konzert/oesterreichisch-koreanische-philharmonie-0011f576/"
+    },
+    {
+     "id": "disney",
+     "dates": [
+      "2026-11-08"
+     ],
+     "start": "19:00",
+     "end": "21:00",
+     "title": "Disney in Concert",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Halle D: Stadthalle'nin en büyük salonu",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/50998/Disney-in-Concert",
+     "tip": "Kapı 18:00, başlangıç 19:00."
+    }
+   ],
+   "recs": [
+    {
+     "date": "2026-11-04",
+     "time": "14:00",
+     "title": "ACV – GBTA kapanışı (14:30): otel / havalimanı transferleri",
+     "stand": "22., Platz-der-Vereinten-Nationen ggü. 2",
+     "eventId": "gbta"
+    },
+    {
+     "date": "2026-11-08",
+     "time": "16:45",
+     "title": "ACV – ISPOR kursları bitiyor (17:00), kayıt 18:00'e kadar",
+     "stand": "22., Platz-der-Vereinten-Nationen ggü. 2",
+     "eventId": "ispor"
+    }
+   ],
+   "apps": [
+    "Teklifleri araç dururken kabul et; sürerken telefona dokunmak yasak (KFG §102(3)).",
+    "Teklifi 10 saniyede tart: gerçek €/saat = (fiyat − komisyon) ÷ (alma + yolculuk + boş dönüş süresi) × 60.",
+    "Cuma 19–24: Uber + Bolt açık, etkinlik çıkışında durak. Cmt 19:30–23:30: bir app + durak. Pazar 11–18: telsiz + Uber (Pazar bütün gün +%15).",
+    "Viyana'da 'surge' tavanı var: fiyat karşılaştırma ücretinin en fazla %20 üstü olabilir.",
+    "Yolcu gelmezse: 'Angekommen'e bas, yolcuyu app üzerinden ara, ekran görüntüsü al."
+   ],
+   "mentor": "Bu hafta direksiyonda değilsin, ama 14 Kasım'dan önce en çok kullanacağın duraklara bir kez bak: Stadthalle (Hütteldorfer Straße), Musikverein (Canovagasse), Staatsoper (Kärntner Straße 51) ve ACV (Platz der Vereinten Nationen). Etkinlik çıkışında bitişten ~30 dk önce durakta ol; dolaşarak yolcu aramak yasak (LBO §15)."
+  },
+  "2026-11-09": {
+   "title": "9–15 Kasım 2026",
+   "updated": "2026-11-08",
+   "summary": "Geçiş haftası: taksi Cumartesi 14 Kasım 10:00'da başlıyor. İlk hafta sonunun yıldızları: Rathausplatz Christkindlmarkt'ın ilk hafta sonu, Cumartesi Staatsoper (21:30) + Beatrice Egli (22:00), Pazar Madama Butterfly (21:45) + kapalı gişe Tokio Hotel (22:30).",
+   "note": "Pzt–Cum taksi yok. Hafta içi etkinlikler bilgi amaçlı. Taksi vardiyaları: Cmt ve Pzr 10:00–16:00 ve 21:00–02:00.",
+   "weather": {
+    "text": "Open-Meteo model tahmini (8 Kasım): Pzt sisli, kuru, 1–10°C · Sal hafif yağmur (~1 mm), 3–8°C · Çar 1–7°C, hemen kuru · Per hafif yağmur, 5–12°C · Cum sağanak, ~23 mm, 3–9°C, rüzgâr 21 km/s'ye kadar · Cmt bulutlu, kuru, 0–7°C, rüzgâr 20 km/s'ye kadar · Pzr açık/az bulutlu, kuru, −1 ile 7°C (Pazar gecesi don/buzlanma ihtimali). Tahmin değişebilir; Cuma akşamı GeoSphere'den tekrar bak.",
+    "source": "https://api.open-meteo.com/v1/forecast?latitude=48.21&longitude=16.37&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FVienna&start_date=2026-11-09&end_date=2026-11-15"
+   },
+   "alerts": [
+    {
+     "date": "2026-11-10",
+     "type": "strike",
+     "title": "Demiryolu KV: 4. tur görüşme 10 Kasım",
+     "text": "Üç tur anlaşmasız bitti. vida, 10 Kasım'da da anlaşma olmazsa Betriebsversammlung (işyeri toplantıları) hazırlayacağını açıkladı; henüz tarih yok, grev ilan edilmedi. Olursa tren seferlerinde aksama ve istasyonlarda taksi talebi artabilir. Haberleri takip et.",
+     "source": "https://www.heute.at/s/bahn-kv-vor-entgleisung-nun-vollgas-richtung-streik-120277396"
+    },
+    {
+     "date": "2026-11-13",
+     "type": "info",
+     "title": "Rathausplatz Christkindlmarkt açılıyor",
+     "text": "13 Kasım–26 Aralık, her gün 10–22. Açılış günü akşamı ışıklandırma töreni. Senin ilk taksi hafta sonu, pazarın ilk hafta sonu.",
+     "source": "https://www.christkindlmarkt.at/besuch/"
+    },
+    {
+     "date": "2026-11-14",
+     "type": "info",
+     "title": "Viyana'da Bundesliga maçı yok (milli ara)",
+     "text": "Rapid'in sıradaki deplasman maçları 21 ve 28 Kasım'da. Milli takım Cumartesi 20:45'te Linz'de İrlanda ile oynuyor (Viyana'da değil).",
+     "source": "https://www.skrapid.at/aktuelles/2026/11/die-naechsten-termine/"
+    },
+    {
+     "date": "2026-11-15",
+     "type": "school",
+     "title": "Leopolditag (Pazar)",
+     "text": "15 Kasım Viyana'da okul tatili, ama Pazar'a denk geldiği için hafta içine etkisi yok. Pazar zaten bütün gün +%15 tarife.",
+     "source": "https://www.bildung-wien.gv.at/schulen/Schulferien-und-schulfreie-Tage/Schuljahr-2026-2027.html"
+    }
+   ],
+   "events": [
+    {
+     "id": "ispor2",
+     "autoRec": false,
+     "dates": [
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11"
+     ],
+     "start": null,
+     "end": "13:00",
+     "endNote": "kapanış Çar 11 Kas 13:00",
+     "title": "ISPOR Europe 2026 (sağlık ekonomisi kongresi)",
+     "category": "kongre",
+     "venue": "Austria Center Vienna",
+     "address": "Bruno-Kreisky-Platz 1, 1220",
+     "crowd": "~5.000",
+     "stand": {
+      "name": "22., Platz-der-Vereinten-Nationen ggü. 2",
+      "spots": 5,
+      "dist": 220,
+      "hours": null
+     },
+     "source": "https://www.ispor.org/conferences-education/conferences/past-conferences/ispor-europe-2026",
+     "tip": "Bilgi: Çarşamba 13:00 kapanışı havalimanı/otel dalgası, ama bu hafta taksi yok."
+    },
+    {
+     "id": "nico-santos",
+     "dates": [
+      "2026-11-09"
+     ],
+     "start": "19:00",
+     "end": null,
+     "title": "Nico Santos",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/en/events/all-events/50832/Nico-Santos"
+    },
+    {
+     "id": "placebo",
+     "dates": [
+      "2026-11-10"
+     ],
+     "start": "20:00",
+     "end": null,
+     "title": "Placebo – 30th Anniversary Tour",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/en/events/all-events/51343/Placebo"
+    },
+    {
+     "id": "dylan",
+     "dates": [
+      "2026-11-11",
+      "2026-11-12"
+     ],
+     "start": "20:00",
+     "end": null,
+     "title": "Bob Dylan (telefonsuz konser)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Sadece son biletler kalmış (Stadthalle)",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.ots.at/presseaussendung/OTS_20261028_OTS0044/wiener-stadthalle-event-highlights-im-november-2026",
+     "tip": "Telefonlar Yondr çantasında kilitli: çıkışta app'ten taksi çağırmak gecikir, durak avantajlı."
+    },
+    {
+     "id": "jungle",
+     "dates": [
+      "2026-11-13"
+     ],
+     "start": "19:30",
+     "end": null,
+     "title": "Jungle",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/en/events/all-events/51341/Jungle"
+    },
+    {
+     "id": "christkindl",
+     "dates": [
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15"
+     ],
+     "start": "10:00",
+     "end": "22:00",
+     "title": "Wiener Christkindlmarkt + Eistraum (açılış hafta sonu)",
+     "category": "pazar",
+     "venue": "Rathausplatz",
+     "address": "Rathausplatz, 1010",
+     "crowd": "Giriş ücretsiz; Avrupa'nın en büyük Noel pazarlarından",
+     "stand": {
+      "name": "1., Felderstraße 1A",
+      "spots": 8,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Universitätsring 2",
+       "spots": 4,
+       "dist": 240,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "8., Auerspergstraße 17-21",
+       "spots": 4,
+       "dist": 310,
+       "hours": null
+      }
+     ],
+     "source": "https://www.christkindlmarkt.at/besuch/",
+     "tip": "Her gün 10–22. Öğleden sonra sürekli talep, 22:00 kapanışta dalga. Universitätsring 2 durağı 21:30'dan sonra açık."
+    },
+    {
+     "id": "schoenbrunn2",
+     "dates": [
+      "2026-11-14",
+      "2026-11-15"
+     ],
+     "start": "10:00",
+     "end": "21:00",
+     "title": "Schönbrunn Noel pazarı",
+     "category": "pazar",
+     "venue": "Schloss Schönbrunn, Ehrenhof",
+     "address": "Schönbrunner Schloßstraße 47, 1130",
+     "crowd": "Giriş ücretsiz",
+     "stand": {
+      "name": "14., Schönbrunner Schloßbrücke",
+      "spots": 8,
+      "dist": 200,
+      "hours": null
+     },
+     "source": "https://www.weihnachtsmarkt-schoenbrunn.at/wissenswertes",
+     "tip": "Kapanış 21:00, gece vardiyası başlamadan; gündüz vardiyasında turist talebi."
+    },
+    {
+     "id": "mondovino",
+     "autoRec": false,
+     "dates": [
+      "2026-11-13",
+      "2026-11-14"
+     ],
+     "start": "15:00",
+     "end": "21:00",
+     "title": "WEIN & CO MondoVino (şarap festivali, 18+)",
+     "category": "fuar",
+     "venue": "MARX HALLE",
+     "address": "Karl-Farkas-Gasse 19, 1030",
+     "crowd": "170+ üretici",
+     "stand": {
+      "name": "3., Karl-Farkas-Gasse 19",
+      "spots": 6,
+      "dist": 270,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "3., Markhofgasse ggü. 10-12",
+       "spots": 5,
+       "dist": 890,
+       "hours": null
+      }
+     ],
+     "source": "https://marxhalle.at/events/mondo-vino-2026/",
+     "tip": "Kapanış 21:00 = gece vardiyanın başlangıcı. Şarap tadımı sonrası kimse araba kullanmaz."
+    },
+    {
+     "id": "iafor",
+     "autoRec": false,
+     "dates": [
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15"
+     ],
+     "start": null,
+     "end": null,
+     "title": "IAFOR Vienna 2026 (akademik konferans, yerinde 13–16 Kas)",
+     "category": "kongre",
+     "venue": "Austria Center Vienna",
+     "address": "Bruno-Kreisky-Platz 1, 1220",
+     "crowd": null,
+     "stand": {
+      "name": "22., Platz-der-Vereinten-Nationen ggü. 2",
+      "spots": 5,
+      "dist": 220,
+      "hours": null
+     },
+     "source": "https://www.acv.at/en/events/iafor-vienna-2026-vcah2026-vcss2026-2/",
+     "tip": "Küçük ölçekli; büyük dalga bekleme."
+    },
+    {
+     "id": "romeo-mat",
+     "dates": [
+      "2026-11-14"
+     ],
+     "start": "14:30",
+     "end": null,
+     "title": "Romeo & Julia in Concert (matine)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51184/Romeo--Julia",
+     "tip": "Bitiş saati kaynakta yok; büyük ihtimalle 16:00 vardiya sonundan sonra."
+    },
+    {
+     "id": "elisir",
+     "dates": [
+      "2026-11-14"
+     ],
+     "start": "19:00",
+     "end": "21:30",
+     "title": "L'Elisir d'amore (Donizetti)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "1., Operngasse 6-8",
+       "spots": 3,
+       "dist": 80,
+       "hours": "18–09"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/",
+     "tip": "Gece vardiyasının ilk çıkışı: 21:00'de doğrudan buraya."
+    },
+    {
+     "id": "egli",
+     "dates": [
+      "2026-11-14"
+     ],
+     "start": "19:00",
+     "end": "22:00",
+     "title": "Beatrice Egli – Tanzen, Lachen, Leben",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Halle D: Stadthalle'nin en büyük salonu",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://stadthalle.com/de/events/alle-events/50967",
+     "tip": "Tahmini bitiş 22:00 (arası dahil). Aynı akşam Halle F'de Romeo & Julia 19:30 (bitiş kaynakta yok): çıkışlar üst üste gelebilir."
+    },
+    {
+     "id": "romeo-eve",
+     "dates": [
+      "2026-11-14"
+     ],
+     "start": "19:30",
+     "end": null,
+     "title": "Romeo & Julia in Concert (akşam)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/de/events/alle-events/51184/Romeo--Julia"
+    },
+    {
+     "id": "kh-matinee",
+     "dates": [
+      "2026-11-15"
+     ],
+     "start": "11:00",
+     "end": "13:00",
+     "title": "Wiener KammerOrchester / Daniel Ottensamer / de Vriend (matine)",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "1., Lothringerstraße ggü. 13",
+      "spots": 4,
+      "dist": 150,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "3., Lisztstraße 3",
+       "spots": 9,
+       "dist": 160,
+       "hours": null
+      },
+      {
+       "name": "3., Johannesgasse 28",
+       "spots": 3,
+       "dist": 140,
+       "hours": null
+      }
+     ],
+     "source": "https://konzerthaus.at/de/programm-und-karten/wiener-kammerorchester-daniel-ottensamer-de-vriend/63830",
+     "tip": "Pazar öğlen, gündüz vardiyanın içinde. Lothringerstraße ggü. 11 sadece 19–07 açık, ona gitme."
+    },
+    {
+     "id": "mv-tonk",
+     "dates": [
+      "2026-11-15"
+     ],
+     "start": "15:30",
+     "end": null,
+     "title": "Tonkünstler-Orchester / Fabien Gabel / Anastasia Kobekina",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://bachtrack.com/concert-event/tonkunstler-orchester-tonkunstler-orchester-musikverein-grosser-saal-15-november-2026/443837",
+     "tip": "Bitiş kaynakta yok; büyük ihtimalle 16:00'dan sonra. Varış (15:00–15:30) tarafı daha işine yarar."
+    },
+    {
+     "id": "butterfly",
+     "dates": [
+      "2026-11-15"
+     ],
+     "start": "19:00",
+     "end": "21:45",
+     "title": "Madama Butterfly (Puccini)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "1., Operngasse 6-8",
+       "spots": 3,
+       "dist": 80,
+       "hours": "18–09"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/madama-butterfly/2026-11-15/"
+    },
+    {
+     "id": "tokio",
+     "dates": [
+      "2026-11-15"
+     ],
+     "start": "19:30",
+     "end": "22:30",
+     "title": "Tokio Hotel – Arena Tour 2026 (kapalı gişe)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Kapalı gişe (Stadthalle)",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/50948/Tokio-Hotel",
+     "tip": "Kapı 18:30, destek grubu 19:30, tahmini bitiş 22:30. Pazar gecesi + tarife +%15."
+    }
+   ],
+   "recs": [
+    {
+     "date": "2026-11-14",
+     "time": "10:00",
+     "title": "İlk vardiya: app'leri aç, Hauptbahnhof durağında başla (Cumartesi sabahı tren varışları)",
+     "stand": "10., Am Hauptbahnhof ggü. 3"
+    },
+    {
+     "date": "2026-11-14",
+     "time": "14:00",
+     "title": "Christkindlmarkt ilk Cumartesi: öğleden sonra kalabalığı",
+     "stand": "1., Felderstraße 1A",
+     "eventId": "christkindl"
+    },
+    {
+     "date": "2026-11-14",
+     "time": "21:00",
+     "title": "Gece vardiyası açılışı: Staatsoper (21:30 bitiş). Alternatif: MondoVino kapanışı (21:00)",
+     "stand": "1., Kärntner Straße 51 / 53-55",
+     "eventId": "elisir"
+    },
+    {
+     "date": "2026-11-15",
+     "time": "14:00",
+     "title": "Pazar öğleden sonra: hafta sonu dönüş trenleri (tahmin, kendi verinle doğrula)",
+     "stand": "10., Am Hauptbahnhof ggü. 3"
+    },
+    {
+     "date": "2026-11-15",
+     "time": "22:00",
+     "title": "Butterfly'dan boş kalırsan: Tokio Hotel çıkışı (22:30)",
+     "stand": "15., Hütteldorfer Straße",
+     "eventId": "tokio"
+    }
+   ],
+   "apps": [
+    "İlk hafta sonu: Uber, Bolt ve FreeNow'u birlikte aç, ama durakta sıradayken gelen app teklifini kabul edersen sıradan çık; iki kanalı aynı anda tutma.",
+    "Her yolculuğu panelde kaydet (km, süre, app, ücret). İlk iki vardiyanın €/saat verisi, gelecek haftanın planını kuracak.",
+    "Pazar bütün gün ve her gece 23:00–06:00 arası taksimetre +%15 (wien.gv.at): Pazar gecesi Butterfly + Tokio Hotel çıkışlarında taksimetreli durak işi, sabit fiyatlı app teklifinden genelde iyidir (kendi verinle doğrula)."
+   ],
+   "mentor": "İlk hafta sonunda hız değil ritim kazan, evlat. Cumartesi gece önce Oper'e git: 21:30'da 15 araçlık durak boşalır, opera seyircisi kısa ve iyi yolcu. Pazar da aynı sıra: Butterfly 21:45, sonra Tokio Hotel 22:30. İki çıkışı üst üste yakalamaya çalışma; ilkinde yolcu alırsan ikincisini bırak. Pazar gecesi 02:00'ye doğru sıfırın altına iniyor: köprü ve tramvay raylarında yavaş ol."
+  },
+  "2026-11-16": {
+   "title": "16–22 Kasım 2026",
+   "updated": "2026-11-15",
+   "summary": "İlk tam taksi haftan. Gecelerin yıldızı Stadthalle: Çarşamba Pitbull (22:15) + The Dark Tenor (22:30), Perşembe KoRn (23:05). Cuma Belvedere, Maria-Theresien-Platz ve Riesenradplatz Noel pazarları açılıyor; Cumartesi ACV'de UNWG Charity Bazaar (10–17) ve hafta sonu Messe'de Vienna Comic Con; Pazar Staatsoper'da Ariadne auf Naxos prömiyeri (21:15).",
+   "note": "Pazartesi vardiya yok. Salı vardiya 10:00–11:30 ve 21:00–02:00. Çarşamba–Pazar: 10:00–16:00 ve 21:00–02:00. Öneriler sadece bu pencerelerin içinde.",
+   "weather": {
+    "text": "Open-Meteo model tahmini (15 Kasım): Pzt kuru, 2–10°C · Sal hafif yağmur (~1,5 mm), 7–13°C · Çar hafif yağmur (~1 mm), 8–14°C, rüzgâr 27 km/s'ye kadar · Per hafif yağmur (~0,6 mm), 10–15°C, mevsime göre ılık · Cum hafif yağmur (~1,5 mm), 9–14°C, rüzgâr 22 km/s · Cmt ~1,7 mm, 3–11°C, rüzgâr 28 km/s'ye kadar (soğuma başlıyor) · Pzr kapalı, kuru, 1–5°C. Kar beklenmiyor. Yağmurlu akşamlar taksi talebini artırır; tahmin değişebilir, Cuma GeoSphere'den tekrar bak.",
+    "source": "https://api.open-meteo.com/v1/forecast?latitude=48.21&longitude=16.37&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max&timezone=Europe%2FVienna&start_date=2026-11-16&end_date=2026-11-22"
+   },
+   "alerts": [
+    {
+     "date": "2026-11-18",
+     "type": "strike",
+     "title": "Demiryolu KV: 5. tur 18 Kasım",
+     "text": "10 Kasım'daki 4. tur da anlaşmasız bitti; iki taraf 18 Kasım'da paket anlaşma hedefliyor. Grev ilan edilmedi. Anlaşma olmazsa vida, Betriebsversammlung'lar hazırlıyor (Salzburg'da 24 Kasım konuşuluyor, yani bu haftanın dışında). Bu hafta tren aksaması beklenmiyor; Çarşamba akşamı sonucu kontrol et.",
+     "source": "https://www.vida.at/de/artikel/eisenbahn/2026/kollektivvertragsverhandlung-eisenbahn-2026"
+    },
+    {
+     "date": "2026-11-16",
+     "type": "traffic",
+     "title": "Salztorbrücke araçlara kapalı (10.01.2028'e kadar)",
+     "text": "1. bölgeye giriş Roßauer Brücke'den, 2. bölgeye çıkış Augartenbrücke / Marienbrücke'den. Schwedenplatz–Leopoldstadt rotalarında hesaba kat.",
+     "source": "https://www.wko.at/wien/verkehr-betriebsstandort/verkehrsinfo-nr.-95-im-november-2026"
+    },
+    {
+     "date": "2026-11-16",
+     "type": "traffic",
+     "title": "Ottakringer Straße 114–116: gece raylı iş (20:00–05:00)",
+     "text": "Tek şerit, personelle dönüşümlü geçiş (31.01.2027'ye kadar). Gece vardiyasında 16. bölgede bu kısmı atla.",
+     "source": "https://www.wko.at/wien/verkehr-betriebsstandort/verkehrsinfo-nr.-95-im-november-2026"
+    },
+    {
+     "date": "2026-11-20",
+     "type": "info",
+     "title": "Noel pazarları tam kapasiteye geçiyor",
+     "text": "20 Kasım'da Maria-Theresien-Platz Weihnachtsdorf, Schloss Belvedere ve Riesenradplatz Wintermarkt açılıyor. Stadt Wien: 20 Kasım'dan itibaren pazarlar büyük ölçüde tam faaliyette (15 pazar, 814 stant).",
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte"
+    },
+    {
+     "date": "2026-11-22",
+     "type": "info",
+     "title": "Pazar: bütün gün yüksek tarife",
+     "text": "Pazar ve bayramlarda tüm gün gece/bayram tarifesi (+%15). Bu hafta resmî tatil ve okul tatili yok.",
+     "source": "https://www.wien.gv.at/wirtschaft/taxi-gewerbe"
+    }
+   ],
+   "events": [
+    {
+     "id": "christkindl3",
+     "dates": [
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22"
+     ],
+     "start": "10:00",
+     "end": "22:00",
+     "title": "Wiener Christkindlmarkt (Rathausplatz)",
+     "category": "pazar",
+     "venue": "Rathausplatz",
+     "address": "Rathausplatz, 1010",
+     "crowd": "97 stant (Marktamt)",
+     "stand": {
+      "name": "1., Felderstraße 1A",
+      "spots": 8,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Universitätsring 2",
+       "spots": 4,
+       "dist": 240,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "8., Auerspergstraße 17-21",
+       "spots": 4,
+       "dist": 310,
+       "hours": null
+      }
+     ],
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Her gün 10–22. 22:00 kapanışı gece vardiyanın içinde; özellikle Cuma ve Cumartesi."
+    },
+    {
+     "id": "kabarett",
+     "dates": [
+      "2026-11-16",
+      "2026-11-17"
+     ],
+     "start": "19:30",
+     "end": "22:15",
+     "title": "20. Kabarettgipfel (TV kaydı)",
+     "category": "diğer",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51336/20-Kabarettgipfel",
+     "tip": "Stadthalle: tahmini bitiş 22:15 (ara dahil). Pazartesi vardiya yok; Salı gece vardiyasında."
+    },
+    {
+     "id": "mphil",
+     "dates": [
+      "2026-11-16",
+      "2026-11-17"
+     ],
+     "start": "19:30",
+     "end": null,
+     "title": "Münchner Philharmoniker / Lahav Shani",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://musikverein.at/wp-content/uploads/2026/09/8_MVZ_November-2026_Kalendarium.pdf",
+     "tip": "Bitiş kaynakta yok; tipik senfoni konseri ~21:30 civarı biter (teyitsiz)."
+    },
+    {
+     "id": "elisir2",
+     "dates": [
+      "2026-11-17"
+     ],
+     "start": "20:00",
+     "end": "22:30",
+     "title": "L'Elisir d'amore (Donizetti)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "1., Operngasse 6-8",
+       "spots": 3,
+       "dist": 80,
+       "hours": "18–09"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/"
+    },
+    {
+     "id": "goed",
+     "autoRec": false,
+     "dates": [
+      "2026-11-17"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Bundeskongress GÖD 2026 + 27. Baumpflegetagung",
+     "category": "kongre",
+     "venue": "Austria Center Vienna",
+     "address": "Bruno-Kreisky-Platz 1, 1220",
+     "crowd": null,
+     "stand": {
+      "name": "22., Platz-der-Vereinten-Nationen ggü. 2",
+      "spots": 5,
+      "dist": 220,
+      "hours": null
+     },
+     "source": "https://www.acv.at/en/events/",
+     "tip": "Saatler ve katılım kaynakta yok; ulusal kongre, kısa sabah vardiyanda (10–11:30) şans eseri iş çıkabilir, özel olarak gitmeye değmez."
+    },
+    {
+     "id": "pitbull",
+     "dates": [
+      "2026-11-18"
+     ],
+     "start": "19:30",
+     "end": "22:15",
+     "title": "Pitbull (özel konuk: Lil Jon)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Stadthalle sayfasında şu an bilet yok (kapalı gişe olabilir, teyitsiz); Halle D en büyük salon",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51308/Pitbull",
+     "tip": "Kapı 18:00, destek grubu 19:30, tahmini bitiş 22:15, 22:30'dan itibaren E-Box'ta after party (bir kısmı geç çıkar)."
+    },
+    {
+     "id": "darktenor",
+     "dates": [
+      "2026-11-18"
+     ],
+     "start": "20:00",
+     "end": "22:30",
+     "title": "The Dark Tenor – Symphonica",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51218/The-Dark-Tenor",
+     "tip": "Tahmini bitiş 22:30 (ara dahil): Pitbull'dan 15 dk sonra, ikinci dalga."
+    },
+    {
+     "id": "butterfly2",
+     "dates": [
+      "2026-11-18",
+      "2026-11-20"
+     ],
+     "start": "19:00",
+     "end": "21:45",
+     "title": "Madama Butterfly (Puccini)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "1., Operngasse 6-8",
+       "spots": 3,
+       "dist": 80,
+       "hours": "18–09"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/"
+    },
+    {
+     "id": "meet",
+     "autoRec": false,
+     "dates": [
+      "2026-11-18",
+      "2026-11-19"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Meet 2026 (tiyatro teknolojisi fuarı, OETHG)",
+     "category": "fuar",
+     "venue": "Messe Wien, Halle D",
+     "address": "Messeplatz 1, 1020",
+     "crowd": null,
+     "stand": {
+      "name": "2., Ausstellungsstraße 25",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "2., Ausstellungsstraße ggü. 57 ggü. 63",
+       "spots": 14,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://vieconcenter.at/events",
+     "tip": "Küçük meslek fuarı; saatler kaynakta yok. Büyük dalga bekleme."
+    },
+    {
+     "id": "korn",
+     "dates": [
+      "2026-11-19"
+     ],
+     "start": "20:00",
+     "end": "23:05",
+     "title": "KoRn",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Stadthalle sayfasında şu an bilet yok (kapalı gişe olabilir, teyitsiz)",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51330/KoRn",
+     "tip": "Kapı 18:30, destek 20:00, tahmini bitiş 23:05: gece tarifesi (23:00 sonrası +%15) başlamış olur."
+    },
+    {
+     "id": "herzog",
+     "dates": [
+      "2026-11-19"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Herzog & Polster (kapalı gişe)",
+     "category": "diğer",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Ausverkauft (Stadthalle)",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/de/events/alle-events/51536/Herzog-amp-Polster",
+     "tip": "Saat kaynakta bulunamadı. Aynı akşam KoRn ile birlikte Stadthalle'de iki salon dolu."
+    },
+    {
+     "id": "elisir3",
+     "dates": [
+      "2026-11-19"
+     ],
+     "start": "19:30",
+     "end": "22:00",
+     "title": "L'Elisir d'amore (Donizetti)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/"
+    },
+    {
+     "id": "rco",
+     "dates": [
+      "2026-11-19",
+      "2026-11-20"
+     ],
+     "start": "19:30",
+     "end": null,
+     "title": "Royal Concertgebouw Orchestra / Klaus Mäkelä",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://musikverein.at/wp-content/uploads/2026/09/8_MVZ_November-2026_Kalendarium.pdf",
+     "tip": "Per: Mahler 7 (uzun eser, geç biter); Cum: Dvořák 7 + Bartók 'Herzog Blaubarts Burg'. Bitiş kaynakta yok."
+    },
+    {
+     "id": "xmas-new",
+     "autoRec": false,
+     "dates": [
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22"
+     ],
+     "start": "11:00",
+     "end": null,
+     "title": "Açılan pazarlar: Weihnachtsdorf Maria-Theresien-Platz + K&K Belvedere + Wintermarkt Riesenradplatz",
+     "category": "pazar",
+     "venue": "Maria-Theresien-Platz / Schloss Belvedere / Riesenradplatz",
+     "address": "1010 / Prinz-Eugen-Straße 27, 1030 / Riesenradplatz, 1020",
+     "crowd": null,
+     "stand": {
+      "name": "1., Burgring 5",
+      "spots": 6,
+      "dist": 150,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "3., Prinz-Eugen-Straße 60 (Belvedere)",
+       "spots": 5,
+       "dist": 100,
+       "hours": "8–18"
+      },
+      {
+       "name": "3., Fasangasse 35-37 (Belvedere)",
+       "spots": 6,
+       "dist": 370,
+       "hours": null
+      },
+      {
+       "name": "2., Ausstellungsstraße ggü. Johann-Fürst-Platz (Prater)",
+       "spots": 10,
+       "dist": 150,
+       "hours": null
+      }
+     ],
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Maria-Theresien-Platz Cum 11–21, Cmt–Pzr 11–22; Riesenradplatz Cum 12–22, Cmt–Pzr 11–22. Belvedere hafta sonu kapanışı kaynaklarda çelişkili (wien.gv.at 23:00, ORF 21:00): teyitsiz."
+    },
+    {
+     "id": "unwg",
+     "dates": [
+      "2026-11-21"
+     ],
+     "start": "10:00",
+     "end": "17:00",
+     "title": "UNWG International Festival – Charity Bazaar",
+     "category": "pazar",
+     "venue": "Austria Center Vienna",
+     "address": "Bruno-Kreisky-Platz 1, 1220",
+     "crowd": "Viyana'nın en büyük uluslararası hayır çarşısı, ~80 ülke, giriş ücretsiz (ACV)",
+     "stand": {
+      "name": "22., Platz-der-Vereinten-Nationen ggü. 2",
+      "spots": 5,
+      "dist": 220,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "22., Platz-der-Vereinten-Nationen Wagramer Straße",
+       "spots": 6,
+       "dist": 260,
+       "hours": null
+      }
+     ],
+     "source": "https://unwg.unvienna.org/unwg/en/program_of_month.html",
+     "tip": "Diplomat/uluslararası topluluk: alışveriş torbalı, erken ayrılanlar 13–16 arası. 17:00 kapanış vardiya dışı."
+    },
+    {
+     "id": "viecc",
+     "autoRec": false,
+     "dates": [
+      "2026-11-21",
+      "2026-11-22"
+     ],
+     "start": "10:00",
+     "end": "20:00",
+     "endNote": "Cmt 10–20, Pzr 10–18",
+     "title": "VIECC Vienna Comic Con",
+     "category": "fuar",
+     "venue": "Messe Wien, Halle A + B + Congress Center",
+     "address": "Messeplatz 1, 1020",
+     "crowd": "42.000 m² alan (VIECC); VIP biletler tükendi",
+     "stand": {
+      "name": "2., Ausstellungsstraße 25",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "2., Ausstellungsstraße ggü. 57 ggü. 63",
+       "spots": 14,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.viecc.com/",
+     "tip": "Kitle genç, çoğu U2 ile gelir. Kapanışlar (Cmt 20:00, Pzr 18:00) vardiya dışı; gündüz kostüm/büyük çantalı ziyaretçi ve Prater Wintermarkt ile birleşen talep."
+    },
+    {
+     "id": "luisa",
+     "dates": [
+      "2026-11-21"
+     ],
+     "start": "19:00",
+     "end": "22:00",
+     "title": "Luisa Miller (Verdi)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/"
+    },
+    {
+     "id": "gregorian",
+     "dates": [
+      "2026-11-21"
+     ],
+     "start": "20:00",
+     "end": "21:45",
+     "title": "Gregorian",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51277/Gregorian",
+     "tip": "Tahmini bitiş 21:45. Orta yaş seyirci, taksi oranı yüksek olur (tahmin)."
+    },
+    {
+     "id": "fak-rbs",
+     "dates": [
+      "2026-11-22"
+     ],
+     "start": "17:00",
+     "end": "18:55",
+     "endNote": "tahmini",
+     "title": "FK Austria Wien – FC Red Bull Salzburg (Bundesliga)",
+     "category": "spor",
+     "venue": "Generali-Arena",
+     "address": "Horrplatz 1, 1100",
+     "crowd": null,
+     "stand": {
+      "name": "10., Absberggasse 53",
+      "spots": 3,
+      "dist": 510,
+      "hours": "6–20"
+     },
+     "alt": [
+      {
+       "name": "10., Klausenburger Straße / Favoritenstraße 24-26",
+       "spots": 7,
+       "dist": 820,
+       "hours": null
+      }
+     ],
+     "source": "https://fk-austria.at/news/tickets-f%C3%BCr-alle-austria-spiele-bis-zur-winterpause-erh%C3%A4ltlich",
+     "tip": "Bilgi: kapılar 15:30, maç sonu vardiya dışı. Gästesektor kapalı. Rapid bu hafta deplasmanda."
+    },
+    {
+     "id": "ariadne",
+     "dates": [
+      "2026-11-22"
+     ],
+     "start": "19:00",
+     "end": "21:15",
+     "title": "Ariadne auf Naxos – PRÖMİYER (R. Strauss, şef Franz Welser-Möst)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": "Prömiyer akşamı",
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "1., Operngasse 6-8",
+       "spots": 3,
+       "dist": 80,
+       "hours": "18–09"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/",
+     "tip": "Pazar = bütün gün +%15. Gece vardiyasını doğrudan burada aç."
+    },
+    {
+     "id": "akphil",
+     "dates": [
+      "2026-11-22"
+     ],
+     "start": "19:30",
+     "end": null,
+     "title": "Wiener Akademische Philharmonie / Johannes Beranek",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://musikverein.at/wp-content/uploads/2026/09/8_MVZ_November-2026_Kalendarium.pdf",
+     "tip": "Bitiş kaynakta yok; Ariadne'den (21:15) sonra yedek seçenek."
+    }
+   ],
+   "recs": [
+    {
+     "date": "2026-11-17",
+     "time": "21:00",
+     "title": "Kısa gün sonrası gece: önce Stadthalle Kabarettgipfel (22:15), boş kalırsan Oper L'Elisir (22:30)",
+     "stand": "15., Hütteldorfer Straße",
+     "eventId": "kabarett"
+    },
+    {
+     "date": "2026-11-18",
+     "time": "21:45",
+     "title": "Haftanın çifte çıkışı: Pitbull 22:15 + Dark Tenor 22:30. 21:00'de Butterfly (21:45) ile başla, sonra Stadthalle'ye geç",
+     "stand": "15., Gablenzgasse 5-7",
+     "eventId": "pitbull"
+    },
+    {
+     "date": "2026-11-19",
+     "time": "21:30",
+     "title": "Oper L'Elisir (22:00) → ardından KoRn (23:05) için Stadthalle'ye 22:35'te yerleş",
+     "stand": "1., Kärntner Straße 51 / 53-55",
+     "eventId": "elisir3"
+    },
+    {
+     "date": "2026-11-20",
+     "time": "14:00",
+     "title": "Yeni açılan pazarlar: Maria-Theresien-Platz / Belvedere öğleden sonra turist talebi",
+     "stand": "1., Burgring 5",
+     "eventId": "xmas-new"
+    },
+    {
+     "date": "2026-11-20",
+     "time": "21:30",
+     "title": "Cuma gecesi: Christkindlmarkt kapanışı (22:00), öncesinde Butterfly (21:45)",
+     "stand": "1., Felderstraße 1A",
+     "eventId": "christkindl3"
+    },
+    {
+     "date": "2026-11-21",
+     "time": "10:00",
+     "title": "UNWG Bazaar açılışı (ACV) ve Comic Con (Messe) varışları: gündüzü 22. ve 2. bölgede aç",
+     "stand": "22., Platz-der-Vereinten-Nationen ggü. 2",
+     "eventId": "unwg"
+    },
+    {
+     "date": "2026-11-21",
+     "time": "21:15",
+     "title": "Cumartesi gece: Gregorian (21:45) → Luisa Miller (22:00) → Christkindlmarkt (22:00); birini seç, ikincisini zorlama",
+     "stand": "15., Hütteldorfer Straße",
+     "eventId": "gregorian"
+    },
+    {
+     "date": "2026-11-22",
+     "time": "12:00",
+     "title": "Pazar öğle (+%15 bütün gün): Comic Con + Prater Wintermarkt, sonra şehir merkezi pazarları",
+     "stand": "2., Ausstellungsstraße ggü. Johann-Fürst-Platz",
+     "eventId": "viecc"
+    },
+    {
+     "date": "2026-11-22",
+     "time": "21:00",
+     "title": "Gece vardiyasını Ariadne prömiyerinde aç (21:15)",
+     "stand": "1., Kärntner Straße 51 / 53-55",
+     "eventId": "ariadne"
+    }
+   ],
+   "apps": [
+    "Stadthalle çıkışlarında (Çar, Per) Hütteldorfer Straße durağı sadece 5 araçlık: dolu ise Gablenzgasse 5-7'de (7 yer) bekle ve app'leri açık tut. Durak sırasındayken app teklifini kabul edersen sıradan çık; iki kanalı aynı anda tutma.",
+    "Gece 23:00'ten sonra ve Pazar bütün gün taksimetre +%15 (wien.gv.at). KoRn (23:05) ve Pazar akşamı çıkışlarında taksimetreli durak işi ile app'in sabit fiyat teklifini karşılaştır; ilk haftanın kayıtlarıyla hangisinin daha iyi olduğunu gör.",
+    "İlk hafta sonu verini panelde kaydettiysen bu hafta her vardiyanın sonunda €/saat'i not et: Çarşamba–Perşembe Stadthalle geceleri ile normal bir Salı gecesini karşılaştır."
+   ],
+   "mentor": "Bu hafta Stadthalle senin ekmek teknen, evlat. Çarşamba ve Perşembe gece bitişten 15–30 dakika önce orada ol, ama 5 araçlık Hütteldorfer Straße dolmuşsa kapının önünde dönüp durma: Gablenzgasse'de bekle, app açık kalsın. Bir çıkışta yolcu aldıysan ikinci dalgayı kovalama, yolculuğu düzgün bitir. Yağmurlu akşamlarda insanlar yürümek istemez, bu senin lehine. Pazar soğuyor, 1°C'ye iniyor: 02:00'de eve dönerken köprülerde yavaş ol."
+  },
+  "2026-11-30": {
+   "title": "30 Kasım – 6 Aralık 2026",
+   "updated": "2026-11-29",
+   "summary": "Soğuk bir Advent haftası: geceler -5/-6°C, Perşembe donan yağmur (Glatteis) riski. Haftanın en güçlü gecesi Cuma: Stadthalle'de BAP + Parov Stelar (23:00) aynı anda. Cumartesi Krampustag: Rapid–LASK (19:30), Staatsoper Ariadne (21:15) ve gece yarısından sonra Schlagernacht çıkışı. Çarşamba Konzerthaus'ta Netrebko (~21:30). Demiryolu KV imzalandı, grev yok.",
+   "note": "Pazartesi vardiya yok. ⚠️ Pazartesi 30 Kasım: Konzessionsprüfung 2027/1 kayıt son günü (MA 63). Salı vardiya 10:00–11:30 ve 21:00–02:00. Çarşamba–Pazar: 10:00–16:00 ve 21:00–02:00. Öneriler sadece bu pencerelerin içinde.",
+   "weather": {
+    "text": "Open-Meteo model tahmini (29 Kasım): Pzt kapalı, -2/1°C · Sal kapalı, -5/0°C · Çar parçalı bulutlu, -7/-3°C (haftanın en soğuk gecesi) · Per hafif DONAN YAĞMUR (~1,2 mm), -7/2°C → Glatteis riski, sabah ve gece yollar buz olabilir · Cum kapalı, -1/2°C · Cmt kapalı, -2/2°C · Pzr kırağılı sis, -5/-2°C. Kar beklenmiyor. Soğuk ve kaygan havada insanlar yürümek ve durakta beklemek istemez: talep artar. Tahmin değişebilir, Çarşamba akşamı GeoSphere'den tekrar bak.",
+    "source": "https://api.open-meteo.com/v1/forecast?latitude=48.21&longitude=16.37&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe%2FVienna&start_date=2026-11-30&end_date=2026-12-06"
+   },
+   "alerts": [
+    {
+     "date": "2026-11-30",
+     "type": "info",
+     "title": "Demiryolu KV imzalandı: grev yok",
+     "text": "vida ve işverenler 18 Kasım'da 2 yıllık sözleşmede anlaştı; yeni KV 1 Aralık'ta yürürlüğe giriyor. Bu hafta ÖBB grevi beklenmiyor.",
+     "source": "https://www.vida.at/de/artikel/eisenbahn/2026/kollektivvertragsverhandlung-eisenbahn-2026"
+    },
+    {
+     "date": "2026-12-03",
+     "type": "traffic",
+     "title": "Perşembe: donan yağmur / Glatteis riski",
+     "text": "Model ~1,2 mm donan yağmur ve -7°C gece gösteriyor. Köprüler, Gürtel rampaları ve Ring'de fren mesafesini iki katına çıkar. Yürüyüşe kimse çıkmak istemez: Perşembe gecesi talep yüksek olabilir.",
+     "source": "https://api.open-meteo.com/v1/forecast?latitude=48.21&longitude=16.37&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FVienna&start_date=2026-12-03&end_date=2026-12-03"
+    },
+    {
+     "date": "2026-12-01",
+     "type": "traffic",
+     "title": "Rechte Wienzeile 69–79 tek şerit (09–15)",
+     "text": "1 Aralık'tan itibaren yaklaşık 3 hafta, 09:00–15:00 arası tek şerit (5. bölge). Sabah vardiyasında Naschmarkt–Pilgramgasse arasını atla.",
+     "source": "https://www.wko.at/wien/verkehr-betriebsstandort/verkehrsinfo-nr.-99-im-november-2026"
+    },
+    {
+     "date": "2026-12-02",
+     "type": "traffic",
+     "title": "Jeneweingasse (21.) tek şerit, 2–11 Aralık",
+     "text": "Anton-Bosch-Gasse ile Christian-Bucher-Gasse arası, dönüşümlü geçiş.",
+     "source": "https://www.wko.at/wien/verkehr-betriebsstandort/verkehrsinfo-nr.-99-im-november-2026"
+    },
+    {
+     "date": "2026-11-30",
+     "type": "disruption",
+     "title": "U3/U4 düzensiz aralıklar (teyit edilmedi)",
+     "text": "Üçüncü taraf bir servis, araç arızaları nedeniyle U3 ve U4'ün 29 Aralık'a kadar düzensiz aralıklarla çalıştığını yazıyor. Wiener Linien'den teyit edilmedi.",
+     "source": "https://buses.app/at/vienna/service-updates"
+    },
+    {
+     "date": "2026-12-05",
+     "type": "info",
+     "title": "Krampustag (5 Ara) ve Nikolaus (6 Ara)",
+     "text": "Viyana'da büyük bir Krampuslauf ilan edilmedi. Pazar 19:00'dan itibaren Schloss Neugebäude'de (11.) Perchtenlauf var; Nikolo ziyaretleri küçük pazarlarda (Brunnenmarkt Per 17:00, Hütteldorfer Straße Cum 14:00).",
+     "source": "https://www.viennainside.at/tradition/advent/krampus-und-perchtenlaeufe-in-wien-2026/"
+    },
+    {
+     "date": "2026-12-06",
+     "type": "holiday",
+     "title": "Pazar bütün gün yüksek tarife; önümüzdeki Salı tatil",
+     "text": "Pazar ve bayramlarda bütün gün gece/bayram tarifesi (+%15). Salı 8 Aralık Mariä Empfängnis resmî tatil (gelecek hafta); Pazartesi 7 Aralık birçok kişi için köprü günü, yani bu hafta sonu uzun hafta sonu havasında. Okul tatili yok (Noel tatili 24 Aralık'ta başlıyor).",
+     "source": "https://www.bildung-wien.gv.at/schulen/Schulferien-und-schulfreie-Tage/Schuljahr-2026-2027.html"
+    }
+   ],
+   "events": [
+    {
+     "id": "christkindl4",
+     "dates": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+     ],
+     "start": "10:00",
+     "end": "22:00",
+     "title": "Wiener Christkindlmarkt (Rathausplatz)",
+     "category": "pazar",
+     "venue": "Rathausplatz",
+     "address": "Rathausplatz, 1010",
+     "crowd": "97 stant (Stadt Wien)",
+     "stand": {
+      "name": "1., Felderstraße 1A",
+      "spots": 8,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Universitätsring 2",
+       "spots": 4,
+       "dist": 240,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "8., Auerspergstraße 17-21",
+       "spots": 4,
+       "dist": 310,
+       "hours": null
+      }
+     ],
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Her gün 10–22. 22:00 kapanışı her gece vardiyanın içinde; Cuma ve Cumartesi en kalabalık."
+    },
+    {
+     "id": "xmas-city",
+     "autoRec": false,
+     "dates": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+     ],
+     "start": "10:00",
+     "end": "22:00",
+     "title": "Şehir merkezi Noel pazarları: Am Hof, Maria-Theresien-Platz, Spittelberg, Stephansplatz",
+     "category": "pazar",
+     "venue": "1. ve 7. bölge",
+     "address": "Am Hof / Maria-Theresien-Platz / Spittelberg, 1010–1070",
+     "crowd": "Am Hof 76, Maria-Theresien-Platz 44, Spittelberg 122, Stephansplatz 44 stant (Stadt Wien)",
+     "stand": {
+      "name": "1., Am Hof ggü. 3-4",
+      "spots": 7,
+      "dist": 30,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Burgring 5",
+       "spots": 6,
+       "dist": 170,
+       "hours": null
+      },
+      {
+       "name": "7., Stiftgasse 21",
+       "spots": 5,
+       "dist": 120,
+       "hours": null
+      }
+     ],
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Kapanışlar: Stephansplatz 21:00, Spittelberg 21:30, Maria-Theresien-Platz Cum–Cmt 22:00 (diğer günler 21:00), Am Hof 22:00. Spittelberg hafta içi 14:00'te açılıyor."
+    },
+    {
+     "id": "argiros",
+     "dates": [
+      "2026-11-30"
+     ],
+     "start": "20:00",
+     "end": "22:00",
+     "title": "Konstantinos Argiros",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/de/events/alle-events/51484/Konstantinos-Argiros",
+     "tip": "Pazartesi vardiya yok; sadece bilgi."
+    },
+    {
+     "id": "luisa",
+     "dates": [
+      "2026-11-30"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Luisa Miller (Verdi)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/luisa-miller/2026-11-30/",
+     "tip": "Vardiya yok; saat bu sayfada okunamadı (teyit edilmedi)."
+    },
+    {
+     "id": "garvey",
+     "dates": [
+      "2026-12-01"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Rea Garvey's Christmas Calling",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51242/Rea-Garveys-Christmas-Calling",
+     "tip": "Kapı 18:30, tahmini bitiş 21:30 (ara dahil, Stadthalle). Gece vardiyasını doğrudan burada aç."
+    },
+    {
+     "id": "ariadne1",
+     "dates": [
+      "2026-12-01"
+     ],
+     "start": "19:00",
+     "end": "21:15",
+     "title": "Ariadne auf Naxos (R. Strauss)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "1., Operngasse 6-8",
+       "spots": 3,
+       "dist": 80,
+       "hours": "18–09"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/ariadne-auf-naxos/2026-12-01/"
+    },
+    {
+     "id": "zarewitsch",
+     "dates": [
+      "2026-12-01"
+     ],
+     "start": "20:00",
+     "end": "21:45",
+     "title": "Der Zarewitsch (Lehár)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": null,
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 120,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "9., Nußdorfer Straße ggü. 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+    },
+    {
+     "id": "kidjo",
+     "dates": [
+      "2026-12-01"
+     ],
+     "start": "20:30",
+     "end": "22:00",
+     "title": "Angélique Kidjo – »Hope«",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": "Restkarten (Konzerthaus)",
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 120,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Lothringerstraße ggü. 11",
+       "spots": 5,
+       "dist": 140,
+       "hours": "19–07"
+      }
+     ],
+     "source": "https://konzerthaus.at/de/programm-und-karten/angelique-kidjo/63956",
+     "tip": "20:30–ca. 22:00, arasız (Konzerthaus)."
+    },
+    {
+     "id": "philbuch",
+     "dates": [
+      "2026-12-01",
+      "2026-12-02"
+     ],
+     "start": "19:30",
+     "end": "21:45",
+     "endNote": "tahmini (üç piyano konçertosu + ara)",
+     "title": "Wiener Philharmoniker / Rudolf Buchbinder",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Kärntner Ring ggü. Canovagasse",
+       "spots": 2,
+       "dist": 100,
+       "hours": null
+      }
+     ],
+     "source": "https://musikverein.at/wp-content/uploads/2026/10/9_MVZ_Dezember-2026_Kalendarium.pdf",
+     "tip": "Başlangıç 19:30 kaynakta; bitiş kaynakta yok (teyit edilmedi). Konzerthaus'a 300 m: iki çıkışı birlikte kolla."
+    },
+    {
+     "id": "thrown",
+     "dates": [
+      "2026-12-01"
+     ],
+     "start": "19:00",
+     "end": null,
+     "title": "THROWN",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Bitiş kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "netrebko",
+     "dates": [
+      "2026-12-02"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Anna Netrebko – Bartók: Herzog Blaubarts Burg",
+     "category": "opera",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 120,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Lothringerstraße ggü. 11",
+       "spots": 5,
+       "dist": 140,
+       "hours": "19–07"
+      }
+     ],
+     "source": "https://konzerthaus.at/de/programm-und-karten/anna-netrebko/63874",
+     "tip": "19:30–ca. 21:30, aralı (Konzerthaus). Bilet €60–209: üst segment yolcu, otel yolculukları."
+    },
+    {
+     "id": "inna",
+     "dates": [
+      "2026-12-02"
+     ],
+     "start": "20:00",
+     "end": null,
+     "title": "INNA",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Bitiş kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "anduaga",
+     "dates": [
+      "2026-12-03"
+     ],
+     "start": "20:00",
+     "end": "21:30",
+     "title": "Solokonzert Xabier Anduaga",
+     "category": "konser",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/solokonzert/2026-12-03/"
+    },
+    {
+     "id": "gardiner",
+     "dates": [
+      "2026-12-03"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "The Constellation Choir & Ensemble / Gardiner",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 120,
+      "hours": null
+     },
+     "source": "https://konzerthaus.at/de/programm-und-karten/the-constellation-choir-ensemble-gardiner/63846",
+     "tip": "19:30–ca. 21:30 (Konzerthaus)."
+    },
+    {
+     "id": "zauberfloete-vo",
+     "dates": [
+      "2026-12-03"
+     ],
+     "start": "19:00",
+     "end": "22:00",
+     "title": "Die Zauberflöte (Mozart)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": null,
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 120,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "9., Nußdorfer Straße ggü. 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+    },
+    {
+     "id": "jodok",
+     "dates": [
+      "2026-12-03"
+     ],
+     "start": "20:00",
+     "end": "22:05",
+     "title": "JODOKCELLO",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51230/JODOKCELLO",
+     "tip": "Kapı 19:00, bitiş 22:05 (Stadthalle)."
+    },
+    {
+     "id": "seibert",
+     "dates": [
+      "2026-12-03"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Mark Seibert – Ein weihnachtlicher Abend",
+     "category": "konser",
+     "venue": "MARX HALLE / GLOBE WIEN",
+     "address": "Karl-Farkas-Gasse 19, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Karl-Farkas-Gasse 19",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://marxhalle.at/en/events/",
+     "tip": "Saatler kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "bap",
+     "dates": [
+      "2026-12-04"
+     ],
+     "start": "19:30",
+     "end": "22:30",
+     "endNote": "tahmini",
+     "title": "BAP",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Gablenzgasse 5-7",
+      "spots": 7,
+      "dist": 280,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Hütteldorfer Straße",
+       "spots": 5,
+       "dist": 170,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51142/BAP",
+     "tip": "Başlangıç 19:30; bitiş kaynakta yok (teyit edilmedi). Aynı akşam Halle D'de Parov Stelar 23:00."
+    },
+    {
+     "id": "parov",
+     "dates": [
+      "2026-12-04"
+     ],
+     "start": "19:30",
+     "end": "23:00",
+     "title": "Parov Stelar",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51232/Parov-Stelar",
+     "tip": "Kapı 18:30, support 19:30, tahmini bitiş 23:00 (Stadthalle). Halle D en büyük salon; 23:00'ten sonra +%15 tarife."
+    },
+    {
+     "id": "onegin",
+     "dates": [
+      "2026-12-04"
+     ],
+     "start": "19:30",
+     "end": "21:45",
+     "title": "Onegin (bale)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/onegin/2026-12-04/"
+    },
+    {
+     "id": "cecilia",
+     "dates": [
+      "2026-12-04"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Orchestra dell'Accademia Nazionale di Santa Cecilia / Harding",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 120,
+      "hours": null
+     },
+     "source": "https://konzerthaus.at/de/programm-und-karten/orchestra-dellaccademia-nazionale-di-santa-cecilia-roma-willis-sorensen-harding/63767",
+     "tip": "19:30–ca. 21:30 (Konzerthaus)."
+    },
+    {
+     "id": "chicago",
+     "dates": [
+      "2026-12-04"
+     ],
+     "start": "19:00",
+     "end": "21:45",
+     "title": "Chicago (müzikal)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": "Restkarten (Volksoper)",
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 120,
+      "hours": null
+     },
+     "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+    },
+    {
+     "id": "accept",
+     "dates": [
+      "2026-12-04"
+     ],
+     "start": "19:00",
+     "end": null,
+     "title": "ACCEPT – Half a Century of Metal",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Bitiş kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "wartke",
+     "dates": [
+      "2026-12-04"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Bodo Wartke – Wunderpunkt",
+     "category": "diğer",
+     "venue": "MARX HALLE / GLOBE WIEN",
+     "address": "Karl-Farkas-Gasse 19, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Karl-Farkas-Gasse 19",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://marxhalle.at/en/events/",
+     "tip": "Saatler kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "edelstoff",
+     "dates": [
+      "2026-12-05",
+      "2026-12-06"
+     ],
+     "start": "11:00",
+     "end": "19:00",
+     "title": "Designmarkt Edelstoff",
+     "category": "fuar",
+     "venue": "MARX HALLE",
+     "address": "Karl-Farkas-Gasse 19, 1030",
+     "crowd": "~170 tasarımcı ve üretici (organizatör)",
+     "stand": {
+      "name": "3., Karl-Farkas-Gasse 19",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://marxhalle.at/events/designmarkt-edelstoff-14/",
+     "tip": "Cmt 11–19, Pzr 11–18. Alışveriş poşetli yolcu: gündüz vardiyasında, özellikle 14–16 arası çıkışlar.",
+     "autoRec": false
+    },
+    {
+     "id": "jw",
+     "autoRec": false,
+     "dates": [
+      "2026-12-05"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Kongress der Zeugen Jehovas (Herbst 2026)",
+     "category": "kongre",
+     "venue": "Austria Center Vienna",
+     "address": "Bruno-Kreisky-Platz 1, 1220",
+     "crowd": null,
+     "stand": {
+      "name": "22., Platz-der-Vereinten-Nationen ggü. 2",
+      "spots": 5,
+      "dist": 220,
+      "hours": null
+     },
+     "source": "https://www.acv.at/en/events/",
+     "tip": "Saat ve katılım kaynakta yok (teyit edilmedi). Gündüz vardiyasında bir olasılık, özel olarak gitmeye değmez."
+    },
+    {
+     "id": "biest",
+     "dates": [
+      "2026-12-05",
+      "2026-12-06"
+     ],
+     "start": "16:00",
+     "end": "18:00",
+     "endNote": "Cmt 16:00; Pzr 11:00 ve 16:00 · süre ~2 sa (ara dahil)",
+     "title": "Die Schöne und das Biest – das Musical (aile)",
+     "category": "diğer",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/de/events/alle-events/51260/Die-Schoene-und-das-Biest-das-Musical",
+     "tip": "Pazar 11:00 gösterisi ~13:00'te biter: sabah vardiyanın içinde, aile yolculukları."
+    },
+    {
+     "id": "rapid-lask",
+     "dates": [
+      "2026-12-05"
+     ],
+     "start": "19:30",
+     "end": "21:20",
+     "endNote": "tahmini (90 dk + devre arası)",
+     "title": "SK Rapid – LASK (Bundesliga, 15. tur)",
+     "category": "spor",
+     "venue": "Allianz Stadion",
+     "address": "Gerhard-Hanappi-Platz 1, 1140",
+     "crowd": null,
+     "stand": {
+      "name": "14., Linzer Straße 419",
+      "spots": 6,
+      "dist": 830,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "13., Franz-Boos-Gasse 5",
+       "spots": 3,
+       "dist": 940,
+       "hours": null
+      }
+     ],
+     "source": "https://www.skrapid.at/tickets/naechste-spiele-uebersicht/naechste-spiele/",
+     "tip": "Kapı 18:00. Stada 800 m içinde resmi durak yok; Linzer Straße'de bekle, app açık."
+    },
+    {
+     "id": "ariadne2",
+     "dates": [
+      "2026-12-05"
+     ],
+     "start": "19:00",
+     "end": "21:15",
+     "title": "Ariadne auf Naxos (R. Strauss)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/ariadne-auf-naxos/2026-12-05/"
+    },
+    {
+     "id": "opernball-vo",
+     "dates": [
+      "2026-12-05"
+     ],
+     "start": "19:00",
+     "end": null,
+     "title": "Der Opernball (Heuberger) – PRÖMİYER",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": null,
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 120,
+      "hours": null
+     },
+     "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html",
+     "tip": "Prömiyer; bitiş kaynakta yok (teyit edilmedi). Operet genelde 22:00 civarı biter (teyit edilmedi)."
+    },
+    {
+     "id": "symph",
+     "dates": [
+      "2026-12-05",
+      "2026-12-06"
+     ],
+     "start": "19:30",
+     "end": null,
+     "title": "Wiener Symphoniker / Denève (Poulenc, Roussel, Ravel)",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://musikverein.at/wp-content/uploads/2026/10/9_MVZ_Dezember-2026_Kalendarium.pdf",
+     "tip": "Bitiş kaynakta yok; ardından org dinletisi var, çıkış dağınık olabilir (teyit edilmedi)."
+    },
+    {
+     "id": "dartagnan",
+     "dates": [
+      "2026-12-05"
+     ],
+     "start": "19:30",
+     "end": null,
+     "title": "dArtagnan – 10 Jahre Helden & Hymnen",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Bitiş kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "schlagernacht",
+     "dates": [
+      "2026-12-05"
+     ],
+     "start": "19:00",
+     "end": "01:00",
+     "endNote": "tahmini (organizatör: ~6 saatlik program)",
+     "title": "Die Schlagernacht des Jahres 2026",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Organizatör turne için 'binlerce' diyor; Viyana için sayı yok",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 170,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 280,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 340,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51228/Die-Schlagernacht-des-Jahres-2026",
+     "tip": "Başlangıç 19:00; bitiş saati yok, organizatör metni 'altı saat' diyor → ~01:00 (teyit edilmedi). Gece yarısından sonra +%15, vardiyanın son saati."
+    },
+    {
+     "id": "niavarani",
+     "dates": [
+      "2026-12-05",
+      "2026-12-06"
+     ],
+     "start": null,
+     "end": null,
+     "title": "Michael Niavarani – Homo Idioticus 2.0",
+     "category": "diğer",
+     "venue": "MARX HALLE / GLOBE WIEN",
+     "address": "Karl-Farkas-Gasse 19, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Karl-Farkas-Gasse 19",
+      "spots": 6,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://marxhalle.at/en/events/",
+     "tip": "Saatler kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "boheme",
+     "dates": [
+      "2026-12-06"
+     ],
+     "start": "19:00",
+     "end": "21:45",
+     "title": "La Bohème (Puccini)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 50,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/la-boheme/2026-12-06/"
+    },
+    {
+     "id": "matinee",
+     "dates": [
+      "2026-12-06"
+     ],
+     "start": "11:00",
+     "end": "12:30",
+     "title": "Matinee zu Damnation de Faust",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 70,
+      "hours": null
+     },
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/matinee-zu-damnation-de-faust/2026-12-06/"
+    },
+    {
+     "id": "hkphil",
+     "dates": [
+      "2026-12-06"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Hong Kong Philharmonic Orchestra / Helmchen / Peltokoski",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 120,
+      "hours": null
+     },
+     "source": "https://konzerthaus.at/de/programm-und-karten/hong-kong-philharmonic-orchestra-helmchen-peltokoski/63787",
+     "tip": "19:30–ca. 21:30 (Konzerthaus)."
+    },
+    {
+     "id": "kodaline",
+     "dates": [
+      "2026-12-06"
+     ],
+     "start": "20:00",
+     "end": "22:00",
+     "endNote": "tahmini",
+     "title": "Kodaline – Farewell Tour (KAPALI GİŞE)",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": "Ausverkauft (Gasometer)",
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "3., Erdbergstraße",
+       "spots": 7,
+       "dist": 690,
+       "hours": null
+      }
+     ],
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Başlangıç 20:00, bitiş kaynakta yok (teyit edilmedi). Kapalı gişe + Pazar bütün gün +%15."
+    },
+    {
+     "id": "perchten",
+     "dates": [
+      "2026-12-06"
+     ],
+     "start": "19:00",
+     "end": null,
+     "title": "Perchtenlauf (Teuflische Kreaturen Mannswörth) – Schloss Neugebäude Noel pazarı",
+     "category": "diğer",
+     "venue": "Schloss Neugebäude",
+     "address": "Otmar-Brix-Gasse 1, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Weißenböckstraße 1",
+      "spots": 5,
+      "dist": 570,
+      "hours": null
+     },
+     "source": "https://schloss-neugebaeude.com/veranstaltung/weihnachtsmarkt-2026/",
+     "tip": "Başlangıç 19:00, bitiş yok (teyit edilmedi). Şehir dışına yakın; ana fırsat değil."
+    }
+   ],
+   "recs": [
+    {
+     "date": "2026-12-01",
+     "time": "10:00",
+     "title": "Kısa sabah (10:00–11:30): Hauptbahnhof ya da otel çıkışları; vardiya 11:30'da biter",
+     "stand": "10., Am Hauptbahnhof 3"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "21:00",
+     "title": "Gece açılışı Stadthalle: Rea Garvey 21:30 → sonra şehir merkezi: Kidjo (Konzerthaus ~22:00) veya Christkindlmarkt (22:00)",
+     "stand": "15., Hütteldorfer Straße",
+     "eventId": "garvey"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "14:00",
+     "title": "Çarşamba öğleden sonra: Spittelberg (14:00 açılış) ve şehir merkezi pazarları, turist talebi",
+     "stand": "1., Am Hof ggü. 3-4",
+     "eventId": "xmas-city"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "21:00",
+     "title": "Netrebko (~21:30) için Lisztstraße; boş kalırsan 300 m ötede Philharmoniker (Musikverein, tahmini ~21:45)",
+     "stand": "3., Lisztstraße 3",
+     "eventId": "netrebko"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "21:00",
+     "title": "Buzlu gece: Oper/Konzerthaus 21:30 çıkışları → Volksoper 22:00 ya da Stadthalle 22:05. Yavaş sür.",
+     "stand": "1., Kärntner Straße 51 / 53-55",
+     "eventId": "anduaga"
+    },
+    {
+     "date": "2026-12-04",
+     "time": "21:15",
+     "title": "Önce Konzerthaus/Oper (21:30–21:45), 22:15'te Stadthalle'ye geç: BAP + Parov Stelar (23:00) çifte çıkış",
+     "stand": "15., Gablenzgasse 5-7",
+     "eventId": "parov"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "14:00",
+     "title": "Cumartesi gündüz: Edelstoff (Marx Halle) poşetli çıkışlar, ardından Stadthalle aile müzikali (16:00) varışları",
+     "stand": "3., Karl-Farkas-Gasse 19",
+     "eventId": "edelstoff"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "21:00",
+     "title": "Krampus gecesi: Ariadne (21:15) veya Rapid–LASK (~21:20) → Christkindlmarkt 22:00 → 00:30'da Stadthalle Schlagernacht (~01:00, teyit edilmedi)",
+     "stand": "1., Kärntner Straße 51 / 53-55",
+     "eventId": "ariadne2"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:00",
+     "title": "Pazar öğle (+%15): Staatsoper Matinee 12:30, Stadthalle müzikal ~13:00, sonra şehir merkezi pazarları",
+     "stand": "1., Kärntner Straße 51 / 53-55",
+     "eventId": "matinee"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "21:00",
+     "title": "Pazar gece (+%15): Konzerthaus HK Phil 21:30 → La Bohème 21:45 → Kodaline (Gasometer, kapalı gişe, ~22:00 tahmini)",
+     "stand": "3., Lisztstraße 3",
+     "eventId": "hkphil"
+    }
+   ],
+   "apps": [
+    "Soğuk ve buzlu gecelerde (özellikle Perşembe) app talebi ve fiyat çarpanı yükselebilir. Durak sırasında beklerken app'leri açık tut; ama bir app teklifini kabul edersen sıradan çık, iki kanalı aynı anda tutma.",
+    "Cuma Stadthalle'de 23:00 çıkışı ve Cumartesi Schlagernacht gece yarısı sonrası: taksimetre 23:00'ten sonra ve Pazar bütün gün +%15 (wien.gv.at). App'in sabit fiyat teklifini, durak işindeki taksimetre ile karşılaştır; kısa mesafede taksimetre çoğu zaman daha iyi.",
+    "Gasometer ve Marx Halle'de saatler kaynakta yok: etkinlik günü planet.tt / marxhalle.at'ta 'Ende' bilgisine bak, yoksa app'in talep haritasında 3. ve 11. bölge kızarıyor mu diye izle."
+   ],
+   "mentor": "Evlat, bu hafta asıl düşmanın soğuk ve buz. Perşembe donan yağmur bekleniyor: o gece yolcu çok olur ama acele eden şoför kaza yapar. Fren mesafeni iki katına çıkar, köprülerde ve Gürtel rampalarında yavaşla; arabanda buz kazıyıcı ve cam suyu (antifriz) eksik olmasın. Cuma Stadthalle'de 23:00'te büyük salon boşalacak: 22:15'te Gablenzgasse'de yerini al, kapının önünde dönüp durma. Cumartesi uzun gece: Ariadne'den sonra şehirde çalış, Schlagernacht'ı gece yarısından sonra son tur olarak düşün. Bir de unutma: Pazartesi Konzessionsprüfung kaydının son günü. Önce o işi bitir, sonra dinlen."
+  },
+  "2026-12-07": {
+   "title": "7–13 Aralık 2026",
+   "updated": "2026-12-06",
+   "summary": "Bayramlı, yağmurlu bir Advent haftası. Salı 8 Aralık Mariä Empfängnis resmî tatil (bütün gün bayram tarifesi, mağazalar 10–18). Salı–Cuma yağmur, Cumartesi kuru ve soğuk, Pazar hafif kar. Haftanın en güçlü gecesi Cuma: Stadthalle'de Seiler & Speer (22:50, ~15.000 kişi), Konzerthaus'ta kapalı gişe Gregory Porter (23:30), Gasometer'de Mor ve Ötesi. Cumartesi Rapid–Ried (19:30) + ikinci Seiler & Speer gecesi. Ring çevresinde her gece 21:30–22:30 arası klasik müzik çıkışları.",
+   "note": "Pazartesi vardiya yok. Salı resmî tatil: vardiya 10:00–11:30 ve 21:00–02:00. Çarşamba–Pazar: 10:00–16:00 ve 21:00–02:00. Öneriler sadece bu pencerelerin içinde.",
+   "weather": {
+    "text": "Open-Meteo model tahmini (6 Aralık): Pzt kapalı, -2/1°C, kuru · Sal öğleden sonra yağmur (~7 mm, 13:00 civarı başlıyor, +2°C, donma beklenmiyor), -2/2°C · Çar haftanın en yağışlı günü (~14 mm), 2/4°C · Per yağmur (~7 mm), 3/7°C · Cum yağmur/karla karışık (~6 mm), rüzgâr ~29 km/s, 1/7°C · Cmt kuru ve soğuk, rüzgârlı, -1/1°C · Pzr hafif kar (~0,3 cm), -4/0°C → Pazar gecesi ve Pazartesi sabahı yollarda buzlanma riski. Yağmurlu günlerde insanlar yürümek ve durakta beklemek istemez: talep artar. Tahmin değişebilir; Çarşamba GeoSphere'den tekrar bak.",
+    "source": "https://api.open-meteo.com/v1/forecast?latitude=48.21&longitude=16.37&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max&timezone=Europe%2FVienna&start_date=2026-12-07&end_date=2026-12-13"
+   },
+   "alerts": [
+    {
+     "date": "2026-12-08",
+     "type": "holiday",
+     "title": "Salı 8 Aralık: Mariä Empfängnis (resmî tatil)",
+     "text": "Avusturya'da yasal tatil. Pazartesi 7 Aralık birçok kişi için köprü günü (Fenstertag), yani Cumartesi–Salı uzun hafta sonu havası. Taksimetre bayramlarda bütün gün gece/bayram tarifesinde (+%15).",
+     "source": "https://www.wien.gv.at/inhalt/feiertage"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "holiday",
+     "title": "8 Aralık alışveriş: mağazalar 10:00–18:00",
+     "text": "Viyana'da mağazalar 10–18 arası açılabiliyor. SCS, Donau Zentrum, Q19 gibi merkezler ve birçok Interspar/Hofer/dm açık; Billa, Penny, Lidl çoğunlukla kapalı (istasyon ve havalimanı hariç). Sabah kısa vardiyanda (10:00–11:30) alışveriş merkezlerine giden yolcu olabilir; 18:00 kapanış çıkışı vardiya dışında.",
+     "source": "https://www.wko.at/wien/handel/oeffnungszeiten-in-wien"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "info",
+     "title": "Salı vardiya kısa",
+     "text": "Salı tatil ama sabah vardiyası 10:00–11:30, gece vardiyası normal.",
+     "source": "https://taksi.yigitcan.uk/"
+    },
+    {
+     "date": "2026-12-09",
+     "type": "strike",
+     "title": "Handels-KV uyarı grevleri sürüyor (mağaza bazında)",
+     "text": "Ticaret toplu sözleşmesi için 1–3 saatlik uyarı grevleri bu hafta da tek tek mağazalarda devam ediyor; ağırlık noktaları Hallein (9.), Wörgl (10.), Deutschlandsberg (12.). Toplu taşıma etkilenmiyor; ÖBB/Wiener Linien grevi ilan edilmedi.",
+     "source": "https://orf.at/stories/3450020/"
+    },
+    {
+     "date": "2026-12-11",
+     "type": "traffic",
+     "title": "Cuma ve Cumartesi Stadthalle çevresi yoğun",
+     "text": "Polis/WKO bildirimine göre Seiler & Speer her iki gece ~15.000 kişi, bitiş ~23:00. Etkinlik öncesi ve sonrası Stadthalle çevresinde trafik sıkışması bekleniyor: Gürtel'den değil, Hütteldorfer Straße / Märzstraße tarafından yaklaş.",
+     "source": "https://www.wko.at/wien/verkehr-betriebsstandort/verkehrsinfo-nr.-100-im-dezember-2026"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "traffic",
+     "title": "Rechte Wienzeile 69–79 tek şerit (09–15)",
+     "text": "1 Aralık'tan itibaren yaklaşık 3 hafta, 09:00–15:00 arası tek şerit (5. bölge). Sabah vardiyasında Naschmarkt–Pilgramgasse arasını atla. Jeneweingasse (21.) 11 Aralık'a kadar tek şerit.",
+     "source": "https://www.wko.at/wien/verkehr-betriebsstandort/verkehrsinfo-nr.-99-im-november-2026"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "disruption",
+     "title": "Tramvay 25/26 (22. bölge) kısıtlı, 12 Aralık'a kadar",
+     "text": "Ray çalışması: 25 ve 26 sadece Josef-Baumann-Gasse'ye kadar, arası 26E otobüsü. Donaustadt'ta (Kagran–Aspern) kısa mesafe taksi talebi biraz artabilir.",
+     "source": "https://www.wienerlinien.at/"
+    },
+    {
+     "date": "2026-12-13",
+     "type": "traffic",
+     "title": "Pazar gecesi buzlanma riski",
+     "text": "Model Pazar için hafif kar ve -4°C gece gösteriyor. Pazar gece vardiyasında köprülerde, Gürtel rampalarında ve gölgeli yan sokaklarda yavaş sür.",
+     "source": "https://api.open-meteo.com/v1/forecast?latitude=48.21&longitude=16.37&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum&timezone=Europe%2FVienna&start_date=2026-12-13&end_date=2026-12-14"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "school",
+     "title": "Okul tatili yok",
+     "text": "Bu hafta Viyana'da okul tatili yok; Noel tatili 24 Aralık'ta başlıyor (8 Aralık zaten resmî tatil).",
+     "source": "https://www.bildung-wien.gv.at/schulen/Schulferien-und-schulfreie-Tage/Schuljahr-2026-2027.html"
+    }
+   ],
+   "events": [
+    {
+     "id": "christkindl5",
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+     ],
+     "start": "10:00",
+     "end": "22:00",
+     "title": "Wiener Christkindlmarkt (Rathausplatz)",
+     "category": "pazar",
+     "venue": "Rathausplatz",
+     "address": "Rathausplatz, 1010",
+     "crowd": "97 stant (Stadt Wien)",
+     "stand": {
+      "name": "1., Felderstraße 1A",
+      "spots": 8,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Universitätsring 2",
+       "spots": 4,
+       "dist": 240,
+       "hours": "21:30–24"
+      },
+      {
+       "name": "8., Auerspergstraße 17-21",
+       "spots": 4,
+       "dist": 310,
+       "hours": null
+      }
+     ],
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Her gün 10–22. 22:00 kapanışı her gece vardiyanın içinde; Salı (tatil), Cuma ve Cumartesi en kalabalık günler olmalı."
+    },
+    {
+     "id": "xmas-city2",
+     "autoRec": false,
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+     ],
+     "start": "10:00",
+     "end": "22:00",
+     "title": "Şehir merkezi Noel pazarları: Am Hof, Freyung, Stephansplatz, Maria-Theresien-Platz, Spittelberg",
+     "category": "pazar",
+     "venue": "1. ve 7. bölge",
+     "address": "Am Hof / Freyung / Maria-Theresien-Platz / Spittelberg, 1010–1070",
+     "crowd": "Am Hof 76, Freyung 57, Stephansplatz 44, Maria-Theresien-Platz 44, Spittelberg 122 stant (Stadt Wien)",
+     "stand": {
+      "name": "1., Am Hof ggü. 3-4",
+      "spots": 7,
+      "dist": 30,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Burgring 5",
+       "spots": 6,
+       "dist": 170,
+       "hours": null
+      },
+      {
+       "name": "7., Stiftgasse 21",
+       "spots": 5,
+       "dist": 150,
+       "hours": null
+      },
+      {
+       "name": "1., Singerstraße 5",
+       "spots": 5,
+       "dist": 95,
+       "hours": null
+      }
+     ],
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Kapanışlar: Am Hof 22:00 (Pzt–Per 11'de, Cum–Pzr ve 8 Ara 10'da açılır), Freyung 21:00, Stephansplatz 21:00, Maria-Theresien-Platz Cum–Cmt 22:00 (diğer günler 21:00), Spittelberg 21:30 (hafta içi 14:00'te, Cmt/Pzr/8 Ara 11:00'de açılır)."
+    },
+    {
+     "id": "belvedere-late",
+     "dates": [
+      "2026-12-08",
+      "2026-12-12",
+      "2026-12-13"
+     ],
+     "start": "10:00",
+     "end": "23:00",
+     "title": "K&K Weihnachtsmarkt Schloss Belvedere (tatil ve hafta sonu 23:00'e kadar)",
+     "category": "pazar",
+     "venue": "Schloss Belvedere",
+     "address": "Prinz-Eugen-Straße 27, 1030",
+     "crowd": "38 stant (Stadt Wien)",
+     "stand": {
+      "name": "3., Fasangasse 35-37 / 39-41",
+      "spots": 6,
+      "dist": 370,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "3., Prinz-Eugen-Straße 60",
+       "spots": 5,
+       "dist": 110,
+       "hours": "8–18"
+      }
+     ],
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Cmt, Pzr ve bayramda 10–23, hafta içi 11–21. Prinz-Eugen-Straße 60 durağı sadece 8–18 arası geçerli; gece Fasangasse'yi kullan."
+    },
+    {
+     "id": "unicampus",
+     "dates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12"
+     ],
+     "start": "14:00",
+     "end": "23:00",
+     "title": "Weihnachtsdorf Uni Campus (Altes AKH)",
+     "category": "pazar",
+     "venue": "Altes AKH, Hof 1",
+     "address": "Alser Straße / Spitalgasse 2, 1090",
+     "crowd": "43 stant (Stadt Wien)",
+     "stand": {
+      "name": "9., Frankhplatz ggü. 3",
+      "spots": 8,
+      "dist": 220,
+      "hours": null
+     },
+     "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte",
+     "tip": "Per–Cum 14–23, Cmt 11–23 (Pzt–Çar 22:00, Pzr 21:00). Genç/öğrenci kalabalığı: kısa mesafe ve app talebi."
+    },
+    {
+     "id": "letsdance",
+     "dates": [
+      "2026-12-07",
+      "2026-12-08"
+     ],
+     "start": "19:30",
+     "end": "22:10",
+     "title": "Let's Dance – Live-Tour 2026 (tur finali)",
+     "category": "diğer",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 190,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 270,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 320,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51327/Lets-Dance",
+     "tip": "Kapı 18:00, başlangıç 19:30, tahmini bitiş 22:10 (Stadthalle). Pazartesi vardiya yok; Salı (tatil, bayram tarifesi) vardiyanın içinde."
+    },
+    {
+     "id": "nussknacker",
+     "dates": [
+      "2026-12-08"
+     ],
+     "start": "20:00",
+     "end": "22:00",
+     "endNote": "tahmini",
+     "title": "Der Nussknacker – United Classic Ballet (16:30 ve 20:00)",
+     "category": "opera",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 190,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 270,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51285/Der-Nussknacker-UCB",
+     "tip": "İki gösteri: 16:30 ve 20:00, süre ~2 saat (ara dahil). Akşam gösterisinin bitişi ~22:00 hesaplandı (teyit edilmedi). Halle D'deki Let's Dance (22:10) ile aynı anda boşalır: çifte çıkış."
+    },
+    {
+     "id": "redbull",
+     "dates": [
+      "2026-12-08"
+     ],
+     "start": "20:00",
+     "end": null,
+     "title": "Red Bull Jukebox mit RIAN",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Başlangıç 20:00, bitiş kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "uchida",
+     "dates": [
+      "2026-12-08"
+     ],
+     "start": "19:30",
+     "end": "21:15",
+     "title": "Mitsuko Uchida – Klavierabend",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 150,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Lothringerstraße ggü. 13",
+       "spots": 4,
+       "dist": 170,
+       "hours": null
+      }
+     ],
+     "source": "https://konzerthaus.at/de/programm-und-karten/mitsuko-uchida/63850",
+     "tip": "19:30–ca. 21:15 (Konzerthaus). Gece vardiyan 21:00'de başlıyor: doğrudan Lisztstraße'ye git."
+    },
+    {
+     "id": "boheme3",
+     "dates": [
+      "2026-12-08"
+     ],
+     "start": "19:00",
+     "end": "21:45",
+     "title": "La Bohème (Puccini)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 55,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/la-boheme/2026-12-08/",
+     "tip": "19:00–21:45 (Staatsoper). Bayram gecesi, bütün gün +%15."
+    },
+    {
+     "id": "messias",
+     "dates": [
+      "2026-12-08"
+     ],
+     "start": "19:30",
+     "end": "22:00",
+     "title": "Händel: Der Messias – Concerto Stella Matutina / Chorus sine nomine",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 100,
+      "hours": null
+     },
+     "source": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+     "tip": "19:30–22:00 (Musikverein)."
+    },
+    {
+     "id": "vo-zauber",
+     "dates": [
+      "2026-12-08"
+     ],
+     "start": "18:00",
+     "end": "21:00",
+     "title": "Die Zauberflöte (Volksoper)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": null,
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 40,
+      "hours": null
+     },
+     "source": "https://www.volksoper.at/spielplan/",
+     "tip": "18:00–21:00. Bitiş tam vardiya başlangıcında: sadece evine yakınsan değerlendir."
+    },
+    {
+     "id": "gospel",
+     "dates": [
+      "2026-12-09"
+     ],
+     "start": "20:00",
+     "end": "21:40",
+     "title": "Gospel Christmas (Vincent Bohanan & The Victorious Army)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 190,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 270,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51539/Gospel-Christmas",
+     "tip": "Kapı 19:00, başlangıç 20:00, tahmini bitiş 21:40 (Stadthalle). Yağmurlu gece."
+    },
+    {
+     "id": "jazzrausch",
+     "dates": [
+      "2026-12-09"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Jazzrausch Bigband – »Am Weihnachtsabend«",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 150,
+      "hours": null
+     },
+     "source": "https://konzerthaus.at/de/programm-und-karten/jazzrausch-bigband/63826",
+     "tip": "19:30–ca. 21:30 (Konzerthaus)."
+    },
+    {
+     "id": "jocelyn",
+     "dates": [
+      "2026-12-09"
+     ],
+     "start": "19:30",
+     "end": "22:00",
+     "title": "»Soulful Advent« – Jocelyn B. Smith & Band",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Mozart-Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": null,
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 150,
+      "hours": null
+     },
+     "source": "https://konzerthaus.at/de/programm-und-karten/soulful-advent-by-jocelyn-b-smith-band/64223",
+     "tip": "19:30–ca. 22:00 (Konzerthaus). Jazzrausch'tan (21:30) yarım saat sonra aynı binadan ikinci çıkış."
+    },
+    {
+     "id": "mozart-9",
+     "dates": [
+      "2026-12-09"
+     ],
+     "start": "20:15",
+     "end": "22:05",
+     "title": "Wiener Mozart Orchester (turist konseri)",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 100,
+      "hours": null
+     },
+     "source": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+     "tip": "20:15–22:05. Seyircinin çoğu turist: otellere kısa/orta mesafe."
+    },
+    {
+     "id": "carmen",
+     "dates": [
+      "2026-12-09"
+     ],
+     "start": "20:00",
+     "end": "21:50",
+     "title": "Killing Carmen (müzikal)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": null,
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 40,
+      "hours": null
+     },
+     "source": "https://www.volksoper.at/spielplan/",
+     "tip": "20:00–21:50 (Volksoper)."
+    },
+    {
+     "id": "garanca",
+     "dates": [
+      "2026-12-10"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "»Advent mit Elīna Garanča«",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": "Restkarten (Konzerthaus)",
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 150,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Lothringerstraße ggü. 13",
+       "spots": 4,
+       "dist": 170,
+       "hours": null
+      }
+     ],
+     "source": "https://konzerthaus.at/de/programm-und-karten/elina-garanca/63684",
+     "tip": "19:30–ca. 21:30. Pahalı biletli, neredeyse dolu salon: uzun mesafe ve otel yolcusu ihtimali yüksek."
+    },
+    {
+     "id": "symph-10",
+     "dates": [
+      "2026-12-10"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Wiener Symphoniker / Elim Chan / Leif Ove Andsnes (+ Brahms-Saal: Golda Schultz)",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 100,
+      "hours": null
+     },
+     "source": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+     "tip": "İki salon birden 21:30'da boşalıyor; Konzerthaus'taki Garanča ile aynı dakikada. Canovagasse dolarsa Lisztstraße'ye geç (300 m)."
+    },
+    {
+     "id": "opernball",
+     "dates": [
+      "2026-12-10"
+     ],
+     "start": "19:00",
+     "end": "21:45",
+     "title": "Der Opernball (Heuberger)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": null,
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 40,
+      "hours": null
+     },
+     "source": "https://www.volksoper.at/spielplan/",
+     "tip": "19:00–21:45 (Volksoper)."
+    },
+    {
+     "id": "seiler",
+     "dates": [
+      "2026-12-11",
+      "2026-12-12"
+     ],
+     "start": "19:30",
+     "end": "22:50",
+     "title": "Seiler u&d Speer (destek: Stipsits + Band)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle D",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "~15.000 kişi (WKO Verkehrsinfo / polis bildirimi), Restkarten",
+     "stand": {
+      "name": "15., Gablenzgasse 5-7",
+      "spots": 7,
+      "dist": 270,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Hütteldorfer Straße",
+       "spots": 5,
+       "dist": 190,
+       "hours": null
+      },
+      {
+       "name": "15., Gablenzgasse 21-23",
+       "spots": 5,
+       "dist": 320,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51186/Seiler-ud-Speer",
+     "tip": "Kapı 18:30, destek 19:30, tahmini bitiş 22:50 (Stadthalle; WKO ~23:00 diyor). 22:30'dan itibaren E-Box'ta After-Show-Party: ikinci dalga daha geç gelir. 23:00 sonrası gece tarifesi (+%15)."
+    },
+    {
+     "id": "filmmusik",
+     "dates": [
+      "2026-12-11"
+     ],
+     "start": "20:00",
+     "end": null,
+     "title": "Die Nacht der Filmmusik 2026",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": null,
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 190,
+      "hours": null
+     },
+     "source": "https://www.stadthalle.com/de/events/alle-events/51202/Die-Nacht-der-Filmmusik-2026",
+     "tip": "Başlangıç 20:00, bitiş kaynakta yok (teyit edilmedi). Seiler & Speer ile aynı gece: Stadthalle iki salondan boşalır."
+    },
+    {
+     "id": "porter",
+     "dates": [
+      "2026-12-11"
+     ],
+     "start": "21:00",
+     "end": "23:30",
+     "title": "Gregory Porter – »The Spirit of Christmas Tour 2026« (KAPALI GİŞE)",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Großer Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": "Ausverkauft (Konzerthaus)",
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 150,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Lothringerstraße ggü. 13",
+       "spots": 4,
+       "dist": 170,
+       "hours": null
+      },
+      {
+       "name": "1., Lothringerstraße ggü. 11",
+       "spots": 5,
+       "dist": 150,
+       "hours": "19–7"
+      }
+     ],
+     "source": "https://konzerthaus.at/de/programm-und-karten/gregory-porter/64435",
+     "tip": "21:00–ca. 23:30 (Konzerthaus). Kapalı gişe ve 23:00 sonrası gece tarifesi: haftanın en iyi merkez çıkışlarından biri."
+    },
+    {
+     "id": "morve",
+     "dates": [
+      "2026-12-11"
+     ],
+     "start": "21:00",
+     "end": "23:00",
+     "endNote": "tahmini",
+     "title": "Mor ve Ötesi",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "3., Erdbergstraße",
+       "spots": 7,
+       "dist": 710,
+       "hours": null
+      }
+     ],
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Başlangıç 21:00 (planet.tt); bitiş kaynakta yok, ~23:00 tahmini (teyit edilmedi). Türk rock grubu: Türkçe konuşan yolcu kalabalığı, senin için avantaj."
+    },
+    {
+     "id": "onegin2",
+     "dates": [
+      "2026-12-11"
+     ],
+     "start": "20:00",
+     "end": "22:30",
+     "title": "Onegin (John Cranko, bale)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 55,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/onegin/2026-12-11/",
+     "tip": "20:00–22:30 (Staatsoper)."
+    },
+    {
+     "id": "mozart-11",
+     "dates": [
+      "2026-12-11"
+     ],
+     "start": "20:15",
+     "end": "22:05",
+     "title": "Wiener Mozart Orchester (turist konseri)",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 100,
+      "hours": null
+     },
+     "source": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+     "tip": "20:15–22:05 (Musikverein)."
+    },
+    {
+     "id": "chicago",
+     "dates": [
+      "2026-12-11"
+     ],
+     "start": "18:00",
+     "end": "20:45",
+     "title": "Chicago (müzikal)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": "Restkarten (Volksoper)",
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 40,
+      "hours": null
+     },
+     "source": "https://www.volksoper.at/spielplan/",
+     "tip": "18:00–20:45: gece vardiyandan önce biter, sadece bilgi."
+    },
+    {
+     "id": "rapid-ried",
+     "dates": [
+      "2026-12-12"
+     ],
+     "start": "19:30",
+     "end": "21:20",
+     "endNote": "tahmini",
+     "title": "SK Rapid – SV Ried (Bundesliga, 16. hafta)",
+     "category": "spor",
+     "venue": "Allianz Stadion",
+     "address": "Gerhard-Hanappi-Platz 1, 1140",
+     "crowd": null,
+     "stand": {
+      "name": "14., Linzer Straße 419",
+      "spots": 6,
+      "dist": 850,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "13., Franz-Boos-Gasse 5",
+       "spots": 3,
+       "dist": 930,
+       "hours": null
+      }
+     ],
+     "source": "https://www.skrapid.at/tickets/naechste-spiele-uebersicht/naechste-spiele/",
+     "tip": "Başlama 19:30, kapı 18:00. Bitiş ~21:20 tahmini (90 dk + devre arası). Önceki maçta polis 21:00–22:00 arası Linzer Straße / Keißlergasse kapatılabilir demişti: stadyumun dibine girme."
+    },
+    {
+     "id": "zauber-so",
+     "dates": [
+      "2026-12-12"
+     ],
+     "start": "19:00",
+     "end": "22:15",
+     "title": "Die Zauberflöte (Staatsoper)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 80,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "1., Opernring / Kärntner Straße",
+       "spots": 3,
+       "dist": 55,
+       "hours": "21:30–24"
+      }
+     ],
+     "source": "https://www.wiener-staatsoper.at/kalender/2026/dezember/",
+     "tip": "19:00–22:15 (Staatsoper takvimi)."
+    },
+    {
+     "id": "swinging",
+     "dates": [
+      "2026-12-12"
+     ],
+     "start": "19:30",
+     "end": "22:00",
+     "title": "Swinging Christmas (KAPALI GİŞE)",
+     "category": "konser",
+     "venue": "Wiener Konzerthaus, Mozart-Saal",
+     "address": "Lothringerstraße 20, 1030",
+     "crowd": "Ausverkauft (Konzerthaus)",
+     "stand": {
+      "name": "3., Lisztstraße 3",
+      "spots": 9,
+      "dist": 150,
+      "hours": null
+     },
+     "source": "https://konzerthaus.at/de/programm-und-karten/swinging-christmas/63663",
+     "tip": "19:30–ca. 22:00 (Konzerthaus)."
+    },
+    {
+     "id": "symph-12",
+     "dates": [
+      "2026-12-12"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Wiener Symphoniker / Elim Chan / Andsnes (+ 21:30 night flowers, bar 01:00'e kadar)",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 100,
+      "hours": null
+     },
+     "source": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+     "tip": "Konser 19:30–21:30; Brahms-Saal 20:00–22:00; late-night konser 21:30–22:00 ve night flowers bar 22:00–01:00 (Musikverein). Gece yarısından sonra küçük ama düzenli çıkış."
+    },
+    {
+     "id": "ehrenwort",
+     "dates": [
+      "2026-12-12"
+     ],
+     "start": "20:00",
+     "end": null,
+     "title": "Ehrenwort",
+     "category": "konser",
+     "venue": "Raiffeisen Halle im Gasometer",
+     "address": "Guglgasse 8, 1110",
+     "crowd": null,
+     "stand": {
+      "name": "11., Rosa-Fischer-Gasse",
+      "spots": 8,
+      "dist": 160,
+      "hours": null
+     },
+     "source": "https://gasometer.at/planet-tt/",
+     "tip": "Başlangıç 20:00, bitiş kaynakta yok (teyit edilmedi)."
+    },
+    {
+     "id": "haensel",
+     "dates": [
+      "2026-12-12"
+     ],
+     "start": "19:00",
+     "end": "21:00",
+     "title": "Hänsel und Gretel (Volksoper)",
+     "category": "opera",
+     "venue": "Volksoper Wien",
+     "address": "Währinger Straße 78, 1090",
+     "crowd": null,
+     "stand": {
+      "name": "9., Währinger Straße 68 70",
+      "spots": 6,
+      "dist": 40,
+      "hours": null
+     },
+     "source": "https://www.volksoper.at/spielplan/",
+     "tip": "19:00–21:00, aile seyircisi. Vardiya başlangıcına denk."
+    },
+    {
+     "id": "warrequiem",
+     "dates": [
+      "2026-12-13"
+     ],
+     "start": "11:00",
+     "end": "12:30",
+     "title": "Wiener Philharmoniker – Britten: War Requiem",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 100,
+      "hours": null
+     },
+     "source": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+     "tip": "11:00–12:30 (Musikverein). Philharmoniker abone seyircisi: Pazar öğlen +%15 tarifeyle iyi bir çıkış. Cumartesi 15:30–17:00 aynı konser (vardiya sonrası, sadece bilgi)."
+    },
+    {
+     "id": "musicalgala",
+     "dates": [
+      "2026-12-13"
+     ],
+     "start": "19:30",
+     "end": "22:00",
+     "title": "Die große Weihnachtsgala der Musicalstars (Seibert & Perman)",
+     "category": "konser",
+     "venue": "Wiener Stadthalle, Halle F",
+     "address": "Roland-Rainer-Platz 1, 1150",
+     "crowd": "Restkarten (Stadthalle)",
+     "stand": {
+      "name": "15., Hütteldorfer Straße",
+      "spots": 5,
+      "dist": 190,
+      "hours": null
+     },
+     "alt": [
+      {
+       "name": "15., Gablenzgasse 5-7",
+       "spots": 7,
+       "dist": 270,
+       "hours": null
+      }
+     ],
+     "source": "https://www.stadthalle.com/de/events/alle-events/51350/Die-grosse-Weihnachtsgala-der-Musicalstars",
+     "tip": "Kapı 18:30, başlangıç 19:30, tahmini bitiş 22:00 (Stadthalle). Pazar bütün gün +%15."
+    },
+    {
+     "id": "orchverein",
+     "dates": [
+      "2026-12-13"
+     ],
+     "start": "19:30",
+     "end": "21:30",
+     "title": "Orchesterverein der GdM (+ Brahms-Saal: Camerata Classica 20:00–22:00)",
+     "category": "konser",
+     "venue": "Musikverein, Großer Saal",
+     "address": "Musikvereinsplatz 1, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Canovagasse 1-5",
+      "spots": 6,
+      "dist": 100,
+      "hours": null
+     },
+     "source": "https://spielplan.musikverein.at/spielplan?month=2026-12",
+     "tip": "21:30 ve 22:00'de iki çıkış (Musikverein)."
+    },
+    {
+     "id": "boheme4",
+     "dates": [
+      "2026-12-13"
+     ],
+     "start": "18:00",
+     "end": "20:45",
+     "title": "La Bohème (Puccini)",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://www.wiener-staatsoper.at/kalender/detail/la-boheme/2026-12-13/",
+     "tip": "18:00–20:45: gece vardiyandan önce biter, sadece bilgi."
+    },
+    {
+     "id": "onegin1",
+     "dates": [
+      "2026-12-07"
+     ],
+     "start": "20:00",
+     "end": "22:30",
+     "title": "Onegin (bale) · Volksoper: Die Fledermaus 19:00–22:15",
+     "category": "opera",
+     "venue": "Wiener Staatsoper",
+     "address": "Opernring 2, 1010",
+     "crowd": null,
+     "stand": {
+      "name": "1., Kärntner Straße 51 / 53-55",
+      "spots": 15,
+      "dist": 80,
+      "hours": null
+     },
+     "source": "https://www.wiener-staatsoper.at/kalender/2026/dezember/",
+     "tip": "Pazartesi vardiya yok: sadece bilgi."
+    }
+   ],
+   "recs": [
+    {
+     "date": "2026-12-08",
+     "time": "10:00",
+     "title": "Bayram sabahı (kısa vardiya, +%15): Noel pazarları 10:00'da açılıyor, alışveriş merkezleri 10–18. Rathausplatz–Am Hof hattında başla, vardiya 11:30'da biter",
+     "stand": "1., Felderstraße 1A",
+     "eventId": "christkindl5"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "21:00",
+     "title": "Bayram gecesi: Uchida (Konzerthaus 21:15) → 21:40'ta Stadthalle'de ol: Let's Dance (22:10) + Nussknacker (~22:00) çifte çıkış. Alternatif: Ring'de Bohème 21:45 → Messias 22:00",
+     "stand": "15., Hütteldorfer Straße",
+     "eventId": "letsdance"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "10:00",
+     "title": "Haftanın en yağışlı günü: sabah Hauptbahnhof ve otel bölgeleri, öğleden sonra şehir merkezi pazarları. Yağmurda kimse yürümek istemez",
+     "stand": "10., Am Hauptbahnhof 3"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "21:00",
+     "title": "Konzerthaus üçlüsü: Jazzrausch 21:30 → Soulful Advent 22:00 → 300 m ötede Mozart Orchester 22:05 (Musikverein)",
+     "stand": "3., Lisztstraße 3",
+     "eventId": "jazzrausch"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "21:00",
+     "title": "21:30'da Ring'de üç salon birden boşalıyor: Garanča (Konzerthaus) + Symphoniker ve Golda Schultz (Musikverein). Sonra Volksoper 21:45 ya da 23:00'te Uni Campus",
+     "stand": "3., Lisztstraße 3",
+     "eventId": "garanca"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "21:35",
+     "title": "Haftanın gecesi: Mozart Orchester 22:05 (Canovagasse) → 22:20'de Stadthalle Gablenzgasse (Seiler & Speer 22:50, ~15.000 kişi) → dönüşte Konzerthaus Gregory Porter (23:30, kapalı gişe) ya da Gasometer Mor ve Ötesi (~23:00, teyit edilmedi)",
+     "stand": "15., Gablenzgasse 5-7",
+     "eventId": "seiler"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "14:00",
+     "title": "Advent Cumartesisi: Noel pazarları ve alışveriş caddeleri en kalabalık. Spittelberg 11:00'de açık, Maria-Theresien-Platz 22:00'ye kadar",
+     "stand": "1., Burgring 5",
+     "eventId": "xmas-city2"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "21:00",
+     "title": "Rapid–Ried çıkışı (~21:20, tahmini) Linzer Straße'de → 22:20'de Stadthalle (Seiler & Speer 22:50) → gece Belvedere (23:00) veya Musikverein night flowers bar (01:00)",
+     "stand": "14., Linzer Straße 419",
+     "eventId": "rapid-ried"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "12:00",
+     "title": "Pazar öğlen (+%15): Philharmoniker War Requiem 12:30 çıkışı, ardından Rathausplatz ve Belvedere pazarları",
+     "stand": "1., Canovagasse 1-5",
+     "eventId": "warrequiem"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "21:00",
+     "title": "Pazar gecesi (+%15): Musikverein 21:30 → Stadthalle Musical-Gala 22:00 → Belvedere kapanışı 23:00. Buzlanmaya dikkat",
+     "stand": "1., Canovagasse 1-5",
+     "eventId": "orchverein"
+    }
+   ],
+   "apps": [
+    "Salı bayram ve Pazar: taksimetre bütün gün +%15 (wien.gv.at). Bu günlerde Uber/Bolt/FreeNow'un sabit fiyat teklifini, durak işindeki taksimetre ile karşılaştır; kısa ve orta mesafede taksimetre çoğu zaman daha kazançlı.",
+    "Çarşamba–Cuma yağmurlu: yağmur başladığı ilk 30–60 dakikada app'lerde talep ve çarpan sıçrar. Durakta beklerken üç app'i açık tut; teklif kabul edersen sıradan çık, iki kanalı aynı anda tutma.",
+    "Gasometer'de (Mor ve Ötesi, Ehrenwort) ve Stadthalle Halle F'de (Filmmusik) bitiş saati kaynakta yok: etkinlik günü planet.tt / stadthalle.com'da 'Ende' bilgisine bak, yoksa app'in talep haritasında 11. ve 15. bölge kızarıyor mu diye izle."
+   ],
+   "mentor": "Evlat, bu hafta iki şeyi aklında tut: bayram ve yağmur. Salı tatil, bütün gün yüksek tarife var ama sabah vardiyan kısa; o yüzden asıl kazancın Salı gecesi. Stadthalle'de iki salon aynı anda boşalacak, 21:40'ta yerini al. Çarşamba'dan Cuma'ya yağmur var: yağmurlu gece çok iş demek ama ıslak asfaltta fren mesafesi uzar, yayaları da geç görürsün; Ring'de ve Gürtel'de yavaş git. Cuma haftanın gecesi: 15.000 kişilik bir çıkışta kapının önüne değil, bir sokak öteye, Gablenzgasse'ye dur; yolcu sana yürüyerek gelsin, sen trafikte sıkışma. Mor ve Ötesi'ne gelen gençlerle Türkçe konuşabilmen bir avantaj: kibar ol, kartını ver, bu insanlar bir dahaki sefere seni arar. Pazar gecesi buz olabilir: son turu erken bitirmekten korkma, sağlam araba ve sağlam şoför ertesi hafta da kazanır."
+  }
+ }
+}
