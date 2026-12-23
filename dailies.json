@@ -1,0 +1,1701 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-22T08:06:10Z",
+  "dailies": {
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "weekday": "Salı",
+      "headline": "Noel öncesi son 2 gün alışveriş/pazar yoğunluğu ve 21:30–22:30 arası 7 büyük salon çıkışı (Staatsoper, Konzerthaus, Musikverein, Stadthalle, Burgtheater)",
+      "updated": "09:10",
+      "weather": {
+        "text": "Çoğunlukla çok bulutlu ve kuru (yağış neredeyse yok, en fazla tek tük damla); zayıf–orta kuzeybatı rüzgârı. Gündüz 6–8 °C, gece 6–7 °C.",
+        "source": "https://wetter.orf.at/wien/"
+      },
+      "events": [
+        {
+          "title": "Wiener Christkindlmarkt & Advent pazarları (Noel öncesi son 2 gün)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz (1010) · ayrıca Schönbrunn (10:00–21:00), Belvedere, Spittelberg, Karlsplatz, Stephansplatz",
+          "stand": "1., Felderstraße 1A (8 yer, ~100 m) / 1., Universitätsring 2 (4 yer, 21:30–24h, ~207 m)",
+          "source": "https://www.viennaevening.com/journal/vienna-christmas-markets-2026"
+        },
+        {
+          "title": "Max und Moritz (Ballettkomödie – gündüz gösterimi)",
+          "time": "11:00",
+          "end": "13:15",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer, ~159 m) / 9., Fluchtgasse 2 (3 yer, 08–20h, ~285 m)",
+          "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+        },
+        {
+          "title": "Les Pêcheurs de perles (Bizet – Opera)",
+          "time": "19:00",
+          "end": "21:30",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Opernring / Kärntner Straße (3 yer, 21:30–24h, ~67 m) / 1., Operngasse 6–8 (3 yer, 18–09h, ~73 m)",
+          "source": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/"
+        },
+        {
+          "title": "Wiener Symphoniker / Wiener Singakademie – Bach: Weihnachtsoratorium",
+          "time": "19:00",
+          "end": "21:30",
+          "endNote": "yaklaşık (resmi sayfa: approx. 21:30)",
+          "venue": "Wiener Konzerthaus, Großer Saal, Lothringerstraße 20, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~79 m) / 1., Lothringerstraße ggü. 11 (5 yer, 19–07h, ~213 m)",
+          "source": "https://konzerthaus.at/en/program-and-tickets/wiener-symphoniker-wiener-singakademie-de-marchi/63697"
+        },
+        {
+          "title": "Homin – „Ukrainische Weihnacht“ (kapalı gişe)",
+          "time": "19:30",
+          "end": null,
+          "endNote": "bitiş saati açıklanmamış (~21:15–21:30 tahmini)",
+          "venue": "Wiener Konzerthaus, Mozart-Saal, Lothringerstraße 20, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~79 m) / 1., Lothringerstraße ggü. 11 (5 yer, 19–07h, ~213 m)",
+          "source": "https://konzerthaus.at/en/program-and-tickets"
+        },
+        {
+          "title": "Christmas Concert – „The Sound of Christmas“ (Imperial Philharmonic)",
+          "time": "19:30",
+          "end": null,
+          "endNote": "bitiş saati açıklanmamış (~21:30 tahmini)",
+          "venue": "Musikverein, Großer Saal, Musikvereinsplatz 1, 1010",
+          "stand": "1., Canovagasse 1–5 (6 yer, ~86 m) / 1., Kärntner Ring ggü. Canovagasse (2 yer, ~94 m)",
+          "source": "https://www.wien.info/de/aktuell/veranstaltungen/christmas-concert-1123306"
+        },
+        {
+          "title": "Ungeduld des Herzens (Stefan Zweig, kapalı gişe)",
+          "time": "19:30",
+          "end": "22:20",
+          "venue": "Akademietheater, Lisztstraße 1, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~86 m) / 1., Lothringerstraße ggü. 11 (5 yer, 19–07h, ~197 m)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Lords of the Sound – Hogwarts Magic Symphony",
+          "time": "20:00",
+          "end": "22:25",
+          "endNote": "ara dahil beklenen bitiş (resmi sayfa: 22:25)",
+          "venue": "Wiener Stadthalle, Halle F, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer, ~155 m) / 15., Gablenzgasse 5–7 (7 yer, ~286 m)",
+          "source": "https://stadthalle.com/en/events/all-events/51377"
+        },
+        {
+          "title": "Das Ferienhaus (Simon Stone / Ibsen)",
+          "time": "18:30",
+          "end": "22:30",
+          "venue": "Burgtheater, Universitätsring 2, 1010",
+          "stand": "1., Universitätsring 2 (4 yer, 21:30–24h, ~74 m) / 1., Felderstraße 1A (8 yer, ~264 m)",
+          "source": "https://www.burgtheater.at/spielplan"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı · U1 Hauptbahnhof yoğunluğu",
+          "text": "Merkezi S-Bahn Stammstrecke kapalı; U1 Südtiroler Platz / Hauptbahnhof aktarmasında yoğun saatlerde kuyruk oluşuyor, bavullu gar yolcuları taksiye kayabiliyor.",
+          "source": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "U6 sabah aksaması (Burggasse-Stadthalle) · diğer metrolar normal",
+          "text": "Canlı OGD verisinde U6 Floridsdorf yönünde Burggasse-Stadthalle bölgesindeki sağlık müdahalesi (tahmini 09:15) sonrası düzensiz sefer aralıkları görülüyor; diğer U-Bahn hatları normal. 74A hattında inşaat kaynaklı durak düzenlemesi sürüyor.",
+          "source": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "type": "road",
+          "title": "Otoyollar açık · merkezde Noel alışverişi ve pazar yoğunluğu",
+          "text": "ASFINAG canlı verisinde (08:08) Viyana otoyol ve çevre yollarında aktif kapama veya kaza yok. Noel arifesinden 2 gün önce Mariahilfer Straße, 1. Bölge, Rathausplatz ve Schönbrunn çevresinde öğleden sonra yavaşlama beklenebilir.",
+          "source": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "type": "demo",
+          "title": "16:30–19:30 Kärntnerstraße 8",
+          "text": "Kärntnerstraße 8 (1010) önünde 16:30–19:30 arası duyurulmuş hayvan hakları eylemi var",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:08",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 – Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "2/10 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "2/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "0/8 boş (7 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "6/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter Wien (22.12.2026)",
+          "url": "https://wetter.orf.at/wien/"
+        },
+        {
+          "title": "Wiener Stadthalle – Lords of the Sound (22.12.2026)",
+          "url": "https://stadthalle.com/en/events/all-events/51377"
+        },
+        {
+          "title": "Wiener Staatsoper – Les Pêcheurs de perles (22.12.2026)",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-22/"
+        },
+        {
+          "title": "Wiener Konzerthaus – Bach: Weihnachtsoratorium (22.12.2026)",
+          "url": "https://konzerthaus.at/en/program-and-tickets/wiener-symphoniker-wiener-singakademie-de-marchi/63697"
+        },
+        {
+          "title": "Wiener Konzerthaus – Programm (Homin, 22.12.2026)",
+          "url": "https://konzerthaus.at/en/program-and-tickets"
+        },
+        {
+          "title": "wien.info – Christmas Concert im Musikverein (22.12.2026)",
+          "url": "https://www.wien.info/de/aktuell/veranstaltungen/christmas-concert-1123306"
+        },
+        {
+          "title": "Burgtheater & Akademietheater – Spielplan (22.12.2026)",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Volksoper Wien – Spielplan Dez. 2026",
+          "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+        },
+        {
+          "title": "Vienna Christmas Markets 2026 – Hours",
+          "url": "https://www.viennaevening.com/journal/vienna-christmas-markets-2026"
+        },
+        {
+          "title": "Stadt Wien – S-Bahn Stammstrecke Sperre",
+          "url": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "title": "Wiener Linien OGD Realtime TrafficInfoList",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "title": "VerkehrJetzt – ASFINAG Verkehr Wien",
+          "url": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "title": "demosheute.at – Demo Wien heute (22.12.2026)",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – Live Ladestationen Wien",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "weekday": "Pazar",
+      "headline": "4. Advent Pazarı ve 21:15–22:30 arası beş büyük kültür/konser çıkışı (Volksoper, Musikverein, Konzerthaus, Staatsoper, Burgtheater + kapalı gişe Gasometer)",
+      "updated": "09:10",
+      "weather": {
+        "text": "Değişken–çok bulutlu, ara ara güneşli; öğleden sonra kısa süreli sağanak ihtimali var. Canlı–kuvvetli güney rüzgârıyla çok ılık: sabah 9–12 °C, öğleden sonra 14 °C'ye kadar.",
+        "source": "https://wetter.orf.at/wien/"
+      },
+      "events": [
+        {
+          "title": "Wiener Christkindlmarkt & Advent pazarları (4. Advent Pazarı)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz (1010) · ayrıca Schönbrunn, Belvedere, Spittelberg, Karlsplatz",
+          "stand": "1., Felderstraße 1A (8 yer, ~100 m) / 1., Universitätsring 2 (4 yer, 21:30–24h, ~207 m)",
+          "source": "https://roamvienna.com/vienna-christmas-markets/"
+        },
+        {
+          "title": "Wiener Philharmoniker – 4. Abonnementkonzert (Klaus Mäkelä, kapalı gişe)",
+          "time": "11:00",
+          "end": null,
+          "endNote": "bitiş saati açıklanmamış (~13:00 tahmini)",
+          "venue": "Musikverein, Großer Saal, Musikvereinsplatz 1, 1010",
+          "stand": "1., Canovagasse 1–5 (6 yer, ~86 m) / 1., Kärntner Ring ggü. Canovagasse (2 yer, ~94 m)",
+          "source": "https://www.wienerphilharmoniker.at/de/konzerte/4-abonnementkonzert/10886/"
+        },
+        {
+          "title": "Chicago (Musical – matine)",
+          "time": "11:00",
+          "end": "13:45",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer, ~159 m) / 9., Fluchtgasse 2 (3 yer, 08–20h, ~285 m)",
+          "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+        },
+        {
+          "title": "Gery Seidl – Aufputzt is! (geliş akışı)",
+          "time": "15:00",
+          "end": null,
+          "endNote": "bitiş ~17:00 tahmini",
+          "venue": "Globe Wien – Marx Halle, Karl-Farkas-Gasse 19, 1030",
+          "stand": "3., Karl-Farkas-Gasse 19 (6 yer, ~61 m)",
+          "source": "https://www.volume.at/events/gery-seidl-2026-12-20/"
+        },
+        {
+          "title": "Chicago (Musical – akşam)",
+          "time": "18:30",
+          "end": "21:15",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer, ~159 m)",
+          "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+        },
+        {
+          "title": "Christmas Concert „Musik der Meister“ (Chor & Orchester von St. Augustin)",
+          "time": "19:30",
+          "end": "21:30",
+          "venue": "Musikverein, Großer Saal, Musikvereinsplatz 1, 1010",
+          "stand": "1., Canovagasse 1–5 (6 yer, ~86 m) / 1., Kärntner Ring ggü. Canovagasse (2 yer, ~94 m)",
+          "source": "https://spielplan.musikverein.at/spielplan"
+        },
+        {
+          "title": "Wiener Symphoniker / Wiener Singakademie – Bach: Weihnachtsoratorium",
+          "time": "19:00",
+          "end": "21:30",
+          "endNote": "yaklaşık (resmi sayfa: approx. 21:30)",
+          "venue": "Wiener Konzerthaus, Großer Saal, Lothringerstraße 20, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~79 m) / 1., Lothringerstraße ggü. 11 (5 yer, 19–07h, ~213 m)",
+          "source": "https://konzerthaus.at/en/program-and-tickets/wiener-symphoniker-wiener-singakademie-de-marchi/63698"
+        },
+        {
+          "title": "La Damnation de Faust (Berlioz)",
+          "time": "19:00",
+          "end": "21:45",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Opernring / Kärntner Straße (3 yer, 21:30–24h, ~67 m) / 1., Operngasse 6–8 (3 yer, 18–09h, ~73 m)",
+          "source": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-20/"
+        },
+        {
+          "title": "Hamlet (Shakespeare)",
+          "time": "19:00",
+          "end": "21:50",
+          "endNote": "2 sa 50 dk, 1 ara",
+          "venue": "Burgtheater, Universitätsring 2, 1010",
+          "stand": "1., Universitätsring 2 (4 yer, 21:30–24h, ~74 m) / 1., Felderstraße 1A (8 yer, ~264 m)",
+          "source": "https://www.burgtheater.at/produktionen/hamlet"
+        },
+        {
+          "title": "Danger Dan – Keine Angst Tour 2026 (kapalı gişe, tur finali)",
+          "time": "20:00",
+          "end": null,
+          "endNote": "kapı 19:00, başlangıç 20:00; bitiş açıklanmamış (~22:15–22:30 tahmini)",
+          "venue": "Raiffeisen Halle im Gasometer, Guglgasse 8, 1110",
+          "stand": "11., Rosa-Fischer-Gasse (8 yer, ~167 m)",
+          "source": "https://www.volume.at/events/danger-dan-2026-12-20/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı · U1 Hauptbahnhof yoğunluğu",
+          "text": "S-Bahn Stammstrecke kapalı olmaya devam ediyor; U1 Südtiroler Platz / Hauptbahnhof çıkışında yoğun saatlerde kuyruk oluşuyor ve gar aktarmalı yolcular taksiye kayabiliyor.",
+          "source": "https://wien.orf.at/stories/3384311/"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "Metro hatlarında aktif büyük arıza yok (sabah 63A kısa gecikme)",
+          "text": "Canlı OGD verisine göre U-Bahn hatları normal işliyor; 63A hattında sabah yanlış park kaynaklı kısa gecikme (tahmini 09:25'e kadar) ve 74A/80A hatlarında inşaat kaynaklı durak düzenlemeleri var.",
+          "source": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "type": "road",
+          "title": "Otoyollar açık · Advent pazarları çevresinde öğleden sonra yavaşlama",
+          "text": "ASFINAG canlı verisinde Viyana otoyol ve çevre yollarında (A1, A2, A4, A22, A23) aktif kaza veya kapama yok. 4. Advent Pazarı nedeniyle öğleden sonra Rathausplatz, Schönbrunn ve Belvedere çevresinde yoğunluk beklenebilir.",
+          "source": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "type": "demo",
+          "title": "Bugün duyurulmuş gösteri yok",
+          "text": "20.12.2026 Pazar günü için Viyana'da duyurulmuş gösteri bulunmuyor (sıradaki duyurulu eylem 22.12 Salı).",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:10",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "6/10 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "2/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "2/8 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "8/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter Wien (20.12.2026)",
+          "url": "https://wetter.orf.at/wien/"
+        },
+        {
+          "title": "Wiener Philharmoniker – 4. Abonnementkonzert (20.12.2026)",
+          "url": "https://www.wienerphilharmoniker.at/de/konzerte/4-abonnementkonzert/10886/"
+        },
+        {
+          "title": "Volksoper Wien – Spielplan Dez. 2026 (Chicago)",
+          "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+        },
+        {
+          "title": "Musikverein Wien – Spielplan (20.12.2026)",
+          "url": "https://spielplan.musikverein.at/spielplan"
+        },
+        {
+          "title": "Wiener Konzerthaus – Bach: Weihnachtsoratorium",
+          "url": "https://konzerthaus.at/en/program-and-tickets/wiener-symphoniker-wiener-singakademie-de-marchi/63698"
+        },
+        {
+          "title": "Wiener Staatsoper – La Damnation de Faust",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/detail/la-damnation-de-faust/2026-12-20/"
+        },
+        {
+          "title": "Burgtheater – Hamlet (20.12.2026)",
+          "url": "https://www.burgtheater.at/produktionen/hamlet"
+        },
+        {
+          "title": "Volume.at – Danger Dan @ Gasometer (20.12.2026)",
+          "url": "https://www.volume.at/events/danger-dan-2026-12-20/"
+        },
+        {
+          "title": "Volume.at – Gery Seidl @ Globe Wien (20.12.2026)",
+          "url": "https://www.volume.at/events/gery-seidl-2026-12-20/"
+        },
+        {
+          "title": "Vienna Christmas Markets (2026)",
+          "url": "https://roamvienna.com/vienna-christmas-markets/"
+        },
+        {
+          "title": "ORF Wien – U1 Hauptbahnhof / S-Bahn Stammstrecke",
+          "url": "https://wien.orf.at/stories/3384311/"
+        },
+        {
+          "title": "Wiener Linien OGD Realtime Traffic Info",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "title": "VerkehrJetzt – ASFINAG Verkehr Wien",
+          "url": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "title": "demosheute.at – Demos Wien (20.12.2026)",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – Canlı şarj istasyonları",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "weekday": "Cumartesi",
+      "headline": "Son Advent Cumartesi'si ve kapalı gişe Wanda (Stadthalle, ~15.000 kişi, bitiş 22:45) — akşam 21:45–23:15 arası çifte altın pencere",
+      "updated": "09:06",
+      "weather": {
+        "text": "Değişken–çok bulutlu, zaman zaman güneşli; öğlene doğru hafif sağanak ihtimali artıyor. Canlı/kuvvetli güney rüzgârıyla ılık 10–12 °C; akşam ve gece kuru, 6–9 °C civarı.",
+        "source": "https://wetter.orf.at/wien/"
+      },
+      "events": [
+        {
+          "title": "Wiener Christkindlmarkt & Advent pazarları (son alışveriş Cumartesi'si)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz (1010) · ayrıca Schönbrunn, Belvedere, Spittelberg, Karlsplatz",
+          "stand": "1., Felderstraße 1A (~76 m) / 1., Universitätsring 2 (21:30–24h, ~207 m)",
+          "source": "https://roamvienna.com/vienna-christmas-markets/"
+        },
+        {
+          "title": "Wiener Philharmoniker – 4. Abonnementkonzert (Klaus Mäkelä, kapalı gişe · geliş akışı)",
+          "time": "15:30",
+          "end": null,
+          "endNote": "bitiş ~17:30 tahmini",
+          "venue": "Musikverein, Großer Saal, Musikvereinsplatz 1, 1010",
+          "stand": "1., Canovagasse 1–5 (~86 m) / 1., Kärntner Ring ggü. Canovagasse (~94 m)",
+          "source": "https://www.wienerphilharmoniker.at/de/konzerte/4-abonnementkonzert/10885/"
+        },
+        {
+          "title": "Arnold Schoenberg Chor & Lautten Compagney Berlin",
+          "time": "19:00",
+          "end": null,
+          "endNote": "bitiş saati açıklanmamış (~21:15 tahmini)",
+          "venue": "Musikverein, Großer Saal, Musikvereinsplatz 1, 1010",
+          "stand": "1., Canovagasse 1–5 (~86 m) / 1., Kärntner Ring ggü. Canovagasse (~94 m)",
+          "source": "https://bachtrack.com/concert-event/arnold-schoenberg-chor-lautten-compagney-berlin-musikverein-grosser-saal-19-december-2026/443733"
+        },
+        {
+          "title": "Der Opernball (Operette)",
+          "time": "19:00",
+          "end": "21:45",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (~186 m)",
+          "source": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+        },
+        {
+          "title": "Die Tanzgeiger / Helene Blum & Harald Haugaard (»Frohe Weihnachten & God Jul«)",
+          "time": "19:30",
+          "end": "21:45",
+          "endNote": "yaklaşık (resmi sayfa: ca. 21:45)",
+          "venue": "Wiener Konzerthaus, Mozart-Saal, Lothringerstraße 20, 1030",
+          "stand": "3., Lisztstraße 3 (~89 m) / 1., Lothringerstraße ggü. 11 (19–07h, ~203 m)",
+          "source": "https://konzerthaus.at/de/programm-und-karten/die-tanzgeiger-helene-blum-harald-haugaard-gaste/63859"
+        },
+        {
+          "title": "Les Pêcheurs de perles (Bizet)",
+          "time": "19:30",
+          "end": "22:00",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Operngasse 6–8 (18–09h, ~75 m) / 1., Opernring–Kärntner Str. (21:30–24h, ~87 m)",
+          "source": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-19/"
+        },
+        {
+          "title": "Die Physiker (Premiere)",
+          "time": "19:30",
+          "end": null,
+          "endNote": "bitiş saati belirtilmemiş; prömiyer sonrası davet var",
+          "venue": "Burgtheater, Universitätsring 2, 1010",
+          "stand": "1., Universitätsring 2 (21:30–24h, ~74 m)",
+          "source": "https://www.burgtheater.at/veranstaltungen/die-physiker/2026-12-19"
+        },
+        {
+          "title": "Wanda – Weihnachten mit Wanda (kapalı gişe, ~15.000 kişi)",
+          "time": "19:30",
+          "end": "22:45",
+          "endNote": "tahmini resmi saat (kapı 18:30, ön grup 19:30)",
+          "venue": "Wiener Stadthalle, Halle D, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (~135 m) / 15., Gablenzgasse 5–7 (~298 m)",
+          "source": "https://www.stadthalle.com/en/events/all-events/51201/Wanda-2026"
+        },
+        {
+          "title": "X-Mas Discofieber XXL",
+          "time": "21:00",
+          "end": null,
+          "endNote": "gece parti etkinliği, çıkışlar 00:00–02:00 arası",
+          "venue": "MuseumsQuartier, Museumsplatz 1/5, 1070",
+          "stand": "6., Mariahilfer Straße 1 (~215 m) / 1., Volksgartenstraße 3–5 (20–05h, ~271 m)",
+          "source": "https://www.szene1.at/event/discofieber-xx-mas-special-im-mq-museumsquartier-wien-neubau-19-12-2026-1-eid486933"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "road",
+          "title": "Son Advent alışveriş Cumartesi'si + Stadthalle (Wanda) trafik yoğunluğu",
+          "text": "ARBÖ ve WKO uyarıyor: Noel öncesi son büyük alışveriş Cumartesi'sinde A2, Triester Str., Altmannsdorfer Str. ve merkez alışveriş caddelerinde yoğunluk var. Akşam Stadthalle (~15.000 kişi) çevresinde (Neubaugürtel, Hütteldorfer Str., Gablenzgasse, Nibelungenviertel) özellikle 18:30–19:30 ve 22:45 çıkışında sıkışıklık bekleniyor.",
+          "source": "https://www.vienna.at/arboe-warnt-vor-stau-wochenende-in-und-um-wien/11674049"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "13A (Advent-Einkaufssamstag) yönlendirmesi ve U4 aralık düzensizliği",
+          "text": "Alışveriş Cumartesi'si nedeniyle 13A hattı Neubaugasse / Kellermanngasse üzerinden Parlament–Volkstheater yönüne yönlendiriliyor. U4 hattında ise sabah saatlerinde araç kirlenmesi kaynaklı iki yönde düzensiz aralıklar bildirildi (canlı OGD).",
+          "source": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı · U1 Hauptbahnhof yoğunluğu",
+          "text": "S-Bahn Stammstrecke kapalı olmaya devam ettiği için U1 Südtiroler Platz / Hauptbahnhof çıkışında yoğun saatlerde kuyruk oluşuyor; gar aktarmalı yolcular taksiye kayabiliyor.",
+          "source": "https://wien.orf.at/stories/3384311/"
+        },
+        {
+          "type": "demo",
+          "title": "Küçük eylem: Handelskai 94/96, 1200 (15:30–17:30)",
+          "text": "Vienna Animal Save ekranlı farkındalık eylemi (Millennium City önü). Büyük yol kapaması beklenmiyor.",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:06",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "5/10 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "4/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "2/8 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "6/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter Wien (19.12.2026)",
+          "url": "https://wetter.orf.at/wien/"
+        },
+        {
+          "title": "Wiener Stadthalle – Wanda (19.12.2026)",
+          "url": "https://www.stadthalle.com/en/events/all-events/51201/Wanda-2026"
+        },
+        {
+          "title": "Wiener Staatsoper – Les Pêcheurs de perles",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/detail/les-pecheurs-de-perles/2026-12-19/"
+        },
+        {
+          "title": "Volksoper Wien – Spielplan Dez. 2026",
+          "url": "https://www.volksoper.at/spielplan/dezember-2026.de.html"
+        },
+        {
+          "title": "Wiener Konzerthaus – Die Tanzgeiger",
+          "url": "https://konzerthaus.at/de/programm-und-karten/die-tanzgeiger-helene-blum-harald-haugaard-gaste/63859"
+        },
+        {
+          "title": "Wiener Philharmoniker – Musikverein 15:30",
+          "url": "https://www.wienerphilharmoniker.at/de/konzerte/4-abonnementkonzert/10885/"
+        },
+        {
+          "title": "Bachtrack – Musikverein 19:00",
+          "url": "https://bachtrack.com/concert-event/arnold-schoenberg-chor-lautten-compagney-berlin-musikverein-grosser-saal-19-december-2026/443733"
+        },
+        {
+          "title": "Burgtheater – Die Physiker Premiere",
+          "url": "https://www.burgtheater.at/veranstaltungen/die-physiker/2026-12-19"
+        },
+        {
+          "title": "SZENE1 – X-Mas Discofieber XXL (MQ)",
+          "url": "https://www.szene1.at/event/discofieber-xx-mas-special-im-mq-museumsquartier-wien-neubau-19-12-2026-1-eid486933"
+        },
+        {
+          "title": "ARBÖ Stau-Warnung Wien (19.12.2026)",
+          "url": "https://www.vienna.at/arboe-warnt-vor-stau-wochenende-in-und-um-wien/11674049"
+        },
+        {
+          "title": "WKO Verkehrsinfo Wien Nr. 101",
+          "url": "https://www.wko.at/wien/verkehr-betriebsstandort/verkehrsinfo-nr-101-dezember-2026"
+        },
+        {
+          "title": "Wiener Linien OGD Live-Störungen",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "title": "ORF Wien – U1 Hauptbahnhof / Stammstrecke",
+          "url": "https://wien.orf.at/stories/3384311/"
+        },
+        {
+          "title": "DemosHeute Wien (19.12.2026)",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "Vienna Christmas Markets 2026",
+          "url": "https://roamvienna.com/vienna-christmas-markets/"
+        },
+        {
+          "title": "ChargeMetrics (Canlı istasyon durumu)",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "weekday": "Cuma",
+      "headline": "Son Advent Cuması: 21:15–22:15 arası Konzerthaus (Philharmoniker, kapalı gişe), Musikverein ve Staatsoper peş peşe boşalıyor",
+      "updated": "09:09",
+      "weather": {
+        "text": "Sabah sisli ve soğuk (1–2 °C), öğlene doğru sis dağılıp yer yer güneş açıyor; orta-canlı güney rüzgârıyla 8–10 °C'ye ısınıyor. Akşam ve gece kuru, 8–9 °C civarı.",
+        "source": "https://wetter.orf.at/wien/"
+      },
+      "events": [
+        {
+          "title": "Wiener Christkindlmarkt (her gün 10–22)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz, 1010",
+          "stand": "Universitätsring 2 (4 yer, 21:30–24) · Burgring 5 (6 yer) · Schottengasse ggü. 6–8 (10 yer)",
+          "source": "https://www.christkindlmarkt.at/besuch/"
+        },
+        {
+          "title": "Tonkünstler-Orchester Niederösterreich (Großer Saal)",
+          "time": "19:30",
+          "end": "21:15",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "1., Kärntner Ring 11–13 (6 yer) · 1., Kärntner Ring 3–5 (5 yer)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Wiener Philharmoniker / Mäkelä (Großer Saal · biletler tükendi)",
+          "time": "19:30",
+          "end": "21:20",
+          "endNote": "Konzerthaus: ca. 21:20",
+          "venue": "Wiener Konzerthaus, Lothringerstraße 20, 1030",
+          "stand": "1., Lothringerstraße ggü. 13 (4 yer) · 1., Lothringerstraße ggü. 11 (5 yer, 19–07) · 3., Lisztstraße 3 (9 yer)",
+          "source": "https://konzerthaus.at/de/programm-und-karten/wiener-philharmoniker-maekelae/63790"
+        },
+        {
+          "title": "Die Möwe (Kasino · biletler tükendi)",
+          "time": "19:00",
+          "end": "21:45",
+          "venue": "Kasino am Schwarzenbergplatz, Schwarzenbergplatz 1, 1010",
+          "stand": "1., Kärntner Ring / Canovagasse / Schwarzenbergplatz 18 (4 yer) · 3., Lisztstraße 3 (9 yer)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Wiener Mozart Orchester (Brahms-Saal)",
+          "time": "20:15",
+          "end": "22:05",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "1., Kärntner Ring 11–13 (6 yer) · 1., Kärntner Ring 3–5 (5 yer)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Die Zauberflöte (Großer Saal)",
+          "time": "19:00",
+          "end": "22:15",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Kärntner Straße 51/53–55 (15 yer) · 1., Opernring 17 (6 yer, 22–06) · 1., Opernring / Kärntner Straße (3 yer, 21:30–24)",
+          "source": "https://www.wiener-staatsoper.at/kalender/2026/dezember/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "wiener-linien",
+          "title": "U1, U4, U6 ve Linie 1 – sabah düzensiz seferler",
+          "text": "Sabah saatlerinde U1, U4, U6 (işletme aksaması) ve Linie 1'de (makas arızası / rayda hayvan nedeniyle 09:30'a kadar kısmi sefer) düzensiz aralıklar; 15A'da polis müdahalesi, 63A'da trafik yoğunluğu bildirildi.",
+          "source": "https://oeffigo.app/stoerungen/wien/"
+        },
+        {
+          "type": "road",
+          "title": "Son Advent hafta sonu alışveriş ve seyahat yoğunluğu",
+          "text": "ARBÖ 18–20.12 için alışveriş merkezi girişlerinde ve ana arterlerde yoğunluk bekliyor; Cuma öğleden sonra AVM ve Ring çevresinde trafik ağırlaşabilir.",
+          "source": "https://www.arboe.at/infos/verkehrsinformationen/wochenendprognose"
+        },
+        {
+          "type": "demo",
+          "title": "Bugün duyurulmuş gösteri yok",
+          "text": "DemosHeute listesinde 18.12 için kayıtlı gösteri bulunmuyor (sonraki yarın 19.12 Handelskai 94/96).",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:08",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "2/10 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "2/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "0/8 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "3/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter – Wien",
+          "url": "https://wetter.orf.at/wien/"
+        },
+        {
+          "title": "Musikverein – Spielplan Dezember 2026",
+          "url": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Wiener Konzerthaus – Wiener Philharmoniker / Mäkelä",
+          "url": "https://konzerthaus.at/de/programm-und-karten/wiener-philharmoniker-maekelae/63790"
+        },
+        {
+          "title": "Wiener Staatsoper – Kalender Dezember 2026",
+          "url": "https://www.wiener-staatsoper.at/kalender/2026/dezember/"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Wiener Christkindlmarkt – Besuch",
+          "url": "https://www.christkindlmarkt.at/besuch/"
+        },
+        {
+          "title": "ÖffiGo – Störungen in Wien (Wiener Linien)",
+          "url": "https://oeffigo.app/stoerungen/wien/"
+        },
+        {
+          "title": "ARBÖ – Wochenendprognose",
+          "url": "https://www.arboe.at/infos/verkehrsinformationen/wochenendprognose"
+        },
+        {
+          "title": "DemosHeute – Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – Canlı İstasyon Durumu",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "weekday": "Pazar",
+      "updated": "09:07",
+      "headline": "Yağmurlu, rüzgârlı Advent Pazarı: gece ana dalga 21:30–22:00 arası Musikverein, Akademietheater ve Stadthalle Weihnachtsgala (~22:00) çıkışları.",
+      "weather": {
+        "text": "Çoğunlukla bulutlu, öğleden itibaren sağanak yağmur; batıdan canlı-kuvvetli rüzgâr, hamleler 40–70 km/s. En yüksek ~6 °C (Hohe Warte 2/6 °C). ORF Wetter, 13.12.2026.",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Orchester Wiener Akademie (Musikverein Großer Saal)",
+          "time": "11:00",
+          "end": "12:30",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "Kärntner Ring 11–13 (6) · Kärntner Ring 3–5 (5)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Sing Along »Weihnachten« (Konzerthaus Mozart-Saal; ayrıca 17:00)",
+          "time": "14:00",
+          "end": null,
+          "endNote": "tahmini; bitiş saati yayınlanmamış",
+          "venue": "Wiener Konzerthaus, Lothringerstraße 20, 1030",
+          "stand": "1., Lothringerstraße ggü. 13 (4) · 3., Lisztstraße 3 (9)",
+          "source": "https://konzerthaus.at/de/programm-und-karten"
+        },
+        {
+          "title": "Volksoper – öğleden sonra gösterisi",
+          "time": "14:00",
+          "end": null,
+          "endNote": "tahmini; bitiş saati sayfada yok",
+          "venue": "Volksoper, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer)",
+          "source": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "La Bohème (Staatsoper)",
+          "time": "18:00",
+          "end": null,
+          "endNote": "tahmini; bitiş saati sayfada yok (Puccini, bir aralı, tipik ~2,5 saat → ~20:30–20:45 [TAHMİN])",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "Kärntner Straße 51/53–55 (15 yer) · Opernring 17 (6 yer, 22–06)",
+          "source": "https://www.wiener-staatsoper.at/kalender/2026/dezember/"
+        },
+        {
+          "title": "Die Wurzel aus Sein (Akademietheater)",
+          "time": "18:00",
+          "end": "21:30",
+          "venue": "Akademietheater, Lisztstraße 1, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Orchesterverein der Gesellschaft der Musikfreunde (Großer Saal)",
+          "time": "19:30",
+          "end": "21:30",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "Kärntner Ring 11–13 (6) · Kärntner Ring 3–5 (5)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Die große Weihnachtsgala der Musicalstars",
+          "time": "19:30",
+          "end": "22:00",
+          "endNote": "Stadthalle: 'Voraussichtliches Ende inkl. Pause'",
+          "venue": "Wiener Stadthalle Halle F, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer); 1.000+ kişilik etkinlikte §14(2) ile çıkış önünde sıraya girilebilir",
+          "source": "https://www.stadthalle.com/de/events/alle-events/51350/Die-grosse-Weihnachtsgala-der-Musicalstars"
+        },
+        {
+          "title": "Camerata Classica – Vier Jahreszeiten (Brahms-Saal)",
+          "time": "20:00",
+          "end": "22:00",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "Kärntner Ring 11–13 (6) · Kärntner Ring 3–5 (5)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Wiener Christkindlmarkt (her gün 10–22)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz, 1010",
+          "stand": "Universitätsring 2 (21:30–24) · Burgring 5 · Schottengasse ggü. 6–8 (10)",
+          "source": "https://www.christkindlmarkt.at/besuch/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "road",
+          "title": "VCM Winterlauf – Prater Hauptallee",
+          "text": "Prater Hauptallee bölgesinde koşu (5 km 10:00, 10 km 11:10). Linie 18 yalnızca Burggasse-Stadthalle ↔ Schlachthausgasse arasında, tahmini 13:30'a kadar. Prater/Lusthaus tarafında öğlene kadar yavaşlık.",
+          "source": "https://www.vienna-marathon.com/?go=winterrun-1&lang=de"
+        },
+        {
+          "type": "oebb",
+          "title": "S80 Meidling ↔ Hütteldorf: raylı sistem yerine otobüs",
+          "text": "Bauarbeiten nedeniyle 13.12. S80 bu kesimde çalışmıyor, Schienenersatzverkehr var (ikincil kaynak, ÖBB'den teyit et).",
+          "source": "https://oeffigo.app/stoerungen/meldung/bauarbeiten-schienenersatzverkehr-geaenderte-fahrzeiten-wien-hue--oebb-928233"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "U4 düzensiz aralıklar (sabah)",
+          "text": "08:30'dan beri bir müdahale sonrası U4'te düzensiz sefer aralıkları bildirildi.",
+          "source": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "type": "demo",
+          "title": "Graben 20 – sokak eylemi",
+          "text": "14:30–17:30, Graben 20 (yaya bölgesi; trafik etkisi küçük).",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:07",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "0/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "5/10 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "2/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "3/8 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "6/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter – Prognose Wien",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Musikverein – Spielplan Dezember 2026",
+          "url": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Konzerthaus – Programm",
+          "url": "https://konzerthaus.at/de/programm-und-karten"
+        },
+        {
+          "title": "Wiener Staatsoper – Kalender Dezember 2026",
+          "url": "https://www.wiener-staatsoper.at/kalender/2026/dezember/"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Volksoper – Schedule",
+          "url": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "Wiener Stadthalle – Weihnachtsgala der Musicalstars",
+          "url": "https://www.stadthalle.com/de/events/alle-events/51350/Die-grosse-Weihnachtsgala-der-Musicalstars"
+        },
+        {
+          "title": "Wiener Christkindlmarkt – Öffnungszeiten",
+          "url": "https://www.christkindlmarkt.at/besuch/"
+        },
+        {
+          "title": "Bundesliga – Spieltag 16 (Wien'de iç saha maçı yok)",
+          "url": "https://www.bundesliga.at/de/spielplan?spieltag=16"
+        },
+        {
+          "title": "VCM Winterlauf",
+          "url": "https://www.vienna-marathon.com/?go=winterrun-1&lang=de"
+        },
+        {
+          "title": "schwarzkappler.info – Wiener Linien Störungen (OGD)",
+          "url": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "title": "ÖffiGo – S80 Schienenersatzverkehr",
+          "url": "https://oeffigo.app/stoerungen/meldung/bauarbeiten-schienenersatzverkehr-geaenderte-fahrzeiten-wien-hue--oebb-928233"
+        },
+        {
+          "title": "demosheute.at – Demos Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – canlı istasyon durumu",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "weekday": "Cumartesi",
+      "updated": "09:15",
+      "headline": "Gecenin ana dalgası: Stadthalle Seiler & Speer (kapalı gişe) ~22:50; öncesinde 22:00–22:40 arası Opera, Burgtheater, Musikverein ve Akademietheater boşalıyor.",
+      "weather": {
+        "text": "Bulutlu, ara ara güneş; gün boyu güçlü batı rüzgârı, hamleler 50–70 km/s, akşama doğru azalıyor. Kısa kar/yağmur sağanağı olası. 2–5 °C. ORF Wetter, 12.12.2026.",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Seiler & Speer (+ Thomas Stipsits & Band) – KAPALI GİŞE, 2. gece",
+          "time": "19:30",
+          "end": "22:50",
+          "endNote": "tahmini bitiş (Stadthalle: 'Voraussichtliches Ende'); 22:30'dan itibaren E-Box'ta after-party",
+          "venue": "Wiener Stadthalle Halle D, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer); 1.000+ kişilik etkinlikte §14(2) ile çıkış önünde sıraya girilebilir",
+          "source": "https://www.stadthalle.com/de/events/alle-events/51186/Seiler-ud-Speer"
+        },
+        {
+          "title": "Die Zauberflöte (Staatsoper)",
+          "time": "19:00",
+          "end": "22:15",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "Kärntner Straße 51/53–55 (15 yer) · Opernring 17 (6 yer, 22–06)",
+          "source": "https://www.wiener-staatsoper.at/kalender/detail/die-zauberfloete/2026-12-12/"
+        },
+        {
+          "title": "Der Tartuffe (Burgtheater)",
+          "time": "20:00",
+          "end": "22:15",
+          "venue": "Burgtheater, Universitätsring 2, 1010",
+          "stand": "Universitätsring 2 (4 yer, 21:30–24) · Burgring 5 (6)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Treulose (Akademietheater)",
+          "time": "19:30",
+          "end": "22:40",
+          "venue": "Akademietheater, Lisztstraße 1, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Wiener Symphoniker (Großer Saal) · Camerata Classica (Brahms-Saal) · night flowers",
+          "time": "19:30",
+          "end": "22:00",
+          "endNote": "Symphoniker 21:30, Brahms-Saal ve 'night flowers' 22:00; bar 01:00'e kadar",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "Kärntner Ring 11–13 (6) · Kärntner Ring 3–5 (5)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Swinging Christmas (Mozart-Saal) · Yury Revich – Beethoven (Schubert-Saal)",
+          "time": "19:30",
+          "end": null,
+          "endNote": "tahmini ~21:30–22:00, resmi bitiş saati listede yok",
+          "venue": "Wiener Konzerthaus, Lothringerstraße 20, 1030",
+          "stand": "1., Lothringerstraße ggü. 13 (4) · 3., Lisztstraße 3 (9)",
+          "source": "https://konzerthaus.at/de/programm-und-karten"
+        },
+        {
+          "title": "Hänsel und Gretel (Volksoper)",
+          "time": "19:00",
+          "end": "21:00",
+          "venue": "Volksoper, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer)",
+          "source": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "SK Rapid – SV Ried (Bundesliga, 16. tur)",
+          "time": "19:30",
+          "end": null,
+          "endNote": "tahmini ~21:20 (90 dk + devre arası)",
+          "venue": "Allianz Stadion, Gerhard-Hanappi-Platz 1, 1140",
+          "stand": "14., Linzer Straße 419 (6 yer) en yakın OGD durağı olabilir [mesafe kontrol edilmedi]",
+          "source": "https://www.skrapid.at/tickets/naechste-spiele-uebersicht/naechste-spiele"
+        },
+        {
+          "title": "EHRENWORT (Raiffeisen Halle, Gasometer)",
+          "time": "20:00",
+          "end": null,
+          "endNote": "bitiş saati açıklanmadı",
+          "venue": "Gasometer, Guglgasse 8, 1110",
+          "stand": "11., Rosa-Fischer-Gasse (8 yer) · Johann-Hatzl-Platz (6)",
+          "source": "https://gasometer.at/planet-tt/"
+        },
+        {
+          "title": "Single Bells – Weihnachten außer Kontrolle (Globe Wien)",
+          "time": "19:30",
+          "end": null,
+          "endNote": "bitiş saati açıklanmadı",
+          "venue": "Globe Wien, Marx Halle, Karl-Farkas-Gasse 19, 1030",
+          "stand": "Yakında sabit durak kaydı yok; app talebi beklenir",
+          "source": "https://shop.globe.wien/globe/events/ev_31SLHfyf72YygNYt7E8NUQTvBKn/tickets"
+        },
+        {
+          "title": "Wiener Christkindlmarkt (Rathausplatz)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz, 1010",
+          "stand": "Universitätsring 2 (21:30–24) · Burgring 5 · Schottengasse ggü. 6–8 (10)",
+          "source": "https://www.christkindlmarkt.at/besuch/"
+        },
+        {
+          "title": "Wiener Philharmoniker (Musikverein, Großer Saal)",
+          "time": "15:30",
+          "end": "17:00",
+          "venue": "Musikverein, 1010",
+          "stand": "Kärntner Ring 11–13 · Kärntner Ring 3–5",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "demo",
+          "title": "Bahnstation Lobau yürüyüşü 13:00",
+          "text": "Effenbergplatz (U2 Donaustadtbrücke, 1220) → Raffineriestraße, kapanış Ostbahnbrücke altında. 22. bölgede kısa yol kapamaları olabilir.",
+          "source": "https://demosheute.at/wien/"
+        },
+        {
+          "type": "demo",
+          "title": "Tarafsızlık günü mitingi 14:00",
+          "text": "Platz der Menschenrechte (MQ önü, 1070). Mariahilfer Straße başı / Museumsquartier çevresinde yavaşlama olabilir.",
+          "source": "https://demosheute.at/wien/"
+        },
+        {
+          "type": "demo",
+          "title": "Hayvan hakları eylemi 14:00–16:30",
+          "text": "U4 Schönbrunn önü (Schönbrunner Schloßstraße).",
+          "source": "https://demosheute.at/wien/"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "25, 26, 27 tramvayları normale döndü",
+          "text": "Floridsdorf'ta 12.12'den itibaren düzenli sefer. Sabah U3 Johnstraße arızası 05:11'de bitti.",
+          "source": "https://wien.orf.at/stories/3383380/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:05",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "8/10 boş",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "2/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "5/8 boş",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "8/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter – Prognose Wien",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Wiener Stadthalle – Seiler & Speer",
+          "url": "https://www.stadthalle.com/de/events/alle-events/51186/Seiler-ud-Speer"
+        },
+        {
+          "title": "Wiener Staatsoper – Die Zauberflöte 12.12.2026",
+          "url": "https://www.wiener-staatsoper.at/kalender/detail/die-zauberfloete/2026-12-12/"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Musikverein – Spielplan Dezember 2026",
+          "url": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Konzerthaus – Programm",
+          "url": "https://konzerthaus.at/de/programm-und-karten"
+        },
+        {
+          "title": "Volksoper – Schedule",
+          "url": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "SK Rapid – Nächste Spiele",
+          "url": "https://www.skrapid.at/tickets/naechste-spiele-uebersicht/naechste-spiele"
+        },
+        {
+          "title": "Bundesliga – Vorschau 16. Runde",
+          "url": "https://www.bundesliga.at/de/news/artikel/vorschau-auf-die-16-runde-der-admiral-bundesliga-3"
+        },
+        {
+          "title": "Gasometer – Raiffeisen Halle Konzerte",
+          "url": "https://gasometer.at/planet-tt/"
+        },
+        {
+          "title": "Globe Wien – Single Bells",
+          "url": "https://shop.globe.wien/globe/events/ev_31SLHfyf72YygNYt7E8NUQTvBKn/tickets"
+        },
+        {
+          "title": "Wiener Christkindlmarkt – Besuch",
+          "url": "https://www.christkindlmarkt.at/besuch/"
+        },
+        {
+          "title": "demosheute.at – Demos Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "wien.ORF.at – 25, 26, 27 fahren wieder regulär",
+          "url": "https://wien.orf.at/stories/3383380/"
+        },
+        {
+          "title": "rueckgr.at – Wiener Linien Störungen (OGD)",
+          "url": "https://rueckgr.at/wienerlinien/disruptions/"
+        },
+        {
+          "title": "ChargeMetrics – canlı istasyon durumu",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "weekday": "Cuma",
+      "updated": "09:20",
+      "headline": "Gece 22:20–22:50 arası Stadthalle (Seiler & Speer, kapalı gişe), Opera, Burgtheater ve Konzerthaus art arda boşalıyor; sabah fırtına hamleleri.",
+      "weather": {
+        "text": "Sabah sert kuzeybatı rüzgârı, yer yer fırtına hamleleri (80–90 km/s), öğleden önce kısa sağanak olası; gün içinde zaman zaman güneş. En yüksek ~9 °C sabah, gün içinde birkaç derece düşüyor. ORF Wetter, 11.12.2026.",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Seiler & Speer (+ Thomas Stipsits & Band) – KAPALI GİŞE",
+          "time": "19:30",
+          "end": "22:50",
+          "endNote": "tahmini bitiş (Stadthalle: 'Voraussichtliches Ende')",
+          "venue": "Wiener Stadthalle Halle D, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße durağı (5 yer); 1.000+ kişilik etkinlikte §14(2) ile çıkış önünde sıraya girilebilir",
+          "source": "https://www.stadthalle.com/de/events/alle-events/51186/Seiler-ud-Speer"
+        },
+        {
+          "title": "Die Nacht der Filmmusik 2026",
+          "time": "20:00",
+          "end": "22:30",
+          "endNote": "tahmini (ara dahil)",
+          "venue": "Wiener Stadthalle Halle F, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer)",
+          "source": "https://www.stadthalle.com/en/events/all-events/51203/The-Night-of-Film-Music-2026"
+        },
+        {
+          "title": "Onegin (Bale, Staatsoper)",
+          "time": "20:00",
+          "end": "22:30",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "Kärntner Straße 51/53–55 (15 yer) · Opernring 17 (22–06)",
+          "source": "https://www.wiener-staatsoper.at/kalender/detail/onegin/2026-12-11/"
+        },
+        {
+          "title": "Gregory Porter – The Spirit of Christmas Tour",
+          "time": "21:00",
+          "end": "22:50",
+          "endNote": "yaklaşık ('ca.')",
+          "venue": "Wiener Konzerthaus Großer Saal, Lothringerstraße 20, 1030",
+          "stand": "1., Lothringerstraße ggü. (Konzerthaus'a ~200 m) · 3., Lisztstraße 3",
+          "source": "https://konzerthaus.at/de/programm-und-karten/gregory-porter/64435"
+        },
+        {
+          "title": "Faust / Tabea Zimmermann / Queyras",
+          "time": "18:30",
+          "end": "21:00",
+          "endNote": "yaklaşık ('ca.')",
+          "venue": "Wiener Konzerthaus Mozart-Saal, 1030",
+          "stand": "1., Lothringerstraße ggü. · 3., Lisztstraße 3",
+          "source": "https://konzerthaus.at/de/programm-und-karten/faust-tabea-zimmermann-queyras/63833"
+        },
+        {
+          "title": "Hamlet (Burgtheater)",
+          "time": "19:30",
+          "end": "22:20",
+          "venue": "Burgtheater, Universitätsring 2, 1010",
+          "stand": "Universitätsring 2 (4 yer, 21:30–24) · Burgring 5 (6)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Der eingebildete Kranke (Akademietheater)",
+          "time": "20:00",
+          "end": "21:50",
+          "venue": "Akademietheater, Lisztstraße 1, 1030",
+          "stand": "3., Lisztstraße 3",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Ensemble Prisma Wien (Brahms-Saal) · Emilie Mayer (Gläserner Saal)",
+          "time": "19:30",
+          "end": "22:00",
+          "endNote": "Brahms-Saal 21:30, Gläserner Saal 22:00",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "Kärntner Ring / Opera çevresi",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Chicago (Volksoper)",
+          "time": "18:00",
+          "end": "20:45",
+          "venue": "Volksoper, Währinger Straße 78, 1090",
+          "stand": "Gürtel çevresi duraklar",
+          "source": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "Wiener Christkindlmarkt (Rathausplatz)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz, 1010",
+          "stand": "Universitätsring 2 · Burgring 5 · Schottengasse ggü. 6–8",
+          "source": "https://www.christkindlmarkt.at/besuch/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "wiener-linien",
+          "title": "U4: Hietzing–Hütteldorf arası işletme yok",
+          "text": "Schwarzkappler (Wiener Linien OGD) 'Kein Betrieb zw Hietzing und Hütteldorf' gösteriyor (11.12.2026'dan beri); sabah U4'te elektrik arızası da bildirildi. Batıda (14./13. bölge) taksi talebi artabilir. Bitiş saati belirtilmemiş.",
+          "source": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "25/26/27 tramvay inşaatı (Donaufelder Straße)",
+          "text": "Kısmi işletme ve 26E ersatz otobüsü, tahminen 12.12.2026 sabahına kadar.",
+          "source": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "type": "demo",
+          "title": "Parlamento önü demo (sabah)",
+          "text": "Dr.-Karl-Renner-Ring 3, 07:30–09:00.",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:15",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "0/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "3/10 boş",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "1/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdbergstraße 182 (6×400 kW)",
+            "status": "4/6 boş",
+            "url": "https://chargemetrics.at/?station=941c52e7-9682-5890-86db-d132ee3d99e5"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "8/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter – Prognose Wien",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Wiener Stadthalle – Seiler u&d Speer",
+          "url": "https://www.stadthalle.com/de/events/alle-events/51186/Seiler-ud-Speer"
+        },
+        {
+          "title": "Barracuda – Seiler und Speer (Einlass/Beginn)",
+          "url": "https://www.barracudamusic.at/event/seiler-und-speer-wiener-stadthalle-halle-d-2026-12-11/"
+        },
+        {
+          "title": "Wiener Stadthalle – Night of Film Music",
+          "url": "https://www.stadthalle.com/en/events/all-events/51203/The-Night-of-Film-Music-2026"
+        },
+        {
+          "title": "Wiener Staatsoper – Onegin 11.12.2026",
+          "url": "https://www.wiener-staatsoper.at/kalender/detail/onegin/2026-12-11/"
+        },
+        {
+          "title": "Konzerthaus – Gregory Porter",
+          "url": "https://konzerthaus.at/de/programm-und-karten/gregory-porter/64435"
+        },
+        {
+          "title": "Konzerthaus – Faust / Zimmermann / Queyras",
+          "url": "https://konzerthaus.at/de/programm-und-karten/faust-tabea-zimmermann-queyras/63833"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Musikverein – Spielplan Dezember 2026",
+          "url": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Volksoper – Schedule",
+          "url": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "Wiener Christkindlmarkt – Öffnungszeiten",
+          "url": "https://www.christkindlmarkt.at/besuch/"
+        },
+        {
+          "title": "schwarzkappler.info – Wiener Linien Störungen (OGD)",
+          "url": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "title": "demosheute.at – Demos Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – canlı istasyon durumu",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "weekday": "Çarşamba",
+      "updated": "09:10",
+      "headline": "Akşam 21:30–22:05 arası Ring ve Stadthalle'de art arda çıkış dalgası; gündüz sulu kar ve sert rüzgâr.",
+      "weather": {
+        "text": "Kapalı; sabah sulu kar/yağmur, yer yer buzlanma. Gün içinde 3–5 °C, batı rüzgârı sert (hamleler 50–60 km/s). ORF Wetter, 09.12.2026.",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Gospel Christmas (Halle F)",
+          "time": "20:00",
+          "end": "21:40",
+          "endNote": "Stadthalle: 'voraussichtliches Ende'",
+          "venue": "Wiener Stadthalle, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer, ~140 m) · yedek: Gablenzgasse 5-7 (7 yer, ~250 m)",
+          "source": "https://www.stadthalle.com/de/events/alle-events/51539/Gospel-Christmas"
+        },
+        {
+          "title": "Jazzrausch Bigband »Am Weihnachtsabend« (Großer Saal)",
+          "time": "19:30",
+          "end": "21:30",
+          "endNote": "konzerthaus.at: 'ca.'",
+          "venue": "Wiener Konzerthaus, Lothringerstraße 20, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~115 m) · Lothringerstraße ggü. 11 (5 yer, 19–7 h)",
+          "source": "https://konzerthaus.at/de/programm-und-karten/jazzrausch-bigband/63826"
+        },
+        {
+          "title": "Sankt Falstaff (Palmetshofer)",
+          "time": "19:00",
+          "end": "21:45",
+          "venue": "Burgtheater, Universitätsring 2, 1010",
+          "stand": "1., Universitätsring 2 (4 yer, 21:30–24 h, ~90 m) · Felderstraße 1A (8 yer, ~250 m)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Killing Carmen",
+          "time": "20:00",
+          "end": "21:50",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68-70 (6 yer, ~320 m)",
+          "source": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "Wiener Mozart Orchester (Großer Saal) – turist ağırlıklı",
+          "time": "20:15",
+          "end": "22:05",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "1., Canovagasse 1-5 (6 yer, ~110 m) · Kärntner Ring ggü. Canovagasse (2 yer)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Altenberg Trio (Brahms-Saal)",
+          "time": "19:30",
+          "end": "21:20",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "1., Canovagasse 1-5 (6 yer, ~110 m)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Wiener Christkindlmarkt + Eistraum (her gün 10–22)",
+          "time": "10:00",
+          "end": "22:00",
+          "venue": "Rathausplatz, 1010",
+          "stand": "1., Felderstraße 1A (8 yer) · Universitätsring 2 (21:30 sonrası)",
+          "source": "https://www.christkindlmarkt.at/besuch/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "wiener-linien",
+          "title": "25 / 26 / 27 tramvay: ray yenileme",
+          "text": "Floridsdorf–Josef-Baumann-Gasse arası 26E yedek otobüs; kapasite düşük. Öngörülen bitiş 12.12.2026. Floridsdorf/Kagran'da kısa yol talebi artabilir.",
+          "source": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "U2, U4, U6: arızalı araç nedeniyle düzensiz sefer (sabah)",
+          "text": "09.12 sabah 05:43–06:38 arası bildirildi; sonradan düzelmiş olabilir, canlı kontrol et.",
+          "source": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "type": "demo",
+          "title": "Bugün açıklanmış gösteri yok",
+          "text": "Sıradaki: Per 10.12, 12:30–15:00 WKO önü (Wiedner Hauptstraße 63) ve 14:45–16:00 Tibet yürüyüşü (Rennweg–Schwarzenbergplatz–Ring–Kärntner Straße–Graben).",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:05",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "5/10 boş",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "0/4 boş (hepsi şarjda)",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdbergstraße 182 (6×400 kW)",
+            "status": "6/6 boş",
+            "url": "https://chargemetrics.at/?station=941c52e7-9682-5890-86db-d132ee3d99e5"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "7/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter – Prognose Wien",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Wiener Stadthalle – Gospel Christmas",
+          "url": "https://www.stadthalle.com/de/events/alle-events/51539/Gospel-Christmas"
+        },
+        {
+          "title": "Konzerthaus – Jazzrausch Bigband",
+          "url": "https://konzerthaus.at/de/programm-und-karten/jazzrausch-bigband/63826"
+        },
+        {
+          "title": "Musikverein – Spielplan Dezember 2026",
+          "url": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Volksoper – Schedule December 2026",
+          "url": "https://www.volksoper.at/schedule/"
+        },
+        {
+          "title": "Wiener Staatsoper – Kalender Dezember 2026 (09.12: keine Vorstellung)",
+          "url": "https://www.wiener-staatsoper.at/kalender/2026/dezember/"
+        },
+        {
+          "title": "Wiener Christkindlmarkt – Besuch/Öffnungszeiten",
+          "url": "https://www.christkindlmarkt.at/besuch/"
+        },
+        {
+          "title": "schwarzkappler.info – Wiener Linien Störungen (OGD)",
+          "url": "https://schwarzkappler.info/stoerungen"
+        },
+        {
+          "title": "demosheute.at – Demos Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – canlı istasyon durumu",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    }
+  }
+}
