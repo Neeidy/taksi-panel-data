@@ -1,7 +1,208 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T08:06:02Z",
+  "updatedAt": "2026-12-24T08:11:31Z",
   "dailies": {
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "weekday": "Perşembe",
+      "headline": "Heiligabend (Noel Arifesi): yağmurlu ve kuvvetli rüzgârlı hava, 13:00'te mağaza kapanış dalgası, 16:00–18:30 Noel pazarı/Schönbrunn Orangerie çıkışı, 18:00 sonrası seyrelen otobüs/tramvaylar ve 23:59 Stephansdom Christmette (büyük salonlar kapalı)",
+      "updated": "09:11",
+      "weather": {
+        "text": "Yağmurlu ve çok rüzgârlı: günün büyük bölümünde yağmur sürüyor, öğleden sonra geç saatlerde yavaş yavaş azalıyor. Öğleden sonra batıdan kuvvetli rüzgâr (özellikle Wienerwald çevresinde 50–70 km/saat hamleler). En yüksek ~9 °C (08:00 ölçümü Innere Stadt 6,1 °C, Schwechat 6,2 °C hafif yağmur).",
+        "source": "https://wetter.orf.at/wien/"
+      },
+      "events": [
+        {
+          "title": "Heiligabend son dakika alışverişi (13:00 kapanış) & Açık Noel Pazarları",
+          "time": "10:00",
+          "end": "18:30",
+          "endNote": "Mağaza/süpermarketlerin çoğu 13:00'te kapanıyor; Schönbrunn/Stephansplatz/Maria-Theresien-Platz/Schwarzenbergplatz 16:00, Belvedere 17:00, Rathausplatz 18:30 kapanış (Staatsoper, Volksoper, Burgtheater, Konzerthaus, Musikverein, Stadthalle bugün kapalı)",
+          "venue": "Rathausplatz (1010), Stephansplatz, Schönbrunn, Belvedere ve alışveriş caddeleri",
+          "stand": "1., Felderstraße 1A (8 yer, ~95 m) / 1., Universitätsring 2 (4 yer, 21:30–24h, ~271 m)",
+          "source": "https://www.vienna.at/oeffnungszeiten-in-wien-am-24-dezember-2026-wo-du-noch-einkaufen-kannst/11695316"
+        },
+        {
+          "title": "Schönbrunn Palace Concerts (biletler tükendi)",
+          "time": "15:00",
+          "end": "16:45",
+          "endNote": "Schönbrunn pazarı 16:00'da kapanıyor; hemen ardından 16:45'te kapalı gişe Orangerie çıkışı",
+          "venue": "Schloss Schönbrunn – Orangerie, 1130",
+          "stand": "13., Schönbrunner Schloßstraße ggü. 50 (6 yer, 18–04h, ~20 m) / 14., Schönbrunner Schloßbrücke (8 yer, ~394 m)",
+          "source": "https://www.oneevent.at/events/"
+        },
+        {
+          "title": "Wiener Kaiser Orchester (2 seans)",
+          "time": "16:00",
+          "end": "20:45",
+          "endNote": "1. seans 16:00–17:30, 2. seans 19:15–20:45",
+          "venue": "Palais Ehrbar, Mühlgasse 30, 1040",
+          "stand": "4., Waaggasse 5 (5 yer, 07–20h, ~173 m) / 4., Waaggasse 3 (3 yer, ~210 m)",
+          "source": "https://www.oneevent.at/events/"
+        },
+        {
+          "title": "Royal Orchestra (2 seans)",
+          "time": "18:30",
+          "end": "22:15",
+          "endNote": "1. seans 18:30–20:15, 2. seans 20:30–22:15",
+          "venue": "Haus der Industrie – King's Hall, Schwarzenbergplatz 4, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~142 m) / 4., Gußhausstraße 3 (7 yer, ~182 m)",
+          "source": "https://www.oneevent.at/events/"
+        },
+        {
+          "title": "Classics of Austria (House of Strauss)",
+          "time": "20:30",
+          "end": "22:00",
+          "venue": "House of Strauss (Gartenpalais Zögernitz), Döblinger Hauptstraße 76, 1190",
+          "stand": "19., Silbergasse 1 (8 yer, ~360 m) / 19., Hardtgasse 17 (8 yer, ~681 m)",
+          "source": "https://www.oneevent.at/events/"
+        },
+        {
+          "title": "Weihnachten – Festliches Klavierkonzert (Mario Eritreo)",
+          "time": "22:00",
+          "end": null,
+          "endNote": "bitiş saati açıklanmamış (~23:15 tahmini)",
+          "venue": "Krypta der Peterskirche, Petersplatz, 1010",
+          "stand": "1., Petersplatz 7–8 (6 yer, ~31 m) / 1., Stephansplatz ggü. 7 (6 yer, 22–06h, ~211 m)",
+          "source": "https://www.wien-ticket.at/de/ticket/155925/klavierkonzert-weihnachten"
+        },
+        {
+          "title": "Stephansdom Heiligabend Ayinleri & Gece Yarısı Christmette",
+          "time": "16:30",
+          "end": "23:59",
+          "endNote": "16:30 Pontifikalvesper (Mozart), 22:30 Turmblasen, 23:59 Christmette (gece yarısı ayini çıkışı ~01:00–01:15 tahmini)",
+          "venue": "Stephansdom, Stephansplatz, 1010",
+          "stand": "1., Stephansplatz ggü. 7 (6 yer, 22–06h, ~61 m) / 1., Singerstraße 5 (5 yer, ~94 m)",
+          "source": "https://stephansdom-wien.at/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "wiener-linien",
+          "title": "Heiligabend özel tarifesi (18:00 sonrası 15 dk aralık) · 52 ve 64A canlı kaza aksaması",
+          "text": "18:00'e kadar cumartesi tarifesi geçerli; 18:00'den sonra tramvay ve otobüsler en az 15 dk aralıkla seyreltilmiş çalışıyor (U-Bahn 24/25 Aralık gecesi kesintisiz). 08:00–17:00 arası mezarlık ek seferleri (38B/39B) var. Canlı OGD verisinde (09:08) 52 tramvayı ve 64A otobüsünde trafik kazası kaynaklı düzensiz aralıklar görülüyor.",
+          "source": "https://www.wien.gv.at/verkehr/oeffi-fahrplan-feiertage-weihnachten-silvester"
+        },
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı (Praterstern – Hauptbahnhof)",
+          "text": "Merkezi S-Bahn Stammstrecke modernizasyon nedeniyle kapalı (Ekim 2027'ye kadar); Noel arifesinde bavullu gar ve havalimanı yolcuları Hauptbahnhof ve Praterstern'den taksiye kayabilir.",
+          "source": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "type": "road",
+          "title": "Otoyollar açık · A4 (havalimanı hattı) ve A23'te şiddetli yağmur uyarısı",
+          "text": "ASFINAG canlı verisinde (09:06) kapama veya sıkışıklık yok (0 kapama, 0 kuyruk); A4 Ost Autobahn (Simmeringer Haide – Bruck/Leitha West, 15:05'e kadar) ve A23 Südosttangente'de şiddetli yağmur uyarısı aktif.",
+          "source": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "type": "demo",
+          "title": "3 küçük nöbet (büyük yürüyüş veya yol kapaması yok)",
+          "text": "10:00–12:00 Naschmarkt (Fischstandln), 10:00 Ballhausplatz/Minoritenplatz ve 16:00 Platz der Menschenrechte'de küçük nöbetler duyuruldu; önemli trafik kapaması beklenmiyor.",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "charging": {
+        "checked": "09:11",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 – Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "8/10 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "3/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "3/8 boş",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "9/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "shiftPlan": "",
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter Wien (24.12.2026)",
+          "url": "https://wetter.orf.at/wien/"
+        },
+        {
+          "title": "VIENNA.AT – Öffnungszeiten in Wien am 24.12.2026",
+          "url": "https://www.vienna.at/oeffnungszeiten-in-wien-am-24-dezember-2026-wo-du-noch-einkaufen-kannst/11695316"
+        },
+        {
+          "title": "VIENNA.AT – Diese Christkindlmärkte haben nach 23.12. noch offen",
+          "url": "https://www.vienna.at/letzte-chance-auf-punsch-diese-maerkte-haben-noch-offen/11695457"
+        },
+        {
+          "title": "Christmas in Vienna 2026 – Market Hours 24.12.",
+          "url": "https://vacationinaustria.com/vienna-christmas-eve/"
+        },
+        {
+          "title": "Wiener Staatsoper – 24.12.2026 geschlossen",
+          "url": "https://www.wiener-staatsoper.at/kalender/detail/geschlossen/2026-12-24/"
+        },
+        {
+          "title": "ONE EVENT – Events for 24 December 2026 (Schönbrunn, Palais Ehrbar, Haus der Industrie, House of Strauss)",
+          "url": "https://www.oneevent.at/events/"
+        },
+        {
+          "title": "Wien-Ticket – Mario Eritreo Weihnachtskonzert Peterskirche (24.12.2026)",
+          "url": "https://www.wien-ticket.at/de/ticket/155925/klavierkonzert-weihnachten"
+        },
+        {
+          "title": "Stephansdom Wien – Gottesdienste 24.12.2026 (Christmette)",
+          "url": "https://stephansdom-wien.at/"
+        },
+        {
+          "title": "Stadt Wien – Öffi-Fahrplan Weihnachten & Silvester",
+          "url": "https://www.wien.gv.at/verkehr/oeffi-fahrplan-feiertage-weihnachten-silvester"
+        },
+        {
+          "title": "Wiener Linien OGD Realtime TrafficInfo",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "title": "Stadt Wien – S-Bahn Stammstrecke Sperre",
+          "url": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "title": "VerkehrJetzt – ASFINAG Verkehr Wien aktuell",
+          "url": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "title": "DemosHeute Wien (24.12.2026)",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics Wien – Canlı DC Şarj Durumu",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
     "2026-12-23": {
       "date": "2026-12-23",
       "weekday": "Çarşamba",
