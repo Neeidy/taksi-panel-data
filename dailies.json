@@ -1,7 +1,214 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T08:11:22Z",
+  "updatedAt": "2026-12-26T08:07:22Z",
   "dailies": {
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "weekday": "Cumartesi",
+      "headline": "Stefanitag (2. Noel Günü) + Noel pazarlarında SON GÜN: kapalı ve ılık hava (~7 °C, rüzgârsız), 19:00 pazar kapanışları, 19:15 Volksoper & ~19:45–20:00 Vienna Capitals buz hokeyi çıkışı, 22:00–22:15 Rathausplatz son kapanış + Hofburg + Staatsoper (Swan Lake) + Schönbrunn dörtlü gece dalgası",
+      "updated": "09:07",
+      "weather": {
+        "text": "Çoğunlukla yoğun bulutlu, sabah/öğleden önce kısa güneş aralıkları mümkün; yağış beklenmiyor, rüzgâr neredeyse hissedilmiyor ve nispeten ılık. En yüksek ~7 °C (08:00 ölçümü Innere Stadt 7,4 °C, Hohe Warte 5,1 °C, Stammersdorf 4,6 °C; gün doğumu 07:44, gün batımı 16:06).",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Açık Noel Pazarları – SON GÜN (Stefanitag kapanış dalgaları)",
+          "time": "10:00",
+          "end": "22:00",
+          "endNote": "Rathausplatz (10:00–22:00), Stephansplatz, Maria-Theresien-Platz ve Schwarzenbergplatz (11:00–19:00) için bugün son gün; Belvedere 11:00–17:00 (31.12'ye kadar), Schönbrunn 10:00–19:00 ve Prater Wintermarkt (Riesenradplatz) 11:00–22:00 (06.01'e kadar) açık. Stadthalle'de bugün etkinlik yok (Shen Yun 27.12'de başlıyor).",
+          "venue": "Rathausplatz (1010), Stephansplatz, Maria-Theresien-Platz, Schwarzenbergplatz, Schönbrunn, Belvedere, Riesenradplatz",
+          "stand": "1., Felderstraße 1A (8 yer, ~78 m) / 1., Universitätsring 2 (4 yer, 21:30–24h, ~201 m)",
+          "source": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte"
+        },
+        {
+          "title": "Schönbrunn Palace Concerts – Orangerie (2 seans)",
+          "time": "16:00",
+          "end": "22:15",
+          "endNote": "İki ayrı çıkış: öğleden sonra konseri 16:00–17:45 (pazar da 19:00'da kapanıyor); akşam Dinner & Concert 18:30 yemek + 20:30–22:15 konser (rezervasyon kapalı).",
+          "venue": "Schloss Schönbrunn – Orangerie, 1130",
+          "stand": "13., Schönbrunner Schloßstraße ggü. 50 (6 yer, 18–04h, ~121 m) / 14., Schönbrunner Schloßbrücke (8 yer, ~361 m)",
+          "source": "https://www.oneevent.at/event/schonbrunn-dinner-concert-2026-12-26/"
+        },
+        {
+          "title": "Volksoper Wien – Max und Moritz (Bale komedisi)",
+          "time": "17:00",
+          "end": "19:15",
+          "endNote": "19:15 çıkışı; 19:00 Noel pazarları kapanış yoğunluğuyla çakışıyor (aile/çocuklu seyirci yoğun).",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer, ~182 m) / 9., Fluchtgasse 2 (3 yer, 08–20h, ~294 m)",
+          "source": "https://www.volksoper.at/schedule/december-2026.en.html"
+        },
+        {
+          "title": "Vienna Capitals – ICE Hockey League (VIC vs. FTC)",
+          "time": "17:30",
+          "end": null,
+          "endNote": "Kagran'da buz hokeyi maçı (bitiş saati resmi olarak sabit değil, tipik ~2s15–2s30 [teyit edilmedi]); 1220 bölgesinde güçlü akşam çıkışı.",
+          "venue": "neuro.io arena (eski Steffl Arena), Attemsgasse 1, 1220",
+          "stand": "22., Siebeckstraße 16 (8 yer, ~142 m) / 22., Wagramer Straße 94 (8 yer, ~211 m)",
+          "source": "https://www.wien-ticket.at/de/spielstaette/67/neuroio-arena"
+        },
+        {
+          "title": "Burgtheater (Gullivers Reisen) & Akademietheater (Die größere Hoffnung)",
+          "time": "16:00",
+          "end": null,
+          "endNote": "Burgtheater 16:00, Akademietheater 18:00; kesin bitiş saatleri ana sayfada yer almıyor [teyit edilmedi].",
+          "venue": "Burgtheater, Universitätsring 2, 1010 / Akademietheater, Lisztstraße 1, 1030",
+          "stand": "1., Universitätsring 2 (4 yer, 21:30–24h, ~74 m) / 1., Felderstraße 1A (8 yer, ~264 m)",
+          "source": "https://www.burgtheater.at/"
+        },
+        {
+          "title": "Palais Auersperg – Imperial Gala Dinner & Concert",
+          "time": "18:00",
+          "end": "21:30",
+          "endNote": "18:00 ve 18:15 seansları (gala yemeği + konser) 21:30 çıkışı; ayrıca Haus der Industrie Royal Orchestra 18:30–20:15 ve Palais Eschenbach 18:30–19:55.",
+          "venue": "Palais Auersperg, Auerspergstraße 1, 1080",
+          "stand": "8., Auerspergstraße 17–21 (4 yer, ~52 m) / 8., Josefstädter Straße 7–9 (4 yer, ~145 m)",
+          "source": "https://www.oneevent.at/events/"
+        },
+        {
+          "title": "Wiener Hofburg Orchester – Noel Konseri",
+          "time": "20:30",
+          "end": "22:00",
+          "endNote": "Festsaal (Heldenplatz) konseri; 22:00 çıkışı Rathausplatz son gün kapanışı ve 22:15 Staatsoper çıkışıyla doğrudan birleşiyor.",
+          "venue": "Wiener Hofburg – Festsaal (Heldenplatz), 1010",
+          "stand": "1., Burgring 5 (6 yer, ~277 m) / 1., Reitschulgasse 1 (6 yer, ~286 m)",
+          "source": "https://viennaticketevents.com/vienna-hofburg-orchestra-concert/"
+        },
+        {
+          "title": "Wiener Staatsoper – Swan Lake (Schwanensee, Ana Sahne)",
+          "time": "19:00",
+          "end": "22:15",
+          "endNote": "Rudolf Nurejew balesi (sabah 11:00–12:30 çocuk operası Geheimmission Zauberflöte de var); 22:15 çıkışı günün en güçlü 1. bölge geç akşam dalgası.",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Operngasse 6–8 (3 yer, 18–09h, ~73 m) / 1., Opernring / Kärntner Straße (3 yer, 21:30–24h, ~77 m)",
+          "source": "https://www.wiener-staatsoper.at/en/calendar/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "wiener-linien",
+          "title": "Stefanitag pazar/tatil tarifesi · U1 ve 9 hattında anlık aksama",
+          "text": "Resmi tatil (Stefanitag) nedeniyle pazar tarifesi uygulanıyor (mağazalar kapalı). Canlı OGD verisinde (09:05) U1 hattında acil müdahale (Rettungseinsatz) sonrası düzensiz aralıklar, 9 tramvayında hatalı park kaynaklı gecikme ve 74A/80A hatlarında durak düzenlemesi görünüyor.",
+          "source": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı (Praterstern – Hauptbahnhof)",
+          "text": "Merkezi S-Bahn Stammstrecke modernizasyon nedeniyle kapalı (Ekim 2027'ye kadar); tatil ve dönüş yolculuğu yapan bavullu yolcular Hauptbahnhof ve Praterstern'den taksiye kayabilir.",
+          "source": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "type": "road",
+          "title": "Viyana otoyolları tamamen açık (0 kapama, 0 kuyruk)",
+          "text": "ASFINAG canlı verisinde (09:02) Viyana otoyol ve çevre yollarında (A1, A2, A4, A22, A23, S1, S2) aktif kapama, çalışma veya sıkışıklık bildirimi yok.",
+          "source": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "type": "demo",
+          "title": "Bugün planlı gösteri/miting yok",
+          "text": "demosheute.at (26.12. 05:37 güncellemesi) listesinde bugün Viyana için duyurulmuş gösteri bulunmuyor (yarın 27.12. 14:30 Graben'de 1 eylem var).",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "charging": {
+        "checked": "09:06",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 – Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "9/10 boş",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "3/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "4/8 boş (1 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "5/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "shiftPlan": "",
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter Wien – Prognose (26.12.2026)",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Stadt Wien – Weihnachtsmärkte 2026",
+          "url": "https://www.wien.gv.at/freizeit/weihnachtsmaerkte"
+        },
+        {
+          "title": "ORF Wien – Letzter Tag für viele Christkindlmärkte",
+          "url": "https://wien.orf.at/stories/3382755/"
+        },
+        {
+          "title": "Wiener Staatsoper – Schedule Dec 2026",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/"
+        },
+        {
+          "title": "Volksoper Wien – Schedule Dec 2026",
+          "url": "https://www.volksoper.at/schedule/december-2026.en.html"
+        },
+        {
+          "title": "Wien-Ticket – neuro.io arena (Vienna Capitals)",
+          "url": "https://www.wien-ticket.at/de/spielstaette/67/neuroio-arena"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/"
+        },
+        {
+          "title": "ONE EVENT – Vienna Concerts 26.12.2026",
+          "url": "https://www.oneevent.at/events/"
+        },
+        {
+          "title": "Vienna Hofburg Orchestra – Christmas Concerts",
+          "url": "https://viennaticketevents.com/vienna-hofburg-orchestra-concert/"
+        },
+        {
+          "title": "Wiener Linien – OGD Live TrafficInfoList",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "title": "VerkehrJetzt – ASFINAG Wien",
+          "url": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "title": "demosheute.at – Demo Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – Viyana DC canlı doluluk",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
     "2026-12-25": {
       "date": "2026-12-25",
       "weekday": "Cuma",
