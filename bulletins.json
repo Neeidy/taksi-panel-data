@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T16:57:50.019Z",
+  "updatedAt": "2026-12-27T16:54:16+00:00",
   "bulletins": {
     "2026-11-02": {
       "title": "2–8 Kasım 2026",
@@ -5198,6 +5198,454 @@
       ],
       "apps": [],
       "mentor": ""
+    },
+    "2026-12-28": {
+      "title": "28 Aralık 2026 – 3 Ocak 2027",
+      "updated": "2026-12-27",
+      "summary": "Yılbaşı haftası: Perşembe 31 Aralık Silvesterpfad (14:00–02:00, Stadt Wien'e göre 800.000'e kadar kişi) ve Ring kapanışı (~19:30–02:00) haftanın zirvesi; asıl para gece yarısından sonra dönüşte. Cuma 1 Ocak Neujahr: tüm gün bayram tarifesi, 11:15 Neujahrskonzert ve akşam Staatsoper/Volksoper Fledermaus + Stadthalle Hans Zimmer. Pzt–Çar akşamları Staatsoper Schwanensee (22:15), Musikverein (22:00) ve Stadthalle Shen Yun (~21:20) düzenli çıkış veriyor. Hafta sonu soğuk ve karla karışık yağışlı; okul tatili 6 Ocak'a kadar sürüyor.",
+      "note": "",
+      "mentor": "",
+      "weather": {
+        "text": "MET Norway tahmini (27 Aralık): Pzt yer yer hafif yağmur, rüzgârlı (~30 km/s), 4/8°C · Sal parçalı bulutlu, kuru, 6/9°C · Çar bulutlu, kuru, 4/8°C · Per (Silvester) bulutlu, yer yer yağmur/karla karışık sağanak olasılığı, 2/6°C · Cum (Neujahr) bulutlu, açılan, 1/7°C · Cmt soğuk, karla karışık yağış (yer yer kuvvetli), -1/2°C · Pzr ~1°C, karla karışık yağış, rüzgâr ~28 km/s. Cumartesi–Pazar kaygan yol ve yağış taksi talebini artırır; tahmin değişebilir, gün içi kontrol et.",
+        "source": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=48.2082&lon=16.3738"
+      },
+      "alerts": [
+        {
+          "date": "2026-12-31",
+          "type": "traffic",
+          "title": "Silvester: Ring kapalı (~19:30–02:00), U1/U3 Stephansplatz'ta durmuyor (21:00'den)",
+          "text": "Universitätsring ~19:30'dan itibaren trafiğe kapanıyor; Wiener Linien'e göre Ringstraße'deki polis kapaması 1 Ocak ~02:00'ye kadar sürüyor. Ring hatları ~20:00'den itibaren saptırılıyor/kısaltılıyor, U1 ve U3 ~21:00'den itibaren Stephansplatz'ta durmuyor. Sabah Silvesterlauf nedeniyle Ring ve Kai çevresinde de saptırmalar var. Kapalı alana girmeye çalışma; yolcuyu kapanış sınırında bırak/al.",
+          "source": "https://www.kosmo.at/silvesterpfad-in-wien-diese-sperren-und-verbote-gelten-heuer/"
+        },
+        {
+          "date": "2026-12-31",
+          "type": "info",
+          "title": "Silvester gecesi toplu taşıma bütün gece çalışıyor",
+          "text": "31 Aralık gündüz Cumartesi tarifesi; Silvester gecesi U-Bahn ve birçok tramvay/otobüs hattı bütün gece, kısaltılmış aralıklarla çalışıyor. Yine de 00:30–03:00 arası dış bölgelere ve havalimanına giden gruplar taksiye yöneliyor.",
+          "source": "https://www.weekend.at/bundesland/wien/wiener-linien-fahrplan-weihnachten-silvester"
+        },
+        {
+          "date": "2027-01-01",
+          "type": "holiday",
+          "title": "1 Ocak Neujahr resmi tatil: tüm gün bayram tarifesi",
+          "text": "Pazar ve resmi tatillerde taksimetrede tüm gün Sonn-/Feiertagstarif (gece tarifesi) geçerli; 3 Ocak Pazar da öyle. Neujahrskonzert 11:15'te Musikverein'da; ORF ile Stephansplatz'a ~11:00'den canlı yayın, 15:00'te tekrar yayını var.",
+          "source": "https://www.wien.gv.at/wirtschaft/taxi-gewerbe"
+        },
+        {
+          "date": "2026-12-28",
+          "type": "school",
+          "title": "Okul Noel tatili 6 Ocak 2027'ye kadar sürüyor",
+          "text": "Weihnachtsferien 24.12.2026 – 06.01.2027. Sabah okul trafiği yok. Tatil dönüşü havalimanı ve tren garı işlerinin 2–6 Ocak'ta artması beklenir [TAHMİN: önceki tatil düzenine dayanır].",
+          "source": "https://www.bmb.gv.at/Themen/schule/schulpraxis/termine/ferientermine_26_27.html"
+        },
+        {
+          "date": "2026-12-28",
+          "type": "disruption",
+          "title": "S-Bahn ana hattı kısıtlı · U1 Hauptbahnhof aktarması yoğun",
+          "text": "Hauptbahnhof/St. Marx – Praterstern arası S-Bahn ana hattı kablo yangını sonrası onarımda (tam açılış 2027 sonu tarife değişikliği hedefleniyor). Bavullu yolcular Hauptbahnhof'ta taksiye yöneliyor. Bu hafta için ilan edilmiş ÖBB/Wiener Linien grevi bulunamadı.",
+          "source": "https://brandaktuell.at/kurznachrichten/wiener-oeffis-vor-grossem-baustellenjahr-u3-u4-und-mehrere-strassenbahnlinien-betroffen/"
+        },
+        {
+          "date": "2027-01-02",
+          "type": "info",
+          "title": "Hafta sonu karla karışık yağış",
+          "text": "MET Norway Cumartesi -1/2°C ve karla karışık (yer yer kuvvetli) yağış, Pazar ~1°C ve rüzgârlı karla karışık yağış gösteriyor. Kaygan yol: takip mesafesini aç, köprü ve rampalarda dikkat. Yağış kısa mesafe taksi talebini yükseltir.",
+          "source": "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=48.2082&lon=16.3738"
+        }
+      ],
+      "events": [
+        {
+          "id": "silvesterpfad",
+          "dates": [
+            "2026-12-31"
+          ],
+          "start": "14:00",
+          "end": "02:00",
+          "title": "35. Wiener Silvesterpfad (8 alan, Prater Wintermarkt dahil)",
+          "category": "diğer",
+          "venue": "Innere Stadt (Rathausplatz, Freyung, Am Hof, Graben, Stephansplatz, Neuer Markt, Kärntner Straße) + Riesenradplatz",
+          "address": "1010 / Riesenradplatz, 1020",
+          "crowd": "Stadt Wien'e göre 800.000'e kadar kişi",
+          "stand": {
+            "name": "2., Ausstellungsstraße ggü. Johann-Fürst-Platz (Prater)",
+            "spots": 10,
+            "dist": 150,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "8., Auerspergstraße 17-21",
+              "spots": 4,
+              "dist": 310,
+              "hours": null
+            }
+          ],
+          "source": "https://www.vienna.at/programm-und-buehnen-beim-wiener-silvesterpfad-2026/11694029",
+          "tip": "Asıl iş gece yarısından sonra: 00:15'ten itibaren Prater (Ausstellungsstraße) tarafında ya da Ring kapanışının dışında bekle. Rathaus tarafında Auerspergstraße (2er-Linie) kapanış sınırının dışında kalır; Ring ~02:00'ye kadar kapalı.",
+          "endNote": "Programlar 14:00'te iç şehirde başlar; Prater Wintermarkt 18:00, Rathausplatz 22:00'den itibaren. Çoğu sahne 02:00'de biter."
+        },
+        {
+          "id": "staatsoper-week",
+          "dates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ],
+          "start": "19:00",
+          "end": "22:15",
+          "title": "Wiener Staatsoper: Schwanensee, La Damnation de Faust, Die Fledermaus",
+          "category": "opera",
+          "venue": "Wiener Staatsoper",
+          "address": "Opernring 2, 1010",
+          "crowd": "Her akşam büyük salon, 7 akşam üst üste",
+          "stand": {
+            "name": "1., Kärntner Straße 51 / 53-55",
+            "spots": 15,
+            "dist": 70,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "1., Opernring / Kärntner Straße",
+              "spots": 3,
+              "dist": 50,
+              "hours": "21:30–24"
+            },
+            {
+              "name": "1., Operngasse 6-8",
+              "spots": 3,
+              "dist": 80,
+              "hours": "18–09"
+            }
+          ],
+          "source": "https://www.wiener-staatsoper.at/kalender/2026/dezember/",
+          "endNote": "28.12 Schwanensee 19:00–22:15 · 29.12 Damnation de Faust 19:00–21:45 · 30.12 Schwanensee 19:00–22:15 · 31.12 Fledermaus 18:00–21:30 · 1.1 Fledermaus 19:00–22:30 · 2.1 Schwanensee 19:00–22:15 · 3.1 Fledermaus 19:00–22:30 (Ocak: https://www.wiener-staatsoper.at/kalender/2027/januar/)",
+          "tip": "31 Aralık 21:30 çıkışında Ring kapalı olabilir; Kärntner Straße tarafından yaklaş, yolcu çoğunlukla kısa mesafede otellere gider."
+        },
+        {
+          "id": "musikverein-week",
+          "dates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01"
+          ],
+          "start": "19:30",
+          "end": "22:00",
+          "title": "Musikverein: Tonkünstler, Neujahrskonzert ön gösterimi, Silvesterkonzert, Neujahrskonzert",
+          "category": "konser",
+          "venue": "Musikverein",
+          "address": "Musikvereinsplatz 1, 1010",
+          "crowd": "Großer Saal; Neujahrskonzert dünya çapında canlı yayınlanır",
+          "stand": {
+            "name": "1., Canovagasse 1-5",
+            "spots": 6,
+            "dist": 80,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "1., Kärntner Ring ggü. Canovagasse",
+              "spots": 2,
+              "dist": 100,
+              "hours": null
+            }
+          ],
+          "source": "https://spielplan.musikverein.at/spielplan",
+          "endNote": "28–29.12 Tonkünstler 19:30–22:00 · 30.12 Philharmoniker ön gösterim 11:00–13:30 + Brahms-Saal 19:30–21:40 · 31.12 Brahms-Saal 15:00–17:10 + Philharmoniker Silvesterkonzert 19:30–22:05 · 1.1 Neujahrskonzert 11:15 (bitiş saati yayımlanmamış; wienerphilharmoniker.at).",
+          "tip": "Neujahrskonzert ve Silvesterkonzert seyircisi turist ve otel ağırlıklı; Ring otellerine kısa ama bayram tarifeli işler."
+        },
+        {
+          "id": "konzerthaus-week",
+          "dates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01"
+          ],
+          "start": "19:00",
+          "end": "21:30",
+          "title": "Wiener Konzerthaus: Strauss Festival Orchester, Beethoven 9 (kapalı gişe), Silvester programı",
+          "category": "konser",
+          "venue": "Wiener Konzerthaus",
+          "address": "Lothringerstraße 20, 1030",
+          "crowd": "30.12, 31.12 ve 1.1 Beethoven 9 kapalı gişe (Großer Saal)",
+          "stand": {
+            "name": "3., Lisztstraße 3",
+            "spots": 9,
+            "dist": 68,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "1., Lothringerstraße ggü. 11",
+              "spots": 5,
+              "dist": 224,
+              "hours": "v. 19-7h"
+            },
+            {
+              "name": "1., Schubertring 7",
+              "spots": 3,
+              "dist": 231,
+              "hours": null
+            }
+          ],
+          "source": "https://konzerthaus.at/programm-und-karten",
+          "endNote": "Bitiş saatleri sitede yok. Başlangıçlar: 28–29.12 19:00 (Großer + Mozart-Saal); 30.12 19:00 Beethoven 9, 21:00 Bauernsilvester; 31.12 18:00 ve 21:00 Omar Sarsam, 19:00 Beethoven 9, 22:30 Quasthoff singt Sinatra (gece yarısından sonra biter); 1.1 19:00 Beethoven 9. 2–9 Ocak arası etkinlik yok.",
+          "tip": "Beethoven 9 çıkışı için 21:00 civarında hazır ol [TAHMİN: bitiş saati yayımlanmamış]. 31 Aralık Quasthoff çıkışı gece yarısı sonrası: Silvester dönüş trafiğiyle birleşir."
+        },
+        {
+          "id": "volksoper-week",
+          "dates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ],
+          "start": "19:00",
+          "end": "22:15",
+          "title": "Volksoper: Zauberflöte, Chicago, Die Fledermaus, Neujahrskonzert, Hänsel und Gretel",
+          "category": "opera",
+          "venue": "Volksoper Wien",
+          "address": "Währinger Straße 78, 1090",
+          "crowd": "28.12 Zauberflöte kapalı gişe",
+          "stand": {
+            "name": "9., Währinger Straße 68 70",
+            "spots": 6,
+            "dist": 120,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "9., Nußdorfer Straße ggü. 5-7",
+              "spots": 7,
+              "dist": 280,
+              "hours": null
+            }
+          ],
+          "source": "https://www.volksoper.at/spielplan/",
+          "endNote": "28.12 Zauberflöte 19:00–22:00 · 29.12 Max und Moritz 19:00–21:15 · 30.12 Chicago 19:00–21:45 · 31.12 Fledermaus 13:30–16:45 ve 19:00–22:15 · 1.1 Neujahrskonzert 11:00 + Fledermaus 19:00–22:15 · 2.1 Chicago 18:00–20:45 · 3.1 Hänsel und Gretel 11:00–13:00 ve 18:00–20:00.",
+          "tip": "Volksoper Gürtel'e yakın ve Ring kapanışından etkilenmez; 31 Aralık 22:15 çıkışı Silvester gecesi için iyi bir başlangıç."
+        },
+        {
+          "id": "shenyun-stadthalle",
+          "dates": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
+          ],
+          "start": "19:00",
+          "end": "21:20",
+          "title": "Shen Yun",
+          "category": "diğer",
+          "venue": "Wiener Stadthalle, Halle F",
+          "address": "Roland-Rainer-Platz 1, 1150",
+          "crowd": "Halle F",
+          "stand": {
+            "name": "15., Hütteldorfer Straße",
+            "spots": 5,
+            "dist": 170,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "15., Gablenzgasse 5-7",
+              "spots": 7,
+              "dist": 280,
+              "hours": null
+            },
+            {
+              "name": "15., Gablenzgasse 21-23",
+              "spots": 5,
+              "dist": 340,
+              "hours": null
+            }
+          ],
+          "source": "https://www.stadthalle.com/de/events/alle-events/51430/Shen-Yun",
+          "endNote": "28–29.12 19:00, 30.12 13:00; süre 2 sa 20 dk (pause dahil) → çıkış ~21:20 / 30.12 ~15:20.",
+          "tip": ""
+        },
+        {
+          "id": "gernot-stadthalle",
+          "dates": [
+            "2026-12-30"
+          ],
+          "start": "19:30",
+          "end": "22:30",
+          "title": "Gernot & Stipsits – Lotterbuben (kabare)",
+          "category": "diğer",
+          "venue": "Wiener Stadthalle, Halle D",
+          "address": "Roland-Rainer-Platz 1, 1150",
+          "crowd": "Halle D (büyük salon)",
+          "stand": {
+            "name": "15., Hütteldorfer Straße",
+            "spots": 5,
+            "dist": 170,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "15., Gablenzgasse 5-7",
+              "spots": 7,
+              "dist": 280,
+              "hours": null
+            },
+            {
+              "name": "15., Gablenzgasse 21-23",
+              "spots": 5,
+              "dist": 340,
+              "hours": null
+            }
+          ],
+          "source": "https://www.stadthalle.com/de/events/alle-events/51287/Gernot-amp-Stipsits",
+          "tip": "Yerli, Viyanalı seyirci: çoğu dış bölgelere (14., 16., 17., 23.) gider; orta-uzun işler."
+        },
+        {
+          "id": "zimmer-stadthalle",
+          "dates": [
+            "2027-01-01"
+          ],
+          "start": "19:00",
+          "end": "21:20",
+          "title": "The Magic of Hans Zimmer – The Concert",
+          "category": "konser",
+          "venue": "Wiener Stadthalle, Halle F",
+          "address": "Roland-Rainer-Platz 1, 1150",
+          "crowd": "Halle F",
+          "stand": {
+            "name": "15., Hütteldorfer Straße",
+            "spots": 5,
+            "dist": 170,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "15., Gablenzgasse 5-7",
+              "spots": 7,
+              "dist": 280,
+              "hours": null
+            },
+            {
+              "name": "15., Gablenzgasse 21-23",
+              "spots": 5,
+              "dist": 340,
+              "hours": null
+            }
+          ],
+          "source": "https://www.stadthalle.com/de/events/alle-events/51388/The-Magic-of-Hans-Zimmer-The-Concert",
+          "tip": "Bayram tarifeli akşam; çıkıştan sonra 22:15/22:30 Staatsoper ve Volksoper çıkışlarına yetişilebilir."
+        },
+        {
+          "id": "starwars-stadthalle",
+          "dates": [
+            "2027-01-02"
+          ],
+          "start": "20:00",
+          "end": "22:30",
+          "title": "The Music of Star Wars – Live in Concert",
+          "category": "konser",
+          "venue": "Wiener Stadthalle, Halle F",
+          "address": "Roland-Rainer-Platz 1, 1150",
+          "crowd": "Halle F",
+          "stand": {
+            "name": "15., Hütteldorfer Straße",
+            "spots": 5,
+            "dist": 170,
+            "hours": null
+          },
+          "alt": [
+            {
+              "name": "15., Gablenzgasse 5-7",
+              "spots": 7,
+              "dist": 280,
+              "hours": null
+            },
+            {
+              "name": "15., Gablenzgasse 21-23",
+              "spots": 5,
+              "dist": 340,
+              "hours": null
+            }
+          ],
+          "source": "https://www.stadthalle.com/de/events/alle-events/51452/The-Music-of-Star-Wars",
+          "tip": "Karla karışık yağış tahmini varsa çıkışta talep yüksek olur."
+        }
+      ],
+      "recs": [
+        {
+          "date": "2026-12-28",
+          "time": "21:55",
+          "title": "Musikverein Tonkünstler (22:00) → Staatsoper Schwanensee (22:15)",
+          "stand": "1., Canovagasse 1-5",
+          "eventId": "musikverein-week"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "21:10",
+          "title": "Stadthalle Shen Yun çıkışı (~21:20)",
+          "stand": "15., Hütteldorfer Straße",
+          "eventId": "shenyun-stadthalle"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "13:20",
+          "title": "Musikverein Neujahrskonzert ön gösterimi çıkışı (13:30)",
+          "stand": "1., Canovagasse 1-5",
+          "eventId": "musikverein-week"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "22:10",
+          "title": "Staatsoper Schwanensee (22:15) veya Stadthalle Gernot & Stipsits (22:30)",
+          "stand": "1., Kärntner Straße 51 / 53-55",
+          "eventId": "staatsoper-week"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "22:00",
+          "title": "Volksoper Fledermaus çıkışı (22:15), Ring kapanışından etkilenmez",
+          "stand": "9., Währinger Straße 68 70",
+          "eventId": "volksoper-week"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "00:15",
+          "title": "Silvesterpfad dönüşü: Prater ve Ring kapanışı dışı (00:15–03:00)",
+          "stand": "2., Ausstellungsstraße ggü. Johann-Fürst-Platz (Prater)",
+          "eventId": "silvesterpfad"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "21:10",
+          "title": "Stadthalle Hans Zimmer (21:20) → Volksoper/Staatsoper Fledermaus (22:15/22:30), bayram tarifesi",
+          "stand": "15., Hütteldorfer Straße",
+          "eventId": "zimmer-stadthalle"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "22:20",
+          "title": "Stadthalle Star Wars çıkışı (22:30)",
+          "stand": "15., Hütteldorfer Straße",
+          "eventId": "starwars-stadthalle"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "22:20",
+          "title": "Staatsoper Fledermaus çıkışı (22:30), Pazar tarifesi",
+          "stand": "1., Kärntner Straße 51 / 53-55",
+          "eventId": "staatsoper-week"
+        }
+      ],
+      "apps": []
     }
   }
 }
