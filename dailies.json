@@ -1,7 +1,183 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T08:07:22Z",
+  "updatedAt": "2026-12-27T08:07:17Z",
   "dailies": {
+    "2026-12-27": {
+      "date": "2026-12-27",
+      "weekday": "Pazar",
+      "headline": "Pazar, sisli başlayıp kapalı ve rüzgârlı (~8 °C, öğleden sonra hafif yağmur ihtimali): 19:00 başlayan Staatsoper/Volksoper/Burgtheater/Akademietheater/Shen Yun çıkışları 21:20–21:45 arasında üst üste — günün asıl dalgası akşam",
+      "updated": "09:07",
+      "weather": {
+        "text": "Sabah yoğun bulut ve yer yer sis; gün içinde canlı batı rüzgârı. Öğleden sonra ~8 °C, yer yer hafif yağmur mümkün (Hohe Warte 2/9 °C, Innere Stadt 4/8 °C).",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Wiener Staatsoper – La Damnation de Faust (Berlioz)",
+          "time": "19:00",
+          "end": "21:45",
+          "endNote": "Ana sahne; 21:45 çıkışı Volksoper ile aynı dakika — 1. bölgede en güçlü geç akşam dalgası.",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Operngasse 6–8 (3 yer, 18–09h, ~73 m) / 1., Opernring / Kärntner Straße (3 yer, 21:30–24h, ~77 m)",
+          "source": "https://www.wiener-staatsoper.at/en/calendar/"
+        },
+        {
+          "title": "Volksoper Wien – Chicago (musical, KAPALI GİŞE)",
+          "time": "19:00",
+          "end": "21:45",
+          "endNote": "Kapalı gişe; ayrıca 11:00–13:15 aile matinesi Max und Moritz (öğle çıkışı, çocuklu aileler).",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer, ~182 m) / 9., Fluchtgasse 2 (3 yer, 08–20h, ~294 m)",
+          "source": "https://www.volksoper.at/schedule/december-2026.en.html"
+        },
+        {
+          "title": "Shen Yun – Wiener Stadthalle Halle F (ilk gün)",
+          "time": "19:00",
+          "end": "21:20",
+          "endNote": "Süre resmi olarak ~2 sa 20 dk (arayla) → çıkış ~21:20 [tahmini]; kıyafet kuralı şık, büyük salon. 28–29.12 yine 19:00, 30.12 13:00.",
+          "venue": "Wiener Stadthalle, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer, ~170 m) / 15., Gablenzgasse 5–7 (7 yer, ~180 m)",
+          "source": "https://www.stadthalle.com/de/events/alle-events/51430/Shen-Yun"
+        },
+        {
+          "title": "Burgtheater (Holzfällen) & Akademietheater (Treulose)",
+          "time": "19:00",
+          "end": null,
+          "endNote": "İkisi de 19:00; bitiş saati ana sayfada yok [teyit edilmedi].",
+          "venue": "Burgtheater, Universitätsring 2, 1010 / Akademietheater, Lisztstraße 1, 1030",
+          "stand": "1., Universitätsring 2 (4 yer, 21:30–24h, ~74 m) / 3., Lisztstraße 3 (9 yer, ~70 m)",
+          "source": "https://www.burgtheater.at/"
+        },
+        {
+          "title": "Yılbaşı (Neujahrs) pazarları – Belvedere, Schönbrunn, Riesenradplatz; Favoriten ve Franz-Jonas-Platz bugün açılıyor",
+          "time": "11:00",
+          "end": null,
+          "endNote": "Noel pazarlarının çoğu dün kapandı. Belvedere 31.12'ye, Schönbrunn 6.1'e kadar; Riesenradplatz Wintermarkt açık. Favoriten yaya bölgesi ve Franz-Jonas-Platz (21.) yılbaşı pazarları bugün açılıyor. Saatler bugün tekrar doğrulanmadı (11:00 yaklaşık başlangıç) [teyit edilmedi].",
+          "venue": "Schloss Belvedere (1030), Schloss Schönbrunn (1130), Riesenradplatz (1020), Favoritenstraße (1100), Franz-Jonas-Platz (1210)",
+          "stand": "2., Ausstellungsstraße ggü. Johann-Fürst-Platz (10 yer, ~140 m) / 14., Schönbrunner Schloßbrücke (8 yer, ~150 m)",
+          "source": "https://wien.orf.at/stories/3382755/"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "road",
+          "title": "A23 ve S1'de bakım çalışması (kapama yok, kuyruk yok)",
+          "text": "ASFINAG (09:04): A23 Kagran yönü Knoten Prater–Handelskai arası tek şerit kapalı; S1 Rustenfeld rampasında (Vösendorf yönü) çalışma, geçiş mümkün. Sıkışıklık bildirimi yok.",
+          "source": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "type": "wiener-linien",
+          "title": "Wiener Linien: büyük arıza yok",
+          "text": "Canlı OGD verisinde yalnızca kalıcı/planlı notlar var (74A Leberstraße, 80A Vivariumstraße'den itibaren, Parlament ve Stadionbrücke durakları kaldırıldı) ve asansör arızaları.",
+          "source": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı (Praterstern – Hauptbahnhof)",
+          "text": "Modernizasyon nedeniyle kapalı (Ekim 2027'ye kadar); tatil dönüşü bavullu yolcular Hauptbahnhof ve Praterstern'de taksiye kayabilir.",
+          "source": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "type": "demo",
+          "title": "Graben'de 14:30–17:30 sokak eylemi",
+          "text": "demosheute.at: We The Free hayvan hakları sokak eylemi, Graben 28; küçük çaplı, 1. bölge yaya alanında.",
+          "source": "https://demosheute.at/wien/"
+        }
+      ],
+      "charging": {
+        "checked": "09:07",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 – Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "7/10 boş",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "4/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "6/8 boş (2 arızalı/kapalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "7/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "shiftPlan": "",
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter Wien – Prognose (27.12.2026)",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Wiener Staatsoper – Calendar",
+          "url": "https://www.wiener-staatsoper.at/en/calendar/"
+        },
+        {
+          "title": "Volksoper Wien – Schedule Dec 2026",
+          "url": "https://www.volksoper.at/schedule/december-2026.en.html"
+        },
+        {
+          "title": "Wiener Stadthalle – Shen Yun",
+          "url": "https://www.stadthalle.com/de/events/alle-events/51430/Shen-Yun"
+        },
+        {
+          "title": "FALTER – Shen Yun Termine",
+          "url": "https://www.falter.at/event/1026228/shen-yun"
+        },
+        {
+          "title": "Burgtheater – heute",
+          "url": "https://www.burgtheater.at/"
+        },
+        {
+          "title": "wien.ORF.at – Letzter Tag für viele Christkindlmärkte / Neujahrsmärkte",
+          "url": "https://wien.orf.at/stories/3382755/"
+        },
+        {
+          "title": "VerkehrJetzt – ASFINAG Wien",
+          "url": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "title": "Wiener Linien – OGD Live TrafficInfoList",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList"
+        },
+        {
+          "title": "Stadt Wien – Sperre Stammstrecke",
+          "url": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "title": "demosheute.at – Demo Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – Viyana DC canlı doluluk",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
     "2026-12-26": {
       "date": "2026-12-26",
       "weekday": "Cumartesi",
