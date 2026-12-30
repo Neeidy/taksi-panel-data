@@ -1,7 +1,232 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29T08:03:25Z",
+  "updatedAt": "2026-12-30T08:01:21Z",
   "dailies": {
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "weekday": "Çarşamba",
+      "headline": "Çarşamba, bulutlu ve ılık (~11 °C, rüzgâr gün içinde azalıyor): öğlen Musikverein (13:30) ve Shen Yun son gösterisi (~15:20), akşam 21:00–22:30 arası Burgtheater, Volksoper, Staatsoper ve Stadthalle çıkışları — yarın Silvester, Ring/Kai sabah kapalı",
+      "updated": "09:15",
+      "weather": {
+        "text": "Bulutlar ağır basıyor, arada güneş. Ilık: en yüksek ~11 °C (Hohe Warte ve Innere Stadt 8/10 °C). Başta yer yer canlı batı rüzgârı, gün içinde zayıflayıp güneye dönüyor. Yarın (Silvester) öğleden sonra yağmur ve rüzgâr bekleniyor.",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Musikverein – Wiener Philharmoniker / Sokhiev (Neujahrskonzert ön gösterimi)",
+          "time": "11:00",
+          "end": "13:30",
+          "endNote": "Büyük Salon; öğle çıkışı, turist ağırlıklı kitle.",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "1., Kärntner Ring / Canovagasse / Schwarzenbergplatz 18 (4 yer) · 3., Lisztstraße 3 (9 yer)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Shen Yun – Wiener Stadthalle Halle F (son gösteri)",
+          "time": "13:00",
+          "end": "15:20",
+          "endNote": "Süre ~2 sa 20 dk (arayla) → çıkış ~15:20 [tahmini].",
+          "venue": "Wiener Stadthalle, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer, ~170 m) / 15., Gablenzgasse 5–7 (7 yer, ~180 m)",
+          "source": "https://www.wien-ticket.at/de/ticket/150374/shen-yun-2027-wiener-stadthalle"
+        },
+        {
+          "title": "Burgtheater – Wir sind noch einmal davongekommen (Wilder)",
+          "time": "18:00",
+          "end": "21:00",
+          "endNote": "Akademietheater de 19:30–21:00 (Der irrende Planet).",
+          "venue": "Burgtheater, Universitätsring 2, 1010 / Akademietheater, Lisztstraße 1, 1030",
+          "stand": "1., Universitätsring 2 (4 yer, 21:30–24h, ~74 m) / 3., Lisztstraße 3 (9 yer, ~70 m)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Konzerthaus – Wiener Symphoniker / Honeck: Beethoven 9 (kapalı gişe)",
+          "time": "19:00",
+          "end": null,
+          "endNote": "Büyük Salon, biletler tükendi; bitiş saati sayfada yok [teyit edilmedi], tahminen ~20:30. Mozart-Saal'da 21:00 »Bauernsilvester«.",
+          "venue": "Wiener Konzerthaus, Lothringerstraße 20, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~79 m) / 1., Lothringerstraße ggü. 11 (5 yer, 19–07h, ~213 m)",
+          "source": "https://konzerthaus.at/de/programm-und-karten?date=2026-12-30"
+        },
+        {
+          "title": "Musikverein Brahms-Saal – Wiener Ring-Ensemble (Silvesterkonzert)",
+          "time": "19:30",
+          "end": "21:40",
+          "endNote": "Küçük salon; orta büyüklükte çıkış.",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "1., Kärntner Ring / Canovagasse / Schwarzenbergplatz 18 (4 yer) · 3., Lisztstraße 3 (9 yer)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Volksoper Wien – Chicago (müzikal)",
+          "time": "19:00",
+          "end": "21:45",
+          "endNote": "9. bölgede güçlü çıkış.",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer, ~182 m) / 9., Fluchtgasse 2 (3 yer, 08–20h, ~294 m)",
+          "source": "https://www.volksoper.at/schedule/december-2026.en.html"
+        },
+        {
+          "title": "Wiener Staatsoper – Schwanensee (Nurejew balesi)",
+          "time": "19:00",
+          "end": "22:15",
+          "endNote": "1. bölgede günün en geç büyük opera çıkışı.",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Operngasse 6–8 (3 yer, 18–09h, ~73 m) / 1., Opernring / Kärntner Straße (3 yer, 21:30–24h, ~77 m)",
+          "source": "https://www.wiener-staatsoper.at/kalender/2026/dezember/"
+        },
+        {
+          "title": "Gernot & Stipsits – Wiener Stadthalle Halle D",
+          "time": "19:30",
+          "end": "22:30",
+          "endNote": "Kapı 18:30; bitiş ~22:30 (aralı, organizatör tahmini).",
+          "venue": "Wiener Stadthalle, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer, ~170 m) / 15., Gablenzgasse 5–7 (7 yer, ~180 m)",
+          "source": "https://www.stadthalle.com/en/events/all-events/51288/Gernot--Stipsits"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "wiener-linien",
+          "title": "U2: polis müdahalesi sonrası düzensiz aralıklar",
+          "text": "Wiener Linien OGD (09:00): U2'de bir aksaklık sonrası seferler düzensiz.",
+          "source": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList?name=stoerunglang"
+        },
+        {
+          "type": "road",
+          "title": "S1'de ağaç/çim kesimi (kapama yok)",
+          "text": "ASFINAG (08:58): S1 Vösendorf yönü Güterzentrum Wien Süd–Laxenburger Straße arası çalışma; kapalı yol ve kuyruk bildirimi yok.",
+          "source": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı (Praterstern – Hauptbahnhof)",
+          "text": "Modernizasyon nedeniyle kapalı (Ekim 2027'ye kadar); bavullu yolcular Hauptbahnhof ve Praterstern'de taksiye kayabilir.",
+          "source": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "type": "demo",
+          "title": "Küçük toplantılar: Ballhausplatz/Minoritenplatz 10–14, Kärntner Straße 8 16:30–19:30",
+          "text": "demosheute.at: Mahnwache (yer kesin değil) ve 'Stand for Justice'; küçük çaplı, trafiğe etkisi beklenmez [teyit edilmedi].",
+          "source": "https://demosheute.at/wien/"
+        },
+        {
+          "type": "road",
+          "title": "Yarın (31.12) Silvester: Ring ve Kai sabah kapalı, akşam Silvesterpfad",
+          "text": "Silvesterlauf: Ring (Operngasse–Schottengasse) 10:00–10:30 tam kapalı, Ring/Kai ~13:00'e kadar kısıtlı. Akşam Ring kısmen kapalı, ~21:00'den itibaren U1/U3 Stephansplatz'ta durmuyor; ~800.000 ziyaretçi bekleniyor.",
+          "source": "https://www.vienna.at/sperren-zu-silvester-in-wien-hier-muessen-autofahrer-ausweichen/11706137"
+        }
+      ],
+      "charging": {
+        "checked": "09:10",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 – Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "1/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "6/10 boş",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "4/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdberger Lände 26 (8×400 kW)",
+            "status": "4/8 boş (1 arızalı)",
+            "url": "https://chargemetrics.at/?station=8268427b-6cf4-5b1d-a7ae-3f761412835e"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "10/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "shiftPlan": "",
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter Wien – Prognose (30.12.2026)",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Musikverein – Spielplan Dezember 2026",
+          "url": "https://spielplan.musikverein.at/spielplan-dev?month=2026-12"
+        },
+        {
+          "title": "Wien-Ticket – Shen Yun 30.12.2026 13:00",
+          "url": "https://www.wien-ticket.at/de/ticket/150374/shen-yun-2027-wiener-stadthalle"
+        },
+        {
+          "title": "Wiener Stadthalle – Shen Yun (süre)",
+          "url": "https://www.stadthalle.com/de/events/alle-events/51430/Shen-Yun"
+        },
+        {
+          "title": "Wiener Stadthalle – Gernot & Stipsits",
+          "url": "https://www.stadthalle.com/en/events/all-events/51288/Gernot--Stipsits"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Konzerthaus – Programm 30.12.2026",
+          "url": "https://konzerthaus.at/de/programm-und-karten?date=2026-12-30"
+        },
+        {
+          "title": "Volksoper Wien – Schedule Dec 2026",
+          "url": "https://www.volksoper.at/schedule/december-2026.en.html"
+        },
+        {
+          "title": "Wiener Staatsoper – Kalender Dezember 2026",
+          "url": "https://www.wiener-staatsoper.at/kalender/2026/dezember/"
+        },
+        {
+          "title": "Wiener Linien – OGD Störungen",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList?name=stoerunglang"
+        },
+        {
+          "title": "VerkehrJetzt – ASFINAG Wien",
+          "url": "https://verkehrjetzt.com/verkehr-wien/"
+        },
+        {
+          "title": "Stadt Wien – Sperre Stammstrecke",
+          "url": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "title": "demosheute.at – Demo Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "VIENNA.AT – Silvester Sperren 31.12.2026",
+          "url": "https://www.vienna.at/sperren-zu-silvester-in-wien-hier-muessen-autofahrer-ausweichen/11706137"
+        },
+        {
+          "title": "wien.ORF.at – Silvesterpfad Sicherheitskonzept",
+          "url": "https://wien.orf.at/stories/3385477/"
+        },
+        {
+          "title": "ChargeMetrics – Viyana DC canlı doluluk",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
     "2026-12-29": {
       "date": "2026-12-29",
       "weekday": "Salı",
