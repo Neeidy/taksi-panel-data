@@ -1,7 +1,176 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-01T08:11:40Z",
+  "updatedAt": "2027-01-02T08:08:54Z",
   "dailies": {
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "weekday": "Cumartesi",
+      "updated": "09:15",
+      "headline": "Cumartesi, rüzgârlı ama ılık (~9 °C): akşam 20:45 Volksoper (Chicago, kapalı gişe), 21:30–22:15 Burg/Akademietheater + Staatsoper çıkışları, 22:00 Musikverein, 22:30 Stadthalle (Star Wars)",
+      "weather": {
+        "text": "Sabah kuvvetli batı rüzgârı (Wienerwald'da fırtınamsı), ilk saatlerde biraz yağmur olabilir; gün içinde rüzgâr azalıyor, bulut–güneş karışık. En yüksek ~8–9 °C. Pazar'dan itibaren belirgin soğuk (≤4 °C), Salı kuvvetli kar ihtimali.",
+        "source": "https://wetter.orf.at/wien/prognose"
+      },
+      "events": [
+        {
+          "title": "Volksoper – Chicago (kapalı gişe)",
+          "time": "18:00",
+          "end": "20:45",
+          "venue": "Volksoper Wien, Währinger Straße 78, 1090",
+          "stand": "9., Währinger Straße 68–70 (6 yer, ~182 m) / 9., Fluchtgasse 2 (3 yer, 08–20h, ~294 m)",
+          "source": "https://www.volksoper.at/schedule/january-2027.en.html"
+        },
+        {
+          "title": "Burgtheater – Das Ferienhaus",
+          "time": "18:00",
+          "end": "22:00",
+          "venue": "Burgtheater, Universitätsring 2, 1010",
+          "stand": "1., Universitätsring 2 (4 yer, 21:30–24h, ~74 m)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Wiener Staatsoper – Schwanensee (Ballett)",
+          "time": "19:00",
+          "end": "22:15",
+          "venue": "Wiener Staatsoper, Opernring 2, 1010",
+          "stand": "1., Operngasse 6–8 (3 yer, 18–09h, ~73 m) / 1., Opernring / Kärntner Straße (3 yer, 21:30–24h, ~77 m)",
+          "source": "https://www.wiener-staatsoper.at/kalender/"
+        },
+        {
+          "title": "Akademietheater – Die Traumdeutung von Sigmund Freud",
+          "time": "19:30",
+          "end": "21:30",
+          "venue": "Akademietheater, Lisztstraße 1, 1030",
+          "stand": "3., Lisztstraße 3 (9 yer, ~70 m)",
+          "source": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Musikverein – Philharmonisches Orchester Győr (Großer Saal) + Camerata Classica »Vier Jahreszeiten« (Brahms-Saal)",
+          "time": "20:00",
+          "end": "22:00",
+          "endNote": "İki salon aynı anda çıkıyor.",
+          "venue": "Musikverein, Musikvereinsplatz 1, 1010",
+          "stand": "1., Kärntner Ring / Canovagasse / Schwarzenbergplatz 18 (4 yer) · 3., Lisztstraße 3 (9 yer)",
+          "source": "https://spielplan.musikverein.at/spielplan-dev?month=2027-01"
+        },
+        {
+          "title": "The Music of Star Wars – Live in Concert (Halle F)",
+          "time": "20:00",
+          "end": "22:30",
+          "endNote": "Kapı 19:00; bitiş ~22:30 aralı (organizatör tahmini). Günün en büyük ve en geç çıkışı.",
+          "venue": "Wiener Stadthalle, Roland-Rainer-Platz 1, 1150",
+          "stand": "15., Hütteldorfer Straße (5 yer, ~170 m) / 15., Gablenzgasse 5–7 (7 yer, ~180 m)",
+          "source": "https://www.stadthalle.com/de/events/alle-events/51452/The-Music-of-Star-Wars"
+        }
+      ],
+      "disruptions": [
+        {
+          "type": "wiener-linien",
+          "title": "U2: düzensiz aralıklar (işletme arızası)",
+          "text": "Wiener Linien OGD, 08:31 bildirimi; U6'da da 07:27 ambulans müdahalesi sonrası düzensiz aralıklar. Sonradan düzelmiş olabilir.",
+          "source": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList?name=stoerunglang"
+        },
+        {
+          "type": "demo",
+          "title": "2 küçük gösteri (14:00–17:30)",
+          "text": "14:00–16:00 Platz der Menschenrechte (Kuba ambargosu karşıtı) · 14:30–17:30 Mariahilfer Straße 47 (hayvan hakları standı). Kaynak AI özetli, [teyit edilmedi].",
+          "source": "https://demosheute.at/wien/"
+        },
+        {
+          "type": "oebb",
+          "title": "S-Bahn Stammstrecke kapalı (Praterstern – Hauptbahnhof)",
+          "text": "Modernizasyon nedeniyle kapalı (Ekim 2027'ye kadar); Hauptbahnhof ve Praterstern'de bavullu yolcu talebi.",
+          "source": "https://www.wien.gv.at/verkehr/sperre-stammstrecke"
+        },
+        {
+          "type": "other",
+          "title": "Konzerthaus programı kontrol edilemedi",
+          "text": "Sitenin tarih filtresi bugünü göstermedi; bugünkü konserler [teyit edilmedi].",
+          "source": "https://konzerthaus.at/de/programm-und-karten"
+        }
+      ],
+      "shiftPlan": "",
+      "charging": {
+        "checked": "09:08",
+        "note": "",
+        "stations": [
+          {
+            "name": "WE MA44 – Klosterneuburger Str. 93 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=f59574a7-0d22-564d-a31e-565b3ee247ba"
+          },
+          {
+            "name": "WE Autohaus Bennewitz, Waldmüllergasse 25 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=b434a894-7004-5619-9325-32b2fc162ede"
+          },
+          {
+            "name": "WE Spittelau, Spittelauer Lände 45 (2×100 kW)",
+            "status": "2/2 boş",
+            "url": "https://chargemetrics.at/?station=56f5807b-031c-5e55-955c-9d02e220a2d4"
+          },
+          {
+            "name": "WE HPC HUB Währinger Gürtel (10 nokta)",
+            "status": "8/10 boş",
+            "url": "https://chargemetrics.at/?station=5ee3ff56-1339-51b0-bff9-0ed7c24873c1"
+          },
+          {
+            "name": "WE HPC Lassallestraße 9 (4 nokta)",
+            "status": "2/4 boş",
+            "url": "https://chargemetrics.at/?station=1fa48202-d82d-5999-8b6b-ff7bb7f96679"
+          },
+          {
+            "name": "WE HPC HUB Erdbergstraße 182 (6×400 kW)",
+            "status": "4/6 boş",
+            "url": "https://chargemetrics.at/?station=941c52e7-9682-5890-86db-d132ee3d99e5"
+          },
+          {
+            "name": "WE HPC HUB Margaretengürtel (10 nokta)",
+            "status": "6/10 boş",
+            "url": "https://chargemetrics.at/?station=4996ab79-0433-55a2-9f91-461c9ac02f90"
+          }
+        ]
+      },
+      "mentorTip": "",
+      "sources": [
+        {
+          "title": "ORF Wetter – Prognose Wien",
+          "url": "https://wetter.orf.at/wien/prognose"
+        },
+        {
+          "title": "Volksoper – Schedule January 2027",
+          "url": "https://www.volksoper.at/schedule/january-2027.en.html"
+        },
+        {
+          "title": "Burgtheater – Spielplan",
+          "url": "https://www.burgtheater.at/spielplan"
+        },
+        {
+          "title": "Wiener Staatsoper – Kalender",
+          "url": "https://www.wiener-staatsoper.at/kalender/"
+        },
+        {
+          "title": "Musikverein – Spielplan Jänner 2027",
+          "url": "https://spielplan.musikverein.at/spielplan-dev?month=2027-01"
+        },
+        {
+          "title": "Wiener Stadthalle – The Music of Star Wars",
+          "url": "https://www.stadthalle.com/de/events/alle-events/51452/The-Music-of-Star-Wars"
+        },
+        {
+          "title": "Wiener Linien OGD – Störungen",
+          "url": "https://www.wienerlinien.at/ogd_realtime/trafficInfoList?name=stoerunglang"
+        },
+        {
+          "title": "demosheute.at – Demos Wien",
+          "url": "https://demosheute.at/wien/"
+        },
+        {
+          "title": "ChargeMetrics – canlı istasyon durumu",
+          "url": "https://chargemetrics.at/"
+        }
+      ]
+    },
     "2027-01-01": {
       "date": "2027-01-01",
       "weekday": "Cuma",
